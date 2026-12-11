@@ -1,0 +1,104 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "accenture",
+    "name": "Accenture",
+    "legalName": "Accenture plc",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "ACN" }
+    ],
+    "hq": {
+      "city": "Dublin",
+      "country": "Ireland",
+      "lat": 53.35,
+      "lon": -6.26
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "IT Consulting & Other Services",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "08-31",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 31 August; 'fiscal 2025' = 12 months ended 31 August 2025 (Environmental Metrics 2025, PDF p.9). Environmental data follow the fiscal year."
+    },
+    "website": "https://www.accenture.com",
+    "sustainabilityPage": "https://www.accenture.com/us-en/about/company/reporting-approach-esg-disclosures"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "FY2025 values from the 2025 Environmental Metrics report (Consolidated Statements of Environmental Metrics, PDF pp.8-13, KPMG limited-assurance review pp.6-7) and the 360° Value Report 2025 performance data table (PDF p.67) for water. SASB and GRI indexes 2025 checked for water, waste and data-centre disclosures. HQ, listing and fiscal year from the FY2026 Form 10-K cover page. No FY2026 environmental metrics report was published on accenture.com as of 2026-12-03 (the FY2026 Annual Report contains no environmental data).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "acn-envmetrics-fy25",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG LLP",
+      "scope": "Review engagement (AICPA AT-C 105/210) on the Consolidated Statement of Environmental Metrics and notes for fiscal 2025 (PDF pp.6-7)."
+    }
+  },
+  "sources": [
+    { "id": "acn-envmetrics-fy25", "organisation": "Accenture plc", "title": "2025 Environmental Metrics (Consolidated Statements of Environmental Metrics, fiscal 2025)", "type": "esg_data_book", "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-environmental-metrics-report-2025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF pages. Units mTCO2e (metric tons) and MWh; thousands separated by commas." },
+    { "id": "acn-360-report-fy25", "organisation": "Accenture plc", "title": "Accenture 360° Value Report 2025", "type": "integrated_report", "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-360-value-report-2025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF pages. Performance data table on pp.66-67; water in cubic meters." },
+    { "id": "acn-sasb-index-fy25", "organisation": "Accenture plc", "title": "Sustainability Accounting Standards Board Index 2025", "type": "other", "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-sustainability-acounting-standards-board-index-2025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page = printed page + 1." },
+    { "id": "acn-gri-index-fy25", "organisation": "Accenture plc", "title": "Global Reporting Initiative Content Index 2025", "type": "other", "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-global-reporting-initiative-content-index-2025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page = printed page + 1." },
+    { "id": "acn-10k-fy26", "organisation": "Accenture plc", "title": "Annual Report on Form 10-K for the fiscal year ended August 31, 2026", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Used for the profile only (cover page: principal executive offices 1 Grand Canal Square, Dublin 2, Ireland; Class A shares listed on the New York Stock Exchange as ACN). Contains no environmental metrics." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "acn-envmetrics-fy25", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Review of the Consolidated Statement of Environmental Metrics for fiscal 2025 (carbon emissions by scope, office energy, renewable electricity share). FY2024 and FY2023 were reviewed in prior years; FY2019 base year not reviewed (PDF pp.6, 8). Water is outside the reviewed statement." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 19327, "unit": "tCO2e", "page": "PDF p.8", "reportedWording": "Scope 1 19,327 22,395 22,038 20,931" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 22395, "unit": "tCO2e", "page": "PDF p.8", "reportedWording": "Scope 1 19,327 22,395", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (KPMG report dated 13 December 2024, PDF p.6)." }, "note": "Prior-year column of the FY2025 statement." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 3711, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.8", "reportedWording": "Scope 2 (market-based method, Note 3) 3,711 3,584", "note": "Office electricity 0 under the market-based method; remaining 3,711 is 'Other' (heat) (PDF p.11)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 3584, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.8", "reportedWording": "Scope 2 (market-based method, Note 3) 3,711 3,584", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (PDF p.6)." } },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 186775, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.11", "reportedWording": "Scope 2 Carbon Emissions - LBM 186,775 181,455 180,510", "note": "From the LBM-to-MBM reconciliation in Note 3; renewable electricity contracts reduce it by 183,064 to the market-based 3,711." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 181455, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.11", "reportedWording": "Scope 2 Carbon Emissions - LBM 186,775 181,455", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (PDF p.6)." } },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 688393, "unit": "tCO2e", "page": "PDF p.8", "reportedWording": "Scope 3 - Category 1, 2, 3, 6, 7 (Note 4) 688,393 628,840", "note": "Reported Scope 3 covers categories 1, 2, 3, 6 and 7 only. Categories 4 and 5 are included in category 1; categories 8-15 are assessed as not applicable or not material (PDF pp.12-15)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 628840, "unit": "tCO2e", "page": "PDF p.8", "reportedWording": "Scope 3 - Category 1, 2, 3, 6, 7 (Note 4) 688,393 628,840", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (PDF p.6)." }, "note": "Categories 1, 2, 3, 6 and 7 only." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 302715, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Purchased Goods and Services 302,715 250,369 218,240", "note": "Includes emissions from upstream transportation (cat. 4) and waste generated in operations (cat. 5) (PDF p.12)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 36729, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Capital Goods 36,729 32,707 31,068" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 28377, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Fuel- and Energy-Related Activities 28,377 30,018 28,164" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 244987, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Total Business Travel 244,987 240,963 195,246", "note": "Air travel 154,379 plus other business travel 90,608." },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 75585, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Employee Commuting 75,585 74,783 42,653", "coverage": "Limited to contracted vehicle services in locations hosting most of the office-resident workforce and reimbursed telecommuting electricity (PDF p.12)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 360828, "unit": "MWh", "page": "PDF p.8", "reportedWording": "Office Energy 360,828 345,860 360,973", "coverage": "Office energy only (electricity, natural gas, diesel); fuel for leased cars and company-provided aircraft is not included.", "note": "Renewable electricity 340,685 + natural gas 17,218 + diesel 2,925 MWh. The SASB index (TC-SI-130a.1) points to this figure as total energy consumed." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 345860, "unit": "MWh", "page": "PDF p.8", "reportedWording": "Office Energy 360,828 345,860", "coverage": "Office energy only.", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (PDF p.6)." } },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.8", "reportedWording": "Percentage of electricity procured from | renewable sources (Note 3) 100% 100% 100% N/A", "note": "RE100 Technical Criteria; sourced from PPAs 15%, green tariffs 19% and unbundled RECs 66% (PDF p.12)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.8", "reportedWording": "renewable sources (Note 3) 100% 100%", "assurance": { "level": "limited", "provider": "KPMG LLP", "scope": "Reviewed in the prior-year report (PDF p.6)." } },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "source": "acn-360-report-fy25", "page": "PDF p.67", "note": "Only total water consumption is printed in the performance data table (PDF p.67). The SASB index (TC-SI-130a.2, PDF p.3) says consumption 'is not significantly different from water withdrawn' but gives no withdrawal figure; the GRI index and Environmental Metrics report have none." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1524942, "unit": "m3", "source": "acn-360-report-fy25", "page": "PDF p.67", "reportedWording": "Total Water Consumption | 1,524,942 | 1,495,728 | 1,442,861", "assurance": { "level": "not_stated" }, "coverage": "Global operations excluding recent acquisitions (performance data table, PDF p.66).", "note": "40% of water consumption is in high or extremely high baseline water-stressed regions (PDF p.67)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 1495728, "unit": "m3", "source": "acn-360-report-fy25", "page": "PDF p.67", "reportedWording": "Total Water Consumption | 1,524,942 | 1,495,728", "assurance": { "level": "not_stated" } },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "source": "acn-360-report-fy25", "page": "PDF pp.30-35, 66-67", "note": "No waste quantity in the performance data table (PDF pp.66-67), the Environmental Metrics report or the GRI/SASB indexes. The report only states that 100% of e-waste (computers, servers, UPS) and office furniture waste was reused or recycled in fiscal 2025 (PDF p.35)." },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "not_found", "source": "acn-sasb-index-fy25", "page": "PDF p.3", "note": "No PUE in any document. The SASB index answers TC-SI-130a.3 with a narrative (cloud-first IT) referring to 'Environment – Sustainable IT' in the 360° Value Report (PDF p.33), which states the journey to cloud is complete and gives no PUE." }
+  ],
+  "targets": [
+    { "id": "acn-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions 80% by fiscal 2030 from a fiscal 2019 base year (market-based).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 258386, "unit": "tCO2e" }, "target": { "year": 2030, "value": 80, "unit": "% reduction" }, "latest": { "year": 2025, "value": 91, "unit": "% reduction" }, "validation": "sbti_validated", "source": "acn-envmetrics-fy25", "page": "PDF p.4", "note": "SBTi-approved. Baseline restated for inorganic growth (PDF p.16)." },
+    { "id": "acn-s3-intensity-2030", "category": "emissions", "type": "intensity", "description": "Reduce Scope 3 GHG emissions per unit of revenue 55% by fiscal 2030 from a fiscal 2019 base year.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 55, "unit": "% reduction" }, "latest": { "year": 2025, "value": 61, "unit": "% reduction" }, "validation": "sbti_validated", "source": "acn-envmetrics-fy25", "page": "PDF p.4", "note": "SBTi-approved." },
+    { "id": "acn-s12-2040", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions 90% by fiscal 2040 from a fiscal 2019 base year.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 258386, "unit": "tCO2e" }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "acn-envmetrics-fy25", "page": "PDF p.4", "note": "SBTi-approved long-term target." },
+    { "id": "acn-s3-2040", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 GHG emissions 90% by fiscal 2040 from a fiscal 2019 base year.", "scopes": ["3"], "baseline": { "year": 2019, "value": 1102139, "unit": "tCO2e" }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "acn-envmetrics-fy25", "page": "PDF p.4", "note": "SBTi-approved long-term target. Baseline is reported Scope 3 categories 1, 2, 3, 6 and 7 (PDF p.8)." },
+    { "id": "acn-net-zero-2040", "category": "emissions", "type": "net_zero", "description": "SBTi-approved net-zero GHG emissions targets by fiscal 2040, aligned with SBTi's Corporate Net-Zero Standard.", "scopes": ["1", "2", "3"], "target": { "year": 2040 }, "validation": "sbti_validated", "source": "acn-envmetrics-fy25", "page": "PDF p.4" },
+    { "id": "acn-water-resilience-2025", "category": "water", "type": "qualitative", "description": "Develop water resiliency action plans for 100% of facilities in high-risk areas by the end of 2025 (reported as achieved).", "target": { "year": 2025 }, "validation": "not_stated", "source": "acn-360-report-fy25", "page": "PDF p.30" },
+    { "id": "acn-ewaste-2025", "category": "waste", "type": "qualitative", "description": "Reuse or recycle 100% of electronic waste (computers, servers, UPS devices) and office furniture (reported as achieved in fiscal 2025).", "target": { "year": 2025 }, "validation": "not_stated", "source": "acn-360-report-fy25", "page": "PDF pp.30, 35" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "GRI Content Index 2025; aligned with GRI since 2008-09.", "source": "acn-360-report-fy25", "page": "PDF p.62" },
+    { "name": "SASB", "detail": "SASB index for Software & IT Services.", "source": "acn-360-report-fy25", "page": "PDF p.62" },
+    { "name": "TCFD", "detail": "TCFD index; TCFD-aligned disclosures since 2018.", "source": "acn-360-report-fy25", "page": "PDF p.62" },
+    { "name": "CDP", "detail": "Responds to the CDP Climate Change questionnaire since 2007.", "source": "acn-360-report-fy25", "page": "PDF p.62" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Only water consumption (m3) is reported; no withdrawal figure. The SASB index says consumption is not significantly different from withdrawal, but that is not a figure.", "source": "acn-sasb-index-fy25", "page": "PDF p.3" },
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "No total waste quantity is reported; only qualitative 100% reuse/recycling of e-waste and office furniture.", "source": "acn-360-report-fy25", "page": "PDF p.35" },
+    { "metric": "sw_datacenter_pue", "year": 2025, "kind": "missing", "description": "No data-centre PUE reported; TC-SI-130a.3 answered with a narrative only.", "source": "acn-sasb-index-fy25", "page": "PDF p.3" },
+    { "metric": "energy_total", "year": 2025, "kind": "boundary_mismatch", "description": "'Office Energy' covers facility electricity, natural gas and diesel only; fuel for leased cars (Scope 1, 13,269 tCO2e) and company-provided aircraft is not included in any energy figure.", "source": "acn-envmetrics-fy25", "page": "PDF pp.8, 10" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Reported Scope 3 is limited to categories 1, 2, 3, 6 and 7; categories 8-15 judged not applicable or not material, so the total is narrower than a full 15-category inventory.", "source": "acn-envmetrics-fy25", "page": "PDF pp.12-15" },
+    { "year": 2026, "kind": "missing", "description": "No FY2026 (year ended 31 Aug 2026) environmental metrics report or 360° Value Report on accenture.com as of 2026-12-03 (the FY2025 editions were published in December 2025). Update when published.", "source": "acn-360-report-fy25" }
+  ],
+  "comparabilityNotes": ["Fiscal year ends 31 August; FY2025 = Sep 2024 to Aug 2025.", "Scope 3 total covers only categories 1, 2, 3, 6 and 7 (services business; other categories judged immaterial or included in category 1).", "Energy is office energy only and excludes vehicle and aircraft fuel.", "100% renewable electricity relies mainly on unbundled RECs (66%), with PPAs 15% and green tariffs 19%; market-based Scope 2 reflects this.", "Accenture applied carbon removal credits equal to its full FY2025 reported emissions (711,431 tCO2e); the gross values are recorded here, not the net figure.", "Water consumption is in cubic metres from the 360° Value Report and is outside the KPMG-reviewed statement."]
+}

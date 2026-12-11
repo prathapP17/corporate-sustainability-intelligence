@@ -1,0 +1,96 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "danone",
+    "name": "Danone",
+    "legalName": "Danone S.A.",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "BN" }
+    ],
+    "hq": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year; the Universal Registration Document 2025 covers the year ended 31 December 2025."
+    },
+    "website": "https://www.danone.com",
+    "sustainabilityPage": "https://www.danone.com/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Universal Registration Document 2025 (sustainability statement): GHG PDF p.227, energy PDF p.229, KPI factsheet PDF pp.363-364 (section 4.8). Limited assurance by Forvis Mazars (PDF pp.300-302).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "danone-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Forvis Mazars & Associés",
+      "scope": "Sustainability information in sections 4.2 to 4.5 of the URD (CSRD), PDF pp.300-302"
+    }
+  },
+  "sources": [
+    { "id": "danone-urd-2025", "organisation": "Danone S.A.", "title": "Universal Registration Document - Annual Financial Report 2025", "type": "regulatory_filing", "url": "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/urd2025.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page minus 2. Numbers use comma thousands separators. Environmental KPIs of production sites and owned distribution centres (151 sites, over 99% of production)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "regulatory_filing", "source": "danone-urd-2025", "assurance": { "level": "limited", "provider": "Forvis Mazars & Associés", "scope": "Sustainability information (CSRD) in sections 4.2 to 4.5" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 697267, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "Gross scope 1 GHG emissions (t CO2e) | 769,787 684,663 697,267" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 684663, "unit": "tCO2e", "page": "PDF p.227" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 49227, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.227", "reportedWording": "Gross market-based scope 2 GHG emissions (t CO2e) | 443,189 122,408 49,227" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 122408, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.227" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 633419, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.227", "reportedWording": "Gross location-based scope 2 GHG emissions (t CO2e) N/A 694,742 633,419" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 694742, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.227" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 17862747, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "TOTAL GROSS INDIRECT (SCOPE 3) GHG EMISSIONS (t CO2e) | 22,093,205 18,984,106 17,862,747" },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 18984106, "unit": "tCO2e", "page": "PDF p.227" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 13991418, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "1 – Purchased goods and services 17,687,258 14,849,498 13,991,418" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 172725, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "3 – Fuel energy-related activities (not included in scope 1 or 2) 263,284 183,821 172,725" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 247850, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "4 – Upstream transportation and distribution 295,512 275,696 247,850" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 49454, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "5 – Waste generated in operations 148,812 49,059 49,454" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 2047965, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "9 – Downstream transportation 2,211,468 2,195,240 2,047,965" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 665385, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "11 – Use of sold products 728,300 727,266 665,385" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 687950, "unit": "tCO2e", "page": "PDF p.227", "reportedWording": "12 – End-of-life treatment of sold products 758,571 703,526 687,950" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 4721212.7, "unit": "MWh", "coverage": "Production sites and owned distribution centres", "page": "PDF p.229", "reportedWording": "(CALCULATED AS THE SUM OF LINES 6, 7, 11 AND 12) 4,673,436.8 4,721,212.7" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 4673436.8, "unit": "MWh", "coverage": "Production sites and owned distribution centres", "page": "PDF p.229" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 94.2, "unit": "%", "coverage": "Production sites and owned distribution centres", "page": "PDF p.229", "reportedWording": "contributing to a total of 94.2% of Danone’s renewable electricity" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 85.7, "unit": "%", "coverage": "Production sites and owned distribution centres", "page": "PDF p.229", "note": "Stated as '(compared to 85.7% in 2024)'." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 59766, "unit": "thousand m3", "coverage": "Production sites", "page": "PDF p.363", "reportedWording": "Total water withdrawal from surrounding area Thousands | 60,984 59,889 59,766" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 59889, "unit": "thousand m3", "coverage": "Production sites", "page": "PDF p.363" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.240, 363", "note": "No ESRS water consumption total found; only 'water related to the production process' (33,184 thousand m3), which the report says differs from ESRS water consumption." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 355, "unit": "kt", "coverage": "Industrial waste, production sites (all non-hazardous)", "page": "PDF p.254; PDF p.364", "reportedWording": "TOTAL AMOUNT OF INDUSTRIAL WASTE GENERATED – ALL OF WHICH IS NON‑HAZARDOUS WASTE 330 355" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 330, "unit": "kt", "coverage": "Industrial waste, production sites (all non-hazardous)", "page": "PDF p.254" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 95, "unit": "%", "page": "PDF p.254", "reportedWording": "Percentage of industrial waste diverted from disposal (in %) 95.0% 95.0 %" },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "disclosed", "value": 97.9, "unit": "%", "page": "PDF p.364", "reportedWording": "Verified deforestation and conversion-free status on key Percentage 85.0% 93.0% 97.9%", "note": "Verified deforestation and conversion-free (vDCF) status on volumes of key commodities." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 84.9, "unit": "%", "page": "PDF p.364", "reportedWording": "Share of reusable, recyclable or compostable | Percentage 84.0% 85.0% 84.9%", "note": "Share of all packaging (not plastic only); plastic packaging alone is 76.6% in 2025." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "disclosed", "value": 85, "unit": "%", "page": "PDF p.364" },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.364", "note": "Only the percentage change in virgin fossil-based packaging vs 2020 (-8.1%, baseline 605.3 kt) is reported; no 2025 weight stated." }
+  ],
+  "targets": [
+    { "id": "danone-ghg-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 1 and 2 energy and industrial GHG emissions by 46.3% by 2030 from 2020 (36% by 2025); scope 2 market-based.", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 1044, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 46.3, "unit": "% reduction" }, "latest": { "year": 2025, "value": 40.2, "unit": "% reduction" }, "validation": "sbti_validated", "source": "danone-urd-2025", "page": "PDF p.226; PDF p.227" },
+    { "id": "danone-recyclable-packaging-2030", "category": "materials", "type": "increase_to", "description": "100% reusable, recyclable or compostable packaging by 2030 (2020 baseline 81.2%).", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 84.9, "unit": "%" }, "validation": "not_stated", "source": "danone-urd-2025", "page": "PDF p.226" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "source": "danone-urd-2025", "page": "PDF p.300" },
+    { "name": "GRI", "source": "danone-urd-2025", "page": "PDF pp.363-364" },
+    { "name": "SASB", "source": "danone-urd-2025", "page": "PDF pp.363-364" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c2", "year": 2025, "kind": "missing", "description": "Only categories 1, 3, 4, 5, 9, 11 and 12 are listed in the GHG table; categories 2, 6, 7, 8, 10, 13, 14, 15 are not shown, so no value is recorded for them.", "source": "danone-urd-2025", "page": "PDF p.227" }
+  ],
+  "comparabilityNotes": ["Water withdrawal is 'from surrounding area' for production sites; energy, renewable electricity and waste cover production sites and owned distribution centres or production sites only (151 sites), not offices.", "Waste is industrial waste only (all non-hazardous); food waste outside own operations is not included.", "Scope 3 total is gross; 2020 baseline reported market-based total emissions of 23,306,181 tCO2e."]
+}

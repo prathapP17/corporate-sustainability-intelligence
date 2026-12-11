@@ -1,0 +1,103 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "linde",
+    "name": "Linde",
+    "legalName": "Linde plc",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "LIN" }
+    ],
+    "hq": {
+      "city": "Woking",
+      "country": "United Kingdom",
+      "lat": 51.32,
+      "lon": -0.56
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Chemicals (industrial gases)",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 Sustainable Development Report covers 1 January to 31 December 2025, the same as the financial reporting period (pp.3, 14, 50)."
+    },
+    "website": "https://www.linde.com",
+    "sustainabilityPage": "https://www.linde.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the GRI environmental data tables (energy pp.46-47, water p.48, GHG pp.50-55, waste pp.56-57), the Sustainability Data Summary (pp.84-85) and the Carbon Verification Service assurance statement (pp.86-88) of the Linde 2025 Sustainable Development Report. Listing (Nasdaq: LIN) from investors.linde.com; HQ from the report back cover (p.104).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "linde-sdr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "linde-sdr-2025", "organisation": "Linde plc", "title": "Linde 2025 Sustainable Development Report", "type": "sustainability_report", "url": "https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/2025-sustainable-development-report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "104 PDF pages; printed page numbers equal PDF page numbers. Numbers use comma thousands separators; units are metric tons, MWh and million m³ (data summary uses Million MT and Million MWh)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "linde-sdr-2025", "assurance": { "level": "reasonable", "provider": "Carbon Verification Service, LLC", "scope": "ISAE 3000 (Revised). Reasonable: Scope 1, Scope 2 (market-based), electricity, steam, non-renewable fuel and non-renewable energy consumption. Limited: Scope 3 categories 1, 3 and 4, contractor driving, waste, freshwater withdrawal components, net freshwater consumption, NOx/SOx/VOC (pp.86-88)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 16434000, "unit": "tCO2e", "consolidation": "financial_control", "page": "p.50", "assurance": { "level": "reasonable", "provider": "Carbon Verification Service, LLC" }, "reportedWording": "Total Scope 1 ¹ ² | 16,813,000 | 16,582,000 | 16,470,000 | 16,434,000", "note": "Financial control approach per data summary footnote 1 (p.84). Reasonable assurance (p.87)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 16470000, "unit": "tCO2e", "consolidation": "financial_control", "page": "p.50", "reportedWording": "Total Scope 1 ¹ ² | 16,813,000 | 16,582,000 | 16,470,000", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 19374000, "unit": "tCO2e", "scope2Method": "market", "consolidation": "financial_control", "page": "p.51", "assurance": { "level": "reasonable", "provider": "Carbon Verification Service, LLC" }, "reportedWording": "Scope 2 GHG Emissions (Market-based) | ... | Total Scope 2 | 21,981,000 | 21,562,000 | 20,943,000 | 19,374,000", "note": "Market-based; where market factors are unknown, location-based IEA/eGRID factors are used (p.51). Excludes electricity where Linde does not pay the utility bill (customer-paid power, reported in Scope 3)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 20943000, "unit": "tCO2e", "scope2Method": "market", "consolidation": "financial_control", "page": "p.51", "reportedWording": "Total Scope 2 | 21,981,000 | 21,562,000 | 20,943,000", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 20.2, "unit": "MtCO2e", "scope2Method": "location", "page": "p.51", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 emissions calculated with the location-based approach were 20.2 million metric tons", "note": "Narrative figure only (rounded to 0.1 Mt); no location-based table. Not listed in the assurance statement." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 24590400, "unit": "tCO2e", "page": "p.55", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 25,859,000 | 25,394,500 | 24,366,533 | 24,590,400", "note": "Reported total of 14 categories (cat. 14 n/a). Only categories 1, 3 and 4 (9,759,000 t) are under limited assurance (p.87)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 24366533, "unit": "tCO2e", "page": "p.55", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 25,859,000 | 25,394,500 | 24,366,533", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 3483000, "unit": "tCO2e", "page": "p.55", "assurance": { "level": "limited", "provider": "Carbon Verification Service, LLC" }, "reportedWording": "1 - Purchased Goods and Services | 3,774,000 | 3,913,000 | 3,802,062 | 3,483,000" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 990000, "unit": "tCO2e", "page": "p.55", "reportedWording": "2 - Capital Goods | 1,036,000 | 704,000 | 991,367 | 990,000" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 5602000, "unit": "tCO2e", "page": "p.55", "assurance": { "level": "limited", "provider": "Carbon Verification Service, LLC" }, "reportedWording": "3 - Fuel-and Energy-Related Activities | 6,990,000 | 5,924,000 | 5,657,000 | 5,602,000" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 674000, "unit": "tCO2e", "page": "p.55", "assurance": { "level": "limited", "provider": "Carbon Verification Service, LLC" }, "reportedWording": "4 - Upstream Transportation and Distribution | 726,000 | 658,000 | 684,104 | 674,000", "note": "Includes contractor driving." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 12800, "unit": "tCO2e", "page": "p.55", "reportedWording": "5 - Waste | 14,000 | 14,800 | 11,000 | 12,800" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 20500, "unit": "tCO2e", "page": "p.55", "reportedWording": "6 - Business Travel | 16,000 | 19,600 | 18,300 | 20,500" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 192000, "unit": "tCO2e", "page": "p.55", "reportedWording": "7 - Employee Commuting | 105,000 | 195,000 | 192,000 | 192,000" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_found", "page": "p.55", "note": "The '8 - Leased Assets' row prints only three values for four year columns; the year of each value cannot be determined. See data gaps." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 10100, "unit": "tCO2e", "page": "p.55", "reportedWording": "9 - Downstream Transportation and Distribution | 10,000 | 9,700 | 10,300 | 10,100" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 6400, "unit": "tCO2e", "page": "p.55", "reportedWording": "12 - End-of-Life of Sold Products | 7,000 | 7,500 | 5,500 | 6,400" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 2831000, "unit": "tCO2e", "page": "p.55", "reportedWording": "13 - Downstream Leased Assets | 2,655,000 | 2,756,000 | 2,393,000 | 2,831,000" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.55", "note": "Reported as 'n/a' (franchises); Linde states 14 of 15 categories are relevant (p.52)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2555000, "unit": "tCO2e", "page": "p.55", "reportedWording": "15 - Investments | 2,630,000 | 2,611,000 | 2,518,000 | 2,555,000" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 71616000, "unit": "MWh", "page": "p.47", "assurance": { "level": "not_stated" }, "reportedWording": "Total Energy Consumed (d+e) | 71,671,000 | 71,404,000 | 72,678,000 | 71,616,000", "note": "Non-renewable fuels + non-renewable electricity + steam + active renewable electricity; excludes fuel used as feedstock (p.45). The total is not itself in the assurance table, but its components (fuel, steam, electricity, non-renewable energy 64,052,000 MWh) carry reasonable assurance (p.87)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 72678000, "unit": "MWh", "page": "p.47", "reportedWording": "Total Energy Consumed (d+e) | 71,671,000 | 71,404,000 | 72,678,000", "note": "Prior-year column of the 2025 table." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 18, "unit": "%", "page": "p.84", "assurance": { "level": "not_stated" }, "reportedWording": "Renewable energy portion of | % | 7.9% | 11.5% | 14% | 18%", "note": "Row continues 'electricity (active only)': actively sourced renewables (PPAs, contracts, certificates, on-site) only, 7,564,000 of 42,674,000 MWh (p.46). Including passive grid renewables, renewables were 16.2 million MWh; low-carbon incl. nuclear was 50% (pp.45, 84)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 14, "unit": "%", "page": "p.84", "reportedWording": "Renewable energy portion of | % | 7.9% | 11.5% | 14%", "note": "Active renewables only; prior-year column." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1123.3, "unit": "million m3", "page": "p.48", "assurance": { "level": "not_stated" }, "reportedWording": "D. Total Water Withdrawal (A+B+C) | 1,053.3 | 1,059.7 | 1,108.8 | 1,123.3", "note": "Fresh water 453.2 + seawater 400.0 + third-party industrial/recycled 270.1 million m³. Only freshwater components are in the assurance table (limited, p.87). The data summary footnote (p.85) describes the same figure as excluding brackish water." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1108.8, "unit": "million m3", "page": "p.48", "reportedWording": "D. Total Water Withdrawal (A+B+C) | 1,053.3 | 1,059.7 | 1,108.8", "note": "Prior-year column of the 2025 table." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 95.8, "unit": "million m3", "page": "p.48", "reportedWording": "I. Total Water Consumption (D-H) | 88.3 | 85.7 | 87.7 | 95.8", "note": "Withdrawal minus discharge. Net fresh water consumption (once-through) was 100.8 million m³." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 121189, "unit": "t", "status": "derived", "page": "pp.56-57", "assurance": { "level": "limited", "provider": "Carbon Verification Service, LLC" }, "note": "Derived: total hazardous waste (including lime) generated 28,437 t (p.56) + total non-hazardous waste (including lime) & byproduct generated 92,752 t (p.57). No combined total is printed. Includes lime byproduct (new from 2025 reporting, p.15). Both components carry limited assurance (p.87)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 64.3, "unit": "%", "status": "derived", "page": "pp.56-57", "note": "Derived: (hazardous diverted 8,887 + non-hazardous & byproduct diverted 69,081) / (28,437 + 92,752) generated = 64.3%. No rate is printed; diverted amounts include lime byproduct sold for reuse." }
+  ],
+  "targets": [
+    { "id": "linde-2035-scope12-absolute", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 35 percent by 2035 from the 2021 baseline (\"35 by 35\").", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2035, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 10.3, "unit": "% reduction" }, "validation": "sbti_validated", "source": "linde-sdr-2025", "page": "p.24; p.28; progress p.29", "note": "Validated by the SBTi in 2022 as aligned with a 'well below 2°C' pathway (p.24)." },
+    { "id": "linde-2028-ghg-intensity", "category": "emissions", "type": "intensity", "description": "35 percent improvement in Scope 1+2 GHG intensity versus adjusted EBITDA, from 5.3 in 2018 to 3.5 MMT CO2e/$ billion by 2028.", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 5.3, "unit": "MMT CO2e/$ billion adjusted EBITDA" }, "target": { "year": 2028, "value": 3.5, "unit": "MMT CO2e/$ billion adjusted EBITDA" }, "latest": { "year": 2025, "value": 2.7, "unit": "MMT CO2e/$ billion adjusted EBITDA" }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.24; p.29" },
+    { "id": "linde-2028-low-carbon-power", "category": "energy", "type": "increase_to", "description": "More than double low-carbon power sourcing (renewables and nuclear, active and passive) versus a 2018 baseline of 14 TWh, to >28 TWh.", "baseline": { "year": 2018, "value": 14, "unit": "TWh" }, "target": { "year": 2028, "value": 28, "unit": "TWh" }, "latest": { "year": 2025, "value": 21.4, "unit": "TWh" }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.29", "note": "Targets terminate in 2028 unless specified otherwise (p.29 table footnote)." },
+    { "id": "linde-2035-water-intensity", "category": "water", "type": "intensity", "description": "20 percent reduction in water withdrawal intensity at high-water-use sites in areas of high water stress by 2035, versus 2024.", "baseline": { "year": 2024, "value": 1.14, "unit": "m³/unit of production" }, "target": { "year": 2035, "value": 20, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1.18, "unit": "m³/unit of production" }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.49; p.30", "note": "2025 intensity rose 4% (p.30)." },
+    { "id": "linde-2028-water-management-plans", "category": "water", "type": "increase_to", "description": "Implement water management plans at all high-water-use sites in areas of high water stress by 2028.", "target": { "year": 2028, "value": 100, "unit": "% of sites" }, "latest": { "year": 2025, "value": 33, "unit": "% of sites" }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.49; p.30" },
+    { "id": "linde-2035-zero-waste", "category": "waste", "type": "increase_to", "description": "100 percent of sites participating in the Zero Waste program by 2035.", "target": { "year": 2035, "value": 100, "unit": "% of sites" }, "latest": { "year": 2025, "value": 62, "unit": "% of sites" }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.30; p.57" },
+    { "id": "linde-2050-climate-neutrality", "category": "emissions", "type": "qualitative", "description": "Long-term ambition of climate neutrality looking toward 2050.", "target": { "year": 2050 }, "validation": "not_stated", "source": "linde-sdr-2025", "page": "p.24", "note": "Described as an ambition dependent on systemic change; no scopes or quantified pathway stated." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported in accordance with the GRI Standards for 1 Jan-31 Dec 2025; GRI content index pp.89-97.", "source": "linde-sdr-2025", "page": "p.3; p.14" },
+    { "name": "ISSB", "detail": "ISSB/TCFD index (IFRS S2).", "source": "linde-sdr-2025", "page": "p.14; p.98" },
+    { "name": "TCFD", "detail": "Covered through the combined ISSB/TCFD index.", "source": "linde-sdr-2025", "page": "p.98" },
+    { "name": "SASB", "detail": "SASB Chemicals standard (2018-10) index.", "source": "linde-sdr-2025", "page": "p.15; p.101" },
+    { "name": "TNFD", "detail": "Reporting mapped against TNFD recommendations.", "source": "linde-sdr-2025", "page": "p.15; p.99" },
+    { "name": "CDP", "detail": "Indices cross-reference Linde's 2025 CDP response.", "source": "linde-sdr-2025", "page": "p.98" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c8", "year": 2025, "kind": "ambiguous", "description": "Row '8 - Leased Assets | 53,900 | 54,900 | 60,600' has three values for four year columns (2022-2025); which year is blank is not stated, so no value is recorded.", "source": "linde-sdr-2025", "page": "p.55" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "kind": "ambiguous", "description": "Categories 10 and 11 are reported combined ('10/11 - Use of Sold Products/Processing of Sold Products' 8,153,000 tCO2e) and cannot be separated.", "source": "linde-sdr-2025", "page": "p.55" },
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "other", "description": "Location-based Scope 2 is given only as a rounded narrative figure (20.2 million t CO2e); no prior-year or table value.", "source": "linde-sdr-2025", "page": "p.51" },
+    { "metric": "waste_total", "year": 2025, "kind": "other", "description": "No combined waste total is printed; the derived total adds hazardous and non-hazardous generated (both including lime and byproduct).", "source": "linde-sdr-2025", "page": "pp.56-57" }
+  ],
+  "comparabilityNotes": ["Renewable electricity share (18%) counts only actively sourced renewables; Linde also reports passive grid renewables (8.6 TWh) and a 50% low-carbon share including nuclear.", "Scope 2 excludes power at sites where the customer pays the utility bill (customer-paid power is reported in Scope 3); sites consuming under 1,500 MWh a year are excluded from the GHG inventory (pp.50-51).", "Scope 1 and 2 use the financial control approach (p.84); the reporting scope covers majority-owned entities and certain JVs (p.14).", "From 2025, waste figures include lime byproduct and prior years were recast (p.15); the waste total and diversion rate here are derived.", "Water withdrawal includes seawater (400.0 million m³) and third-party industrial/recycled water (270.1 million m³); fresh water withdrawal was 453.2 million m³."]
+}

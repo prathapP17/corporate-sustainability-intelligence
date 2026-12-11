@@ -1,0 +1,64 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "rockwell-automation",
+    "name": "Rockwell Automation",
+    "legalName": "Rockwell Automation, Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "ROK" }
+    ],
+    "hq": {
+      "city": "Milwaukee",
+      "country": "United States",
+      "lat": 43.04,
+      "lon": -87.91
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Electrical Components & Equipment (industrial automation and digital transformation)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "09-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 30 September (Form 10-K cover: 'For the fiscal year ended September 30, 2026'). Labels follow the calendar year in which the fiscal year ends (FY2025 = October 2024 to September 2025). The latest sustainability report is the '2025 Sustainability Report' (FY2025); it could not be downloaded, so the period it covers is not confirmed from the document."
+    },
+    "website": "https://www.rockwellautomation.com",
+    "sustainabilityPage": "https://www.rockwellautomation.com/en-us/sustainability/report.html"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. Rockwell's Reports and Disclosures page (viewed in the built-in browser on 2026-12-03) lists the 2025 Sustainability Report (esap-br036) and 2025 SASB index (esap-sp008) as the latest documents, hosted on literature.rockwellautomation.com; the report is also at www.rockwellautomation.com/content/dam/.../Rockwell-Automation-Sustainability-Report-2025.pdf. All returned HTTP 403 'Access Denied' (Akamai) to curl and WebFetch. Profile facts (legal name, NYSE ticker ROK, Milwaukee HQ, 30 September fiscal year end) come from the FY2026 Form 10-K on SEC EDGAR (cover page; Item 2 Properties). The 10-K's 'Sustainability' paragraph (Item 7, printed p.16) only refers to the 2025 Sustainability Report and has no environmental metrics.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "rok-10k-fy26",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "rok-10k-fy26", "organisation": "Rockwell Automation, Inc.", "title": "Form 10-K for the fiscal year ended September 30, 2026", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Inline XBRL HTML filing (filed 2026-11-12); extracted text has no page markers. Used for profile facts only; no environmental data." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon).", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon).", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Rockwell's 2025 Sustainability Report and 2025 SASB index (literature.rockwellautomation.com) could not be downloaded (HTTP 403 'Access Denied' to curl and WebFetch). The FY2026 Form 10-K contains no environmental data (searched for greenhouse, Scope 1, Scope 2, emissions, renewable, carbon)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "2025 Sustainability Report (https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br036_-en-p.pdf; also https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/company/about-us/sustainability/Rockwell-Automation-Sustainability-Report-2025.pdf). Download refused: curl -L with a browser user-agent and WebFetch both got HTTP 403 'Access Denied' (Akamai edge) on 2026-12-03, for www.rockwellautomation.com and literature.rockwellautomation.com alike. The PDF opens in the built-in browser, which cannot save it. Needs a manual download into data/external/reports/rockwell-automation/." },
+    { "year": 2025, "kind": "blocked_source", "description": "2025 SASB index (https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/esap-sp008_-en-p.pdf) and 2025 TCFD report (https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/company/about-us/sustainability/ra-tcfd-2025.pdf). Both refused with HTTP 403 'Access Denied' to curl and/or WebFetch on 2026-12-03. Needs a manual download." },
+    { "year": 2026, "kind": "missing", "description": "The FY2026 Form 10-K has only a qualitative 'Sustainability' paragraph referring to the 2025 Sustainability Report; no emissions, energy, water or waste figures, so it cannot replace the sustainability report.", "source": "rok-10k-fy26", "page": "Item 7. MD&A, 'Sustainability' (printed p.16; XHTML, no page markers)" }
+  ],
+  "comparabilityNotes": ["Rockwell's fiscal year ends 30 September; FY2025 covers October 2024 to September 2025, about three months offset from calendar-year reporters."]
+}

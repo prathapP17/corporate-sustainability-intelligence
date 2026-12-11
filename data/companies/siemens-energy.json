@@ -1,0 +1,83 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "siemens-energy",
+    "name": "Siemens Energy",
+    "legalName": "Siemens Energy AG",
+    "listings": [
+      { "exchange": "Frankfurt Stock Exchange (Xetra)", "ticker": "ENR" }
+    ],
+    "hq": {
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Equipment (energy technology: gas turbines, grid technologies, wind power)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "09-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year 2025 = 1 October 2024 to 30 September 2025 (Group Sustainability Statement, PDF p.1)."
+    },
+    "website": "https://www.siemens-energy.com",
+    "sustainabilityPage": "https://www.siemens-energy.com/global/en/home/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Group Sustainability Statement (chapter 2.10 of the Annual Report 2025, printed pp.47-): GHG tables PDF pp.28-30, energy PDF p.27, waste PDF pp.36-37, targets PDF pp.23 and 34.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "siemens-energy-ss-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "scope": "Sustainability Statement audited with limited assurance, except Scope 1 and 2 GHG emissions for FY2025 (reasonable assurance) (PDF p.1)"
+    }
+  },
+  "sources": [
+    { "id": "siemens-energy-ss-2025", "organisation": "Siemens Energy AG", "title": "Group Sustainability Statement 2025 (chapter 2.10 of the Annual Report 2025)", "type": "annual_report", "url": "https://p3.aprimocdn.net/siemensenergy/43565cdd-c8c3-4dcf-b727-b3b000809a5d/H-Group_Sustainability_Statement-pdf_Original%20file.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Excerpt of the Annual Report: PDF p.1 = printed p.47, so PDF page = printed page - 46. Only fiscal year 2025 (and base-year values) are printed in the data tables; no prior-year columns." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "siemens-energy-ss-2025", "assurance": { "level": "limited", "scope": "Sustainability Statement limited assurance; Scope 1 and 2 GHG emissions reasonable assurance (marked [+]) (PDF p.1). Auditor name not stated in this excerpt." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 172468, "unit": "tCO2e", "page": "PDF p.30", "assurance": { "level": "reasonable" }, "reportedWording": "Gross Scope 1 GHG emissions (tCO2eq) 265,722 172,468 [+]", "note": "Printed 'tCO2eq'. Base-year (2019) value 265,722." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 21992, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.30", "assurance": { "level": "reasonable" }, "reportedWording": "Gross market-based Scope 2 GHG emissions (tCO2eq) 174,641 21,992 [+]", "note": "Entire amount is district heat (PDF p.28); electricity is covered by renewable instruments." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF p.30", "note": "The table prints 'Gross location-based Scope 2 GHG emissions (tCO2eq) 281,592' with a single value and '**' (not applicable) in the other columns, so the year of that figure is not clear from the table. See data gaps." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 1394995396, "unit": "tCO2e", "page": "PDF p.30", "reportedWording": "Total Scope 3 GHG emissions (tCO2eq) 1,507,823,422 1,394,995,396", "note": "Dominated by use of sold products (1,385,215,415). Only three categories are reported as significant." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 9001585, "unit": "tCO2e", "page": "PDF p.30", "reportedWording": "Purchased goods and services (tCO2eq) 7,314,000 9,001,585", "note": "Spend-based. Base-year value 7,314,000." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 778396, "unit": "tCO2e", "page": "PDF p.30", "reportedWording": "Upstream transportation and distribution (tCO2eq) 398,000 778,396" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 1385215415, "unit": "tCO2e", "page": "PDF p.30", "reportedWording": "Use of sold products (tCO2eq) 1,500,111,422 1,385,215,415", "note": "Lifetime emissions of products sold in the year, estimated at order intake; over 99% of total emissions (PDF p.29)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1611738, "unit": "MWh", "page": "PDF p.27", "reportedWording": "Total energy consumption (MWh) (calculated as the sum of lines 6, 7 and 11) 1,611,738" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.28", "note": "No percentage of electricity from renewables is printed. The report says the entire electricity consumption is covered by renewable instruments (34% bundled, 66% unbundled certificates), and gives a renewable share of total energy (53%, PDF p.27), which is a different measure." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF pp.1-40", "note": "No water withdrawal data. The ESRS index marks water disclosures (E3-4) as not material; water is described as mainly sanitary and cooling use (PDF p.36)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 151792, "unit": "t", "page": "PDF p.36", "reportedWording": "Siemens Energy generated a total of 151,792 tons of waste from own operations.", "note": "Printed 'tons'; recorded as t. Of which diverted from disposal 123,647 and directed to disposal 28,145 (PDF p.37)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.36-37", "note": "No diversion percentage printed; tonnages diverted (123,647) and disposed (28,145) are given. The report states non-recycled waste is 41% of total (PDF p.36)." }
+  ],
+  "targets": [
+    { "id": "se-scope12-2030", "category": "emissions", "type": "absolute", "description": "At least 60% absolute reduction in Scope 1 and 2 emissions from own operations by 2030, with carbon credits compensating the remaining emissions to achieve climate neutrality by 2030.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 440363, "unit": "tCO2e" }, "target": { "year": 2030, "value": 60, "unit": "% reduction" }, "latest": { "year": 2025, "value": 56, "unit": "% reduction" }, "validation": "not_stated", "source": "siemens-energy-ss-2025", "page": "PDF p.23", "note": "Baseline is the average of FY2018 and FY2019 per footnote; market-based Scope 2. Report says current climate targets are not classified as science-based (PDF p.23)." },
+    { "id": "se-scope3-upstream-2030", "category": "emissions", "type": "intensity", "description": "30% relative reduction in emissions from the supply chain (per million EUR spent).", "scopes": ["3"], "baseline": { "year": 2018, "value": 518, "unit": "tCO2e/million EUR spent" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 24, "unit": "% reduction" }, "validation": "not_stated", "source": "siemens-energy-ss-2025", "page": "PDF p.23", "note": "Baseline recalculated for a methodology revision." },
+    { "id": "se-scope3-downstream-2030", "category": "emissions", "type": "intensity", "description": "At least 50% relative reduction in emissions from sold products (per million EUR order intake).", "scopes": ["3"], "baseline": { "year": 2019, "value": 46314, "unit": "tCO2e/million EUR order intake" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 49, "unit": "% reduction" }, "validation": "not_stated", "source": "siemens-energy-ss-2025", "page": "PDF p.23", "note": "Baseline is the average of FY2018 and FY2019." },
+    { "id": "se-zero-landfill-2030", "category": "waste", "type": "absolute", "description": "Zero waste to landfill by 2030 for own operations.", "target": { "year": 2030 }, "validation": "not_stated", "source": "siemens-energy-ss-2025", "page": "PDF p.34" },
+    { "id": "se-recycling-2030", "category": "waste", "type": "increase_to", "description": "Recycling rate of at least 90% for operational waste by 2030 (excluding remediation and construction waste).", "target": { "year": 2030, "value": 90, "unit": "% recycled" }, "validation": "not_stated", "source": "siemens-energy-ss-2025", "page": "PDF p.34" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Prepared in accordance with CSRD and ESRS", "source": "siemens-energy-ss-2025", "page": "PDF p.1" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "ambiguous", "description": "Gross location-based Scope 2 is printed once (281,592) in a column layout where the base-year and FY2025 columns cannot be told apart; total GHG (location-based) 1,395,449,455 is shown without a base-year counterpart.", "source": "siemens-energy-ss-2025", "page": "PDF p.30" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable share of electricity is printed; only the share of total energy (53%).", "source": "siemens-energy-ss-2025", "page": "PDF pp.27-28" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water disclosures are marked not material in the ESRS index; no withdrawal or consumption data.", "source": "siemens-energy-ss-2025", "page": "PDF p.36" },
+    { "kind": "other", "description": "Only the Sustainability Statement excerpt was used; the separate Annual Report assurance opinion naming the auditor was not in the file.", "source": "siemens-energy-ss-2025", "page": "PDF p.1" }
+  ],
+  "comparabilityNotes": ["Scope 3 total is dominated by estimated lifetime use-phase emissions of products sold in the year (about 99%), a method that differs from peers that report operational downstream use.", "Scope 3 reports only three significant categories (1, 4, 11); other categories were excluded as not material.", "Scope 1 and 2 are reasonably assured; other disclosures limited assurance.", "Fiscal year ends 30 September; no prior-year columns are printed."]
+}

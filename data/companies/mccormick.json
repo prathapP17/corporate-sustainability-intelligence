@@ -1,0 +1,102 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "mccormick",
+    "name": "McCormick",
+    "legalName": "McCormick & Company, Incorporated",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "MKC" }
+    ],
+    "hq": {
+      "city": "Hunt Valley",
+      "country": "United States",
+      "lat": 39.49,
+      "lon": -76.64
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats (herbs, spices and flavors)",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "11-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ended 30 November 2025; the PLP report covers performance during the fiscal year ended November 30, 2025 (PLP report PDF p.9)."
+    },
+    "website": "https://www.mccormickcorporation.com",
+    "sustainabilityPage": "https://www.mccormickcorporation.com/responsibility/purpose-led-performance/esg-reporting-and-data"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the McCormick Metrics Table 2025 update (PDF pp.1-3) with targets and progress from the 2025 Purpose-led Performance report (PDF pp.7-10) and the SASB table (PDF pp.1-2). Headquarters (Hunt Valley, Maryland) is not stated in the downloaded documents; it is taken from the company's public profile and should be confirmed.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "mccormick-metrics-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "PLP report PDF p.9 says assurance (AA1000AS, moderate) of Scope 1, Scope 2 market, Scope 3 and water withdrawals was still underway at publication."
+    }
+  },
+  "sources": [
+    { "id": "mccormick-metrics-2025", "organisation": "McCormick & Company, Incorporated", "title": "McCormick Metrics Table, 2025 update", "type": "esg_data_book", "url": "https://mccormick.widen.net/s/qdxr7jzq8h/2025_-Metrics-Table", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Three columns 2025 | 2024 | 2023. PDF page equals printed page plus one. Thousands separated by commas." },
+    { "id": "mccormick-plp-2025", "organisation": "McCormick & Company, Incorporated", "title": "2025 Purpose-led Performance (PLP) Progress Report", "type": "sustainability_report", "url": "https://mccormick.widen.net/s/gl98jz5gs2/2025_plp_report_final", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Short narrative report with goal performance table (PDF p.10). Page footers are offset by one from PDF pages." },
+    { "id": "mccormick-sasb-2025", "organisation": "McCormick & Company, Incorporated", "title": "McCormick SASB Table, 2025 update", "type": "esg_data_book", "url": "https://mccormick.widen.net/s/dv7zqt8t98/2025_sasb-table", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "FB-PF disclosures 2025 | 2024 | 2023." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "mccormick-metrics-2025", "assurance": { "level": "not_stated", "scope": "Assurance was still underway at publication (PLP PDF p.9)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 38851, "unit": "tCO2e", "page": "PDF p.1", "reportedWording": "Total Gross direct (Scope 1) GHG emissions | 38,851 | 38,855 | 38,284" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 38855, "unit": "tCO2e", "page": "PDF p.1" },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 38284, "unit": "tCO2e", "page": "PDF p.1" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 36052, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.1", "reportedWording": "Market Based | 36,052 | 40,691 | 42,100" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 40691, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.1" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 42100, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.1" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 78977, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.1", "reportedWording": "Location Based | 78,977 | 94,185 | 92,577" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 94185, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.1" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 92577, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.1" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 3826409, "unit": "tCO2e", "page": "PDF p.1", "reportedWording": "Total Gross other indirect (Scope 3) GHG emissions | 3,826,409 | 4,054,530 | 4,095,043", "note": "Excludes biogenic CO2 (reported separately: 165,239 tCO2e in 2025). Prior years recalculated in 2025 to SBTi FLAG guidance (PLP PDF p.7)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 4054530, "unit": "tCO2e", "page": "PDF p.1", "note": "Restated; latest report's figure." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 4095043, "unit": "tCO2e", "page": "PDF p.1", "note": "Restated; latest report's figure." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 436850, "unit": "MWh", "page": "PDF p.1", "reportedWording": "Total Energy consumption within the organization in MWh | Megawatt hours | 436,850 | 419,694 | 416,047", "note": "Component lines on the same page do not reconcile with this total; see data gap." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 419694, "unit": "MWh", "page": "PDF p.1" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 416047, "unit": "MWh", "page": "PDF p.1" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.1", "note": "Metrics table prints 'Percentage of grid electricity' (36%) and 'Percentage of renewable energy' (33%, of all energy), not a share of electricity; SASB table PDF p.1 repeats them. No renewable share of electricity found." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 2439, "unit": "ML", "page": "PDF p.3", "reportedWording": "Total | Megaliters (ML) | 2,439 | 2,285 | 2,378" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 2285, "unit": "ML", "page": "PDF p.3" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 2378, "unit": "ML", "page": "PDF p.3" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 196, "unit": "ML", "page": "PDF p.2", "reportedWording": "Total amount of water consumption from all areas | Megaliters (ML) | 196 | 190 | 239" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 190, "unit": "ML", "page": "PDF p.2" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 102754, "unit": "t", "page": "PDF p.2", "reportedWording": "Total weight of waste generated | hazardous: | Metric tons (t) | 102,754 | 102,066 | 94,252", "note": "Row is labelled non-hazardous; equals recycled (82,239) plus not recycled (20,515) on the same page. Hazardous waste is not separately reported." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 102066, "unit": "t", "page": "PDF p.2" },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 94252, "unit": "t", "page": "PDF p.2" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 80, "unit": "%", "page": "PDF p.10", "source": "mccormick-plp-2025", "reportedWording": "Solid waste recycling | 85% | 2030 | 80% | 75% | 69%", "note": "Recycling and recovery rate of solid waste from facilities. The text on PDF p.8 says 80% diverted from landfill 'up from 73% in 2024', versus 75% in the table." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "note": "Searched the Metrics Table pp.1-10, the SASB table pp.1-2 and the PLP report pp.1-10; no deforestation-free share is printed." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 80, "unit": "%", "page": "PDF p.8", "source": "mccormick-plp-2025", "reportedWording": "we sustained 80% circular packaging for the", "note": "Plastic packaging that can be reused, recycled or repurposed, as submitted to the Ellen MacArthur Foundation; reflects the latest full year for which data was available (PLP PDF p.10 footnote 5)." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "note": "Searched the Metrics Table, the SASB table (FB-PF-410a.2 is narrative only) and the PLP report; no virgin plastic weight printed (only 6% post-consumer recycled content, PLP PDF p.8)." }
+  ],
+  "targets": [
+    { "id": "mccormick-scope12-2030", "category": "emissions", "type": "absolute", "description": "42% absolute reduction in greenhouse gas emissions (Scope 1 and 2) from our facilities by 2030.", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 40, "unit": "% reduction" }, "validation": "sbti_validated", "source": "mccormick-plp-2025", "page": "PDF p.7; PDF p.10", "note": "PLP PDF p.7: 'greenhouse gas reduction targets are validated by the Science Based Targets initiative (SBTi)'. Baseline 2020, recalculated in 2024/2025." },
+    { "id": "mccormick-scope3-2030", "category": "emissions", "type": "absolute", "description": "42% absolute reduction in greenhouse gas emissions (Scope 3) by 2030.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 9, "unit": "% reduction" }, "validation": "sbti_validated", "source": "mccormick-plp-2025", "page": "PDF p.7; PDF p.10" },
+    { "id": "mccormick-water-2030", "category": "water", "type": "absolute", "description": "25% reduction in water use from our facilities by 2030.", "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 2, "unit": "% reduction" }, "validation": "not_stated", "source": "mccormick-plp-2025", "page": "PDF p.10", "note": "Footnote 4 on PDF p.10: measured versus a 2020 baseline (recalculated in 2024)." },
+    { "id": "mccormick-waste-2030", "category": "waste", "type": "increase_to", "description": "85% recycling and recovery of solid waste from our facilities by 2030.", "target": { "year": 2030, "value": 85, "unit": "%" }, "latest": { "year": 2025, "value": 80, "unit": "%" }, "validation": "not_stated", "source": "mccormick-plp-2025", "page": "PDF p.10" },
+    { "id": "mccormick-plastic-2030", "category": "materials", "type": "increase_to", "description": "100% of plastics packaging that can be reused, recycled or repurposed by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 80, "unit": "%" }, "validation": "not_stated", "source": "mccormick-plp-2025", "page": "PDF p.10" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "mccormick-plp-2025", "page": "PDF p.9" },
+    { "name": "SASB", "source": "mccormick-plp-2025", "page": "PDF p.9" },
+    { "name": "TCFD", "source": "mccormick-plp-2025", "page": "PDF p.9" },
+    { "name": "CDP", "source": "mccormick-plp-2025", "page": "PDF p.9" }
+  ],
+  "dataGaps": [
+    { "metric": "energy_total", "year": 2025, "kind": "ambiguous", "description": "The 2025 total (436,850 MWh) is not the sum of the component lines printed on the same page (electricity 221,129 + steam 5,969 = 227,098 labelled 'Total'; renewable fuel 101,508 and non-renewable fuel 209,753), and the SASB table shows 227,098 as the energy total. Footnote 3 says values were revised for unit consistency. The largest printed 'within the organization in MWh' total is recorded; a person should confirm.", "source": "mccormick-metrics-2025", "page": "PDF p.1" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Only the share of grid electricity (36%) and the share of renewable energy (33%) are printed; neither is a renewable share of electricity.", "source": "mccormick-metrics-2025", "page": "PDF p.1" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Independent assurance of Scope 1, Scope 2 market, Scope 3 and water withdrawal was still in progress at publication; the Independent Assurance Statement was not part of the downloaded documents.", "source": "mccormick-plp-2025", "page": "PDF p.9" }
+  ],
+  "comparabilityNotes": ["Fiscal year ends 30 November; FY2025 data covers December 2024 to November 2025.", "Scope 1 to 3 history was recalculated in 2025 to SBTi FLAG guidance; Scope 3 excludes biogenic CO2 (reported separately).", "Energy total does not reconcile with its component lines (see data gaps).", "Waste is non-hazardous waste generated; the diversion rate is a recycling and recovery rate of facility solid waste."]
+}

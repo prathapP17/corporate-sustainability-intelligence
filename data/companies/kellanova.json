@@ -1,0 +1,88 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "kellanova",
+    "name": "Kellanova",
+    "legalName": "Kellanova",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "K" }
+    ],
+    "hq": {
+      "city": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The GRI index and CDP response report environmental data by calendar year (CDP past-year end date 12/31/2023). FY2024 = calendar 2024."
+    },
+    "website": "https://www.kellanova.com",
+    "sustainabilityPage": "https://betterdayspromise.kellanova.com"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Kellanova (formerly Kellogg Company) has not published a stand-alone Social and Environmental Report on its Better Days Promise site that could be downloaded; the 2024/2025 reporting set (published October 2025) was used instead: the 2025 TCFD Report (Scope 1 and 2, PDF p.19), the 2025 GRI Index (energy, water, waste, PDF pp.26, 30, 34, 42) and the 2025 CDP Corporate Questionnaire (Scope 3, PDF pp.212-222, 409). Mars, Incorporated agreed to acquire Kellanova (GRI p.1); no newer report was found.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "kellanova-gri-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "kellanova-gri-2025", "organisation": "Kellanova", "title": "2025 Global Reporting Initiative (GRI) Index (published October 2025)", "type": "sustainability_report", "url": "https://betterdayspromise.kellanova.com/image/Kellanova_GRI_2025.pdf", "accessed": "2026-12-11", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Printed 'N of 59' page numbers equal PDF pages. Tables columns are 2024 | 2023 | 2022 | 2021. The report says 2024 verification is not ready yet (p.2); the water, energy and waste notes say 2024 is not verified yet." },
+    { "id": "kellanova-tcfd-2025", "organisation": "Kellanova", "title": "2025 Climate-related Financial Risk Report (TCFD)", "type": "sustainability_report", "url": "https://betterdayspromise.kellanova.com/image/Kellanova_TCFD_2025.pdf", "accessed": "2026-12-11", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Two-column layout; extracted text interleaves columns." },
+    { "id": "kellanova-cdp-2025", "organisation": "Kellanova", "title": "CDP Corporate Questionnaire 2025 (company response, published on its own site)", "type": "sustainability_report", "url": "https://betterdayspromise.kellanova.com/image/Kellanova_CDP_Corporate_2025.pdf", "accessed": "2026-12-11", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Company's own questionnaire response, used for values only. Numbers sometimes follow a page marker (value printed at top of the next page)." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "sustainability_report", "source": "kellanova-gri-2025", "assurance": { "level": "not_stated" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 337470, "unit": "tCO2e", "source": "kellanova-tcfd-2025", "page": "PDF p.19", "reportedWording": "Scope 1 | 337,470 | Activity Type | (MTCO2e) | (MTCO2e)", "note": "Includes biomass emissions; excludes refrigerants and process emissions (CDP 7.22.4). The GRI index (PDF p.34) shows a different figure of 347,232; see data gaps." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 91163, "unit": "tCO2e", "scope2Method": "market", "source": "kellanova-tcfd-2025", "page": "PDF p.19", "reportedWording": "Scope 2 (Market-based) | 91,163 | Offices | 6,499 | 2,561" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 339059, "unit": "tCO2e", "scope2Method": "location", "source": "kellanova-tcfd-2025", "page": "PDF p.19", "reportedWording": "Scope 2 (Location-based) | 339,059 | Manufacturing sites | 306,707 | 68,896" },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 6382431, "unit": "tCO2e", "source": "kellanova-cdp-2025", "page": "PDF p.409", "reportedWording": "(7.53.1.76) Total Scope 3 emissions in reporting year covered by target (metric tons CO2e)", "note": "CDP 7.53.1.76 total covered by the Scope 3 target (equals the sum of the CDP 7.8 categories, which Kellanova says the target covers). The GRI index (PDF p.36) prints a different 5,842,781 tCO2e; see data gaps." },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 4115575, "unit": "tCO2e", "source": "kellanova-cdp-2025", "page": "PDF p.213", "reportedWording": "4115575" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 9321472, "unit": "GJ", "page": "PDF p.26", "reportedWording": "9,321,472 | 9,626,475 | 10,386,181 | 10,174,838", "note": "Total energy consumption within the organisation; 2024 not yet verified (p.26)." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 9626475, "unit": "GJ", "page": "PDF p.26" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "not_found", "page": "PDF pp.25-27", "note": "GRI 302-1 gives fuel and total electricity (3,155,219 GJ) but no renewable share of electricity; the TCFD report states only a goal of 100% renewable electricity (PDF p.22). No percentage was found." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 5593.63, "unit": "ML", "page": "PDF p.30", "reportedWording": "Total Water Withdrawl | 5,593.63 | 5,564.937 | 6,275.643 | 6,116.979", "note": "2024 not yet verified (p.31)." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 5564.937, "unit": "ML", "page": "PDF p.30" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2130.65, "unit": "ML", "page": "PDF p.34", "reportedWording": "Total water consumption | 2,130.65 | 1,965.31 | 2,105.375 | 2,357.295" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 214203.24, "unit": "t", "page": "PDF p.42", "reportedWording": "Total Waste | 214,203.24 | 213,202.27 | 253,998.01 | 235,968.65", "note": "Includes food and organic waste sent to animal feed (150,206.58 t)." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 213202.27, "unit": "t", "page": "PDF p.42" },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "not_found", "page": "PDF pp.42-44", "note": "No diversion percentage is printed; the 306-4 and 306-5 tables use inconsistent categories (animal feed and composting appear under disposal), so no rate was derived." },
+    { "metric": "fb_deforestation_free_share", "year": 2024, "state": "not_found", "page": "PDF pp.18, 44-45", "note": "GRI index states a no-deforestation commitment by 31 Dec 2025 but prints no share of supply chains assessed deforestation-free." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "not_found", "page": "PDF p.25", "note": "Only an all-packaging recyclable-at-scale share is given for 2023 (73%); 2024 is 'No response provided'. Not a plastic-packaging share, so not recorded." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2024, "state": "not_found", "page": "PDF pp.24-25", "note": "No virgin plastic weight in the GRI index; it says Kellanova has no recycled content in its plastic packaging (p.24)." }
+  ],
+  "targets": [
+    { "id": "kellanova-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions 66.5% by 2030 from a 2015 base year.", "scopes": ["1", "2"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 66.5, "unit": "%" }, "validation": "sbti_validated", "source": "kellanova-gri-2025", "page": "PDF p.18", "note": "GRI p.18 says the net-zero target is approved by the SBTi." },
+    { "id": "kellanova-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 GHG emissions 25% by 2030 from a 2015 base year.", "scopes": ["3"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 25, "unit": "%" }, "validation": "sbti_validated", "source": "kellanova-gri-2025", "page": "PDF p.18" },
+    { "id": "kellanova-netzero-2050", "category": "emissions", "type": "net_zero", "description": "Reach net-zero GHG emissions across the value chain by 2050 (Scope 1 and 2 -90% and Scope 3 -90% from 2015).", "scopes": ["1", "2", "3"], "baseline": { "year": 2015 }, "target": { "year": 2050 }, "validation": "sbti_validated", "source": "kellanova-gri-2025", "page": "PDF p.18" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "kellanova-gri-2025", "page": "PDF p.1" },
+    { "name": "TCFD", "source": "kellanova-tcfd-2025", "page": "PDF p.1" },
+    { "name": "CDP", "source": "kellanova-cdp-2025" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope1", "year": 2024, "kind": "ambiguous", "description": "GRI index shows 347,232 tCO2e (and an identical value for two columns) whereas the TCFD report and CDP 7.22.1 show 337,470 tCO2e. The TCFD/CDP figure is used. Same for Scope 2 market (GRI 101,288 vs 91,163). A reviewer should confirm.", "source": "kellanova-gri-2025", "page": "PDF pp.34-35" },
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "ambiguous", "description": "GRI index prints 5,842,781 tCO2e Scope 3, CDP prints a 6,382,431 total covered by target (category sum). The CDP figure is used because it includes the 2024 downstream warehousing and retail emissions.", "source": "kellanova-gri-2025", "page": "PDF p.36" },
+    { "year": 2024, "kind": "missing", "description": "The 2024 verification statement is not published on the site; GRI p.2 links only 2023 statements (Apex Companies). CDP says limited assurance ISO 14064-3 for FY24, but the statement was not available, so assurance is not_stated.", "source": "kellanova-gri-2025", "page": "PDF p.2" },
+    { "kind": "missing", "description": "No stand-alone Social and Environmental Report PDF was found on betterdayspromise.kellanova.com; the GRI index, TCFD report and CDP response were used.", "source": "kellanova-gri-2025" }
+  ],
+  "comparabilityNotes": ["Scope 1 and 2 are operational control and include all entities except joint ventures in West Africa and China (GRI p.2).", "2024 energy, water and waste data are marked not yet verified in the GRI index.", "Scope 1 includes biogenic biomass emissions; Scope 3 for 2024 adds downstream warehousing and retail emissions not previously counted (CDP)."]
+}

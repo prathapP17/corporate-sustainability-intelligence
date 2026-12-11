@@ -1,0 +1,87 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "general-mills",
+    "name": "General Mills",
+    "legalName": "General Mills, Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "GIS" }
+    ],
+    "hq": {
+      "city": "Minneapolis",
+      "country": "United States",
+      "lat": 44.98,
+      "lon": -93.27
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "05-25",
+      "labelConvention": "end_year",
+      "note": "Fiscal 2025 = 52 weeks ended May 25, 2025 (PDF p.14). The report is titled Global Responsibility Report 2026 and covers fiscal 2025."
+    },
+    "website": "https://www.generalmills.com",
+    "sustainabilityPage": "https://www.generalmills.com/how-we-make-it/global-responsibility"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Global Responsibility Report 2026 (fiscal 2025): GHG table PDF p.83, key manufacturing metrics and renewable electricity PDF p.85, SASB table PDF p.91, progress PDF p.42. Scope 1-3 verified by Apex Companies, LLC (assurance level not stated).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "general-mills-grr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "provider": "Apex Companies, LLC",
+      "scope": "Scope 1, 2 and 3 GHG emissions 'verified' (level not stated); other data not externally verified unless noted (PDF pp.14, 83)"
+    }
+  },
+  "sources": [
+    { "id": "general-mills-grr-2026", "organisation": "General Mills, Inc.", "title": "Global Responsibility Report 2026 (fiscal 2025)", "type": "sustainability_report", "url": "https://globalresponsibility.generalmills.com/general-mills-global-responsibility-2026.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF pages. Manufacturing table values are in thousands (except rates). SASB table text cites the manufacturing table as 'page 86' but it is on page 85." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "general-mills-grr-2026", "assurance": { "level": "not_stated", "provider": "Apex Companies, LLC", "scope": "Scope 1, 2 and 3 GHG emissions verified" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 340000, "unit": "tCO2e", "page": "PDF p.83", "reportedWording": "Scope 1 339,000 332,000 340,000 332,000", "note": "GHG Protocol column (340,000); SBTi target boundary column shows 339,000." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 16000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.83", "reportedWording": "Scope 2 (market-based) 16,000 461,000 16,000 461,000" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF pp.42, 83", "note": "Only market-based Scope 2 is reported (pp.42, 83); no location-based figure found in the data tables or GHG pages." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 14866000, "unit": "tCO2e", "page": "PDF p.83", "reportedWording": "Scope 3 10,613,000 11,931,000 14,866,000 16,827,000", "note": "GHG Protocol column (includes Category 15 Investments); SBTi target boundary Scope 3 is 10,613,000." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 9500230, "unit": "GJ", "coverage": "Owned production facilities", "page": "PDF p.91", "reportedWording": "Total energy usage in fiscal 2025 for our owned production facilities was 9,500,230 gigajoules (GJ)" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 9216, "unit": "thousand GJ", "coverage": "Owned production facilities", "page": "PDF p.85", "reportedWording": "Energy usage (GJ) 9,608 9,259 9,216 9,500", "note": "Printed in thousands of GJ in the manufacturing data table; four columns, fiscal 2022-2025, so 9,216 is fiscal 2024." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 98, "unit": "%", "page": "PDF p.85", "reportedWording": "Total General Mills 1,219,678 1,249,320 98%", "note": "Share of electricity use covered by energy attribute certificates (mostly VPPA RECs) plus onsite renewables; all globally owned or controlled facilities (manufacturing, R&D, offices, warehouses, shops)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 9350, "unit": "thousand m3", "coverage": "Wholly owned or controlled production facilities", "page": "PDF p.85", "reportedWording": "Total freshwater withdrawal (cubic meters)*** 14,322 9,721 9,217 9,350" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 9217, "unit": "thousand m3", "coverage": "Wholly owned or controlled production facilities", "page": "PDF p.85" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 2766, "unit": "thousand m3", "coverage": "Wholly owned or controlled production facilities", "page": "PDF p.85", "reportedWording": "Total water consumption (cubic meters)*** 5,833 3,263 2,701 2,766", "note": "SASB table (p.91) gives 2,765,520 cubic meters." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2701, "unit": "thousand m3", "coverage": "Wholly owned or controlled production facilities", "page": "PDF p.85" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 283, "unit": "kt", "coverage": "Wholly owned or controlled production facilities; excludes construction and non-production waste", "page": "PDF p.85", "reportedWording": "Solid waste (metric tons)**** 329 394 265 283", "note": "Table is stated 'In thousands', so 283 thousand metric tons." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 265, "unit": "kt", "coverage": "Wholly owned or controlled production facilities; excludes construction and non-production waste", "page": "PDF p.85" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF p.85", "note": "Report gives recycled 90%, energy recovery 8% and disposal 2% of waste; no single diversion rate is stated, and none is derived here." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.84, 91", "note": "Reported separately by commodity (palm oil 96.8%, cocoa and chocolate 88.0%, fiber packaging 99.6%); no combined primary-supply-chain share." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_found", "page": "PDF pp.84, 91", "note": "95% of all packaging (by weight) is designed to be recyclable or reusable; not a plastic-packaging-only figure, so not recorded against this metric." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF pp.58-60, 84", "note": "Packaging composition by weight is given as percentages (9% plastic); virgin plastic weight not found." }
+  ],
+  "targets": [
+    { "id": "general-mills-ghg-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute GHG emissions across the full value chain 30% by 2030 (vs 2020 baseline) and reach net zero by 2050.", "scopes": ["1", "2", "3"], "baseline": { "year": 2020, "value": 12.7, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 14, "unit": "% reduction" }, "validation": "not_stated", "source": "general-mills-grr-2026", "page": "PDF pp.42, 83", "note": "Goals are described as renewed in alignment with SBTi FLAG guidance (p.42); the report does not use the word validated here." },
+    { "id": "general-mills-scope12", "category": "emissions", "type": "absolute", "description": "Scope 1 and 2 (market-based) reduction target of 42%.", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 0.8, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 55, "unit": "% reduction" }, "validation": "not_stated", "source": "general-mills-grr-2026", "page": "PDF p.42" },
+    { "id": "general-mills-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Address 100% of electricity use for global operations by 2030 through direct operational measures and renewable energy certificates.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 98, "unit": "%" }, "validation": "not_stated", "source": "general-mills-grr-2026", "page": "PDF p.85" },
+    { "id": "general-mills-zero-landfill", "category": "waste", "type": "increase_to", "description": "Achieve zero waste to landfill at all owned production facilities by 2025.", "target": { "year": 2025, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 100, "unit": "%" }, "validation": "not_stated", "source": "general-mills-grr-2026", "page": "PDF p.85" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "general-mills-grr-2026", "page": "PDF p.88" },
+    { "name": "SASB", "source": "general-mills-grr-2026", "page": "PDF p.91" },
+    { "name": "TCFD", "source": "general-mills-grr-2026", "page": "PDF p.41" },
+    { "name": "CDP", "source": "general-mills-grr-2026", "page": "PDF p.41" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "missing", "description": "No location-based Scope 2 figure; company reports market-based only.", "source": "general-mills-grr-2026", "page": "PDF p.83" }
+  ],
+  "comparabilityNotes": ["Scope 1-3 use operational control and the GHG Protocol column of the GHG table; the SBTi-boundary column differs slightly (Scope 3 excludes Category 15).", "Energy, water and waste cover wholly owned or controlled production facilities only, while the 98% renewable electricity share covers all owned or controlled facilities.", "Manufacturing table values are printed in thousands.", "Fiscal 2025 ended May 25, 2025; the report is titled 2026."]
+}

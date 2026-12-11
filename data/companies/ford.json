@@ -1,0 +1,93 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "ford",
+    "name": "Ford Motor",
+    "legalName": "Ford Motor Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "F" }
+    ],
+    "hq": {
+      "city": "Dearborn",
+      "country": "United States",
+      "lat": 42.32,
+      "lon": -83.18
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2026 Sustainability Statement covers the year ended December 31, 2025 (assurance report, PDF p.91); its tables show 2024 and 2025 columns."
+    },
+    "website": "https://corporate.ford.com",
+    "sustainabilityPage": "https://corporate.ford.com/social-impact/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from Ford's 2026 Sustainability Statement (ESRS-based, voluntary; limited assurance by PricewaterhouseCoopers LLP), E1 data tables PDF pp.50-56 and targets PDF pp.31-41. Listing and HQ from the cover of the FY2025 Form 10-K (SEC EDGAR). The 2026 Integrated Sustainability and Financial Report (which may hold water, waste and EV sales data) could not be downloaded; see dataGaps.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "ford-ss-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers LLP",
+      "scope": "Limited assurance review of the whole Sustainability Statement, year ended 31 December 2025 (PDF pp.91-92)"
+    }
+  },
+  "sources": [
+    { "id": "ford-ss-2026", "organisation": "Ford Motor Company", "title": "2026 Sustainability Statement (Helping Build a Better World)", "type": "sustainability_report", "url": "https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-sustainability-statement.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "93-page PDF. curl got HTTP 403 (Akamai); saved via WebFetch per protocol step 2. Printed page numbers equal PDF page numbers. Tables list 2024 then 2025; comma thousands separators. GHG in thousand metric tons CO2e, energy in megawatt hours." },
+    { "id": "ford-10k-2025", "organisation": "Ford Motor Company", "title": "Form 10-K for the fiscal year ended December 31, 2025", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for legal name, NYSE ticker and principal executive offices (cover page), and searched for EV unit volumes (none by powertrain; only total wholesales by market and a Model e wholesale growth percentage)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "ford-ss-2026", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers LLP", "scope": "Whole Sustainability Statement as of and for the year ended 31 December 2025, AICPA AT-C 105/210 and ISAE 3000 (Revised) (PDF pp.91-92)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 1006, "unit": "ktCO2e", "page": "PDF p.52", "reportedWording": "Gross Scope 1 GHG emissions | 2, 3 | E1-6 44a & 48a | 921 | 1,006", "note": "Consolidated accounting group; no Scope 1 from unconsolidated investees under operational control." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 921, "unit": "ktCO2e", "page": "PDF p.52", "note": "Restated in the 2026 Statement from 870 kt (footnote 3, immaterial adjustments)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 2041, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.53", "reportedWording": "Gross location-based GHG emissions | 3 | E1-6 49a | 2,174 | 2,041" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 2174, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.53", "note": "Restated from 2,076 kt (footnote 3)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1165, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.53", "reportedWording": "Gross market-based GHG emissions | 3 | E1-6 49b | 1,281 | 1,165" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1281, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.53", "note": "Restated from 1,183 kt (footnote 3)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 335383, "unit": "ktCO2e", "page": "PDF p.54", "reportedWording": "Total gross indirect Scope 3 GHG emissions | E1-6 44c | 354,140 | 335,383", "note": "Covers only the four categories Ford deems significant (1, 4, 11, 15); the other 11 are not reported (footnote 1)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 354140, "unit": "ktCO2e", "page": "PDF p.54", "note": "2025 methodology changes to categories 1, 4 and 15 were not applied to 2024 (footnotes 4-6)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 42820, "unit": "ktCO2e", "page": "PDF p.54", "reportedWording": "Category 1 — Supply chain emissions | 4 | E1-6 51 | 43,167 | 42,820", "note": "Purchased goods and services 41,359 + service components 1,461 (new in 2025)." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 2461, "unit": "ktCO2e", "page": "PDF p.54", "reportedWording": "Category 4 — Upstream transportation and distribution | 5, 6 | E1-6 51 | 2,873 | 2,461", "note": "Method updated in 2025 (10% contingency removed; unconsolidated investees moved to category 15); 2024 not revised." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 276085, "unit": "ktCO2e", "page": "PDF p.54", "reportedWording": "Category 11 — Use of sold products — vehicle use (WTW) | E1-6 51 | 292,127 | 276,085", "note": "Well-to-wheels." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 14017, "unit": "ktCO2e", "page": "PDF p.54", "reportedWording": "Category 15 — Investments | 6 | E1-6 51 | 15,972 | 14,017", "note": "Includes Scope 1+2 of unconsolidated investee facilities (100%) and equity-share category 4 and 11 emissions of investees." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 10869498, "unit": "MWh", "page": "PDF p.50", "reportedWording": "Total energy consumption (megawatt hours) | 1 | E1-5 37 | 10,275,911 | 10,869,498", "note": "Consolidated accounting group, manufacturing and non-manufacturing facilities." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 10275911, "unit": "MWh", "page": "PDF p.50" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.35, 41, 50", "note": "No renewable share of electricity printed. The energy table (PDF p.50) gives renewable share of total energy (20%) and combines electricity with heat, steam and cooling, so no electricity-only share can be derived. Ford reports 71.4% carbon-free electricity for global manufacturing plants (PDF pp.35, 41), which includes nuclear." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF p.84", "note": "The Sustainability Statement does not report water metrics: ESRS index marks E3-4 water consumption 'Not material per 2025 Double Materiality Assessment'. The 2026 Integrated Report, which may contain water data, could not be downloaded (see dataGaps)." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF p.84", "note": "E3-4 marked not material in the Sustainability Statement ESRS index; Integrated Report not obtainable." },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "page": "PDF p.84", "note": "The Sustainability Statement does not report waste totals: ESRS index marks E5-5 resource outflows 'Not material per 2025 Double Materiality Assessment'. The 2026 Integrated Report could not be downloaded (see dataGaps)." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "not_found", "source": "ford-10k-2025", "note": "No BEV unit volumes in the Sustainability Statement or the FY2025 10-K (10-K gives total wholesales by market and says Model e wholesales rose 69%, with no units). The Integrated Report could not be downloaded." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "not_found", "source": "ford-10k-2025", "note": "No electrified (HEV/PHEV/BEV) unit volumes in the Sustainability Statement or the FY2025 10-K. The Integrated Report could not be downloaded." }
+  ],
+  "targets": [
+    { "id": "ford-vehicle-use-2035", "category": "emissions", "type": "intensity", "description": "Reduce vehicle use (well-to-wheels) GHG emissions 50% per vehicle km by 2035 vs 2019 (key markets: U.S., EU and U.K., China).", "scopes": ["3"], "baseline": { "year": 2019, "value": 330, "unit": "gCO2e/km" }, "target": { "year": 2035, "value": 50, "unit": "% reduction (gCO2e/km)" }, "latest": { "year": 2025, "value": 309, "unit": "gCO2e/km" }, "validation": "sbti_validated", "source": "ford-ss-2026", "page": "PDF pp.31-32", "note": "Report calls the 2035 targets 'SBTi accredited' (p.31) and states the vehicle use target is approved by SBTi; Ford says it is reassessing its targets. 2030 absolute reference target: 28% vs 2019." },
+    { "id": "ford-operations-2035", "category": "emissions", "type": "absolute", "description": "Reduce global operations Scope 1 and 2 (market-based) GHG emissions, including unconsolidated investee facilities, 76% by 2035 vs 2017.", "scopes": ["1", "2"], "baseline": { "year": 2017, "value": 4.64, "unit": "MtCO2e" }, "target": { "year": 2035, "value": 76, "unit": "% reduction" }, "latest": { "year": 2025, "value": 2.63, "unit": "MtCO2e" }, "validation": "sbti_validated", "source": "ford-ss-2026", "page": "PDF pp.31-32, 39", "note": "1.5°C pathway; 2030 absolute reference target 55%. Ford is reassessing its targets (PDF p.31)." },
+    { "id": "ford-manufacturing-2028", "category": "emissions", "type": "absolute", "description": "Reduce global manufacturing GHG emissions 46% by 2028 vs 2017.", "scopes": ["1", "2"], "baseline": { "year": 2017, "value": 3.98, "unit": "MtCO2e" }, "target": { "year": 2028, "value": 46, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1.88, "unit": "MtCO2e" }, "validation": "self_declared", "source": "ford-ss-2026", "page": "PDF p.32" },
+    { "id": "ford-supply-chain-2030", "category": "emissions", "type": "absolute", "description": "Reduce supply chain GHG emissions 25% by 2030 vs 2023.", "scopes": ["3"], "baseline": { "year": 2023, "value": 43.8, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 41.4, "unit": "MtCO2e" }, "validation": "self_declared", "source": "ford-ss-2026", "page": "PDF p.32" },
+    { "id": "ford-cfe-2035", "category": "energy", "type": "increase_to", "description": "100% carbon-free electricity in all manufacturing facilities globally by 2035; interim 77% by 2028.", "target": { "year": 2035, "value": 100, "unit": "% carbon-free electricity" }, "latest": { "year": 2025, "value": 71.4, "unit": "% carbon-free electricity" }, "validation": "self_declared", "source": "ford-ss-2026", "page": "PDF pp.31, 35, 41", "note": "Carbon-free includes nuclear." },
+    { "id": "ford-carbon-neutral-2050", "category": "emissions", "type": "net_zero", "description": "Aspiration to reach carbon neutrality globally no later than 2050.", "target": { "year": 2050 }, "validation": "self_declared", "source": "ford-ss-2026", "page": "PDF p.31" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability Statement prepared against ESRS on a voluntary basis", "source": "ford-ss-2026", "page": "PDF p.4" },
+    { "name": "TCFD", "detail": "Climate risk assessment follows TCFD guidelines", "source": "ford-ss-2026", "page": "PDF p.36" }
+  ],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "2026 Integrated Sustainability and Financial Report (https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-integrated-sustainability-and-financial-report.pdf), listed on Ford's Integrated Report Additional Documents page. curl got HTTP 403 (Akamai 'Access Denied') on 2026-12-03, and WebFetch failed because the file exceeds its 10 MB limit. It may hold water, waste and EV sales data. A person should save it into data/external/reports/ford/." },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water (E3-4) and waste (E5-5) are 'Not material per 2025 Double Materiality Assessment' in the Sustainability Statement, so no water or waste figures are reported there.", "source": "ford-ss-2026", "page": "PDF p.84" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Ford reports carbon-free electricity (71.4% of global manufacturing plants' electricity), which includes nuclear, not renewable electricity. The energy table combines purchased electricity with heat, steam and cooling.", "source": "ford-ss-2026", "page": "PDF pp.35, 50" }
+  ],
+  "comparabilityNotes": ["GHG and energy follow ESRS boundaries: the consolidated accounting group, plus unconsolidated investees under operational control (none). Scope 1 and 2 of other unconsolidated investees (e.g. JV plants) sit in Scope 3 category 15, while Ford's operations targets include them.", "Scope 3 total covers only categories 1, 4, 11 and 15, which Ford deems significant; it is not comparable with peers reporting all 15 categories.", "2024 Scope 1 and 2 were restated upward in the 2026 Statement (immaterial adjustments)."]
+}

@@ -1,0 +1,101 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "nissan",
+    "name": "Nissan Motor",
+    "legalName": "Nissan Motor Co., Ltd.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "7201" }
+    ],
+    "hq": {
+      "city": "Yokohama",
+      "country": "Japan",
+      "lat": 35.44,
+      "lon": 139.64
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Nissan labels its April–March year by the year it starts: the Sustainability data book 2026 covers 'fiscal year 2025 (April 2025 to March 2026)' (PDF p.2), stored as 2025. The same twelve months are 'FY2026' under the end-year convention used by Honda."
+    },
+    "website": "https://www.nissan-global.com/EN/",
+    "sustainabilityPage": "https://www.nissan-global.com/EN/SUSTAINABILITY/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Nissan Sustainability data book 2026 (fiscal year 2025, April 2025 to March 2026): GHG and energy PDF pp.47-48, waste p.53, water pp.55-56, assurance report pp.60-61, targets pp.22-23. Scope 2 method is not stated, and BEV/electrified sales appear only as unattributed chart labels, so those are not_found.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "nissan-db-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Not marked with the assurance symbol in the data table (PDF pp.47-48, 53, 55-56)"
+    }
+  },
+  "sources": [
+    { "id": "nissan-db-2026", "organisation": "Nissan Motor Co., Ltd.", "title": "Nissan Sustainability data book 2026", "type": "sustainability_report", "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/LIBRARY/SR/2026/ASSETS/PDF/DB26_E_All.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Fiscal year 2025 = April 2025 to March 2026. Printed page = PDF page − 1 (printed 046 = PDF p.47). Citations use PDF pages. GHG in kt-CO2, energy in GWh, water in thousand m3, waste in tons. Assured indicators carry a star symbol." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "nissan-db-2026", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Selected environmental indicators marked with a star (Scope 1 and 2 CO2, energy input, Scope 3 categories 1 and 11, others), year ended 31 March 2026; limited assurance under ISAE 3000/3410, report dated 10 July 2026 (PDF pp.60-61)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 417, "unit": "ktCO2e", "page": "PDF p.47", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "(Corporate activities) data | 2 | 725 | 585 | 477 | 442 | 417", "note": "Printed unit 'kt-CO2'; recorded as ktCO2e without scaling. Corporate activities (production, R&D, offices, dealerships). From FY2025 the boundary was changed to the consolidated financial group; domestic figures use values submitted under Japan's GHG reporting Act, overseas figures follow local law or the GHG Protocol (note *5, PDF p.47)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 442, "unit": "ktCO2e", "page": "PDF p.47", "note": "Prior-year column; boundary prior to FY2025 was domestic sites under the Japanese Act plus overseas sites, so FY2024 and FY2025 may not be strictly comparable (note *5)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "page": "PDF pp.47, 61", "note": "The data table gives one Scope 2 figure without stating market-based or location-based; the calculation basis (PDF p.61) uses emission factors by electricity supplier but does not label the method. Not recorded as market or location." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF pp.47, 61", "note": "Same as Scope 2 market: a single unlabelled Scope 2 figure (1,045 kt-CO2) is printed; no location-based figure." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 118588, "unit": "ktCO2e", "page": "PDF p.48", "reportedWording": "Total | kt-CO2 | 118,588", "note": "Printed unit 'kt-CO2'. Categories 8 and 14 shown as '-'. From FY2025 categories 1 and 11 cover Nissan Motor Co., Ltd. and its consolidated subsidiaries only (previously included certain equity-method associates), so no prior-year trend is recorded. About 80% is category 11 (PDF p.48)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 17099, "unit": "ktCO2e", "page": "PDF p.48", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." } },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1800, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 211, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1601, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 102, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 45, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 147, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 547, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 6, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 96163, "unit": "ktCO2e", "page": "PDF p.48", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." } },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 250, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 473, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 145, "unit": "ktCO2e", "page": "PDF p.48" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.48", "note": "Shown as '-' in the table." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.48", "note": "Shown as '-' in the table." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 5571, "unit": "GWh", "page": "PDF p.47", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Total | GWh 7,755.2 6,442.7 6,053.6 5,807.0 5,571.0", "note": "Energy input of global corporate activities: electricity 3,315.2 GWh, natural gas 1,858.0 GWh and other fuels. Units changed from MWh to GWh in FY2025." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 5807, "unit": "GWh", "page": "PDF p.47" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.44, 47", "note": "No percentage of electricity from renewables is printed. The table gives 'Of which renewable energy' 313.0 GWh within low-carbon energy (own investments or procured, all energy not only electricity), and p.44 mentions a renewable energy proportion of 11% without defining its denominator; no electricity-based share can be derived." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 16150, "unit": "thousand m3", "page": "PDF p.55", "reportedWording": "Total | thousand m³ 17,470 17,569 18,019 16,909 16,150", "note": "Global corporate activities, consolidated financial group boundary; FY2021-FY2024 retrospectively adjusted to this boundary." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 16909, "unit": "thousand m3", "page": "PDF p.55", "note": "Restated to the consolidated financial group boundary in the FY2025 report." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 3695, "unit": "thousand m3", "page": "PDF p.56", "reportedWording": "Total | thousand m³ 4,128 4,377 4,795 4,257 3,695", "note": "Water withdrawn minus water discharged as calculated by Nissan, based on GRI 303 (note *2)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 4257, "unit": "thousand m3", "page": "PDF p.56" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 136356, "unit": "t", "page": "PDF p.53", "reportedWording": "Total | ton 131,399 138,271 155,806 150,565 136,356", "note": "Printed unit 'ton'. Regular waste generated by global corporate activities (production and office sites); excludes non-regular waste (3,615 t at production sites in FY2025). Consolidated financial group boundary from FY2025." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 150565, "unit": "t", "page": "PDF p.53", "note": "Regular waste, restated to the consolidated financial group boundary." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF p.53", "note": "Recycling 128,002 t, incineration 1,750 t and landfill 6,604 t are printed by treatment method but no diversion rate percentage is stated." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "not_found", "page": "PDF p.40", "note": "Sales by powertrain are shown only as a chart; the page lists 2021-2025 chart labels (e.g. 447, 421, 318, 312, 229) without naming which series (EV vs e-POWER+PHEV) or year each belongs to, so none is recorded. Global powertrain ratio table (FY2025 shipments) gives e-POWER 11%, EV 3%." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "not_found", "page": "PDF p.40", "note": "Chart of EV, e-POWER and PHEV sales volume has unattributed data labels (see au_bev_sales); the text only says electrified sales declined versus the previous year. Nissan's definition excludes hybrids other than e-POWER. The SASB index (PDF p.115) was not usable as a source of values." }
+  ],
+  "targets": [
+    { "id": "nissan-ngp2030-lifecycle", "category": "emissions", "type": "intensity", "description": "NGP2030: reduce lifecycle CO2 emissions per vehicle 30% (global) by 2030 versus FY2018.", "scopes": ["1", "2", "3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 30, "unit": "% reduction (t-CO2/vehicle)" }, "validation": "self_declared", "source": "nissan-db-2026", "page": "PDF p.23" },
+    { "id": "nissan-ngp2030-mfg", "category": "emissions", "type": "intensity", "description": "NGP2030: reduce manufacturing CO2 emissions per vehicle 52% (global) by 2030 versus FY2018.", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 52, "unit": "% reduction (t-CO2/vehicle)" }, "validation": "self_declared", "source": "nissan-db-2026", "page": "PDF p.23" },
+    { "id": "nissan-cn-2050", "category": "emissions", "type": "net_zero", "description": "Carbon neutrality across product life cycles, including business operations, by 2050.", "target": { "year": 2050 }, "validation": "not_stated", "source": "nissan-db-2026", "page": "PDF p.60" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "nissan-db-2026", "page": "PDF p.2" },
+    { "name": "TCFD", "source": "nissan-db-2026", "page": "PDF p.2" },
+    { "name": "SASB", "source": "nissan-db-2026", "page": "PDF p.2" },
+    { "name": "TNFD", "source": "nissan-db-2026", "page": "PDF p.2" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "Single Scope 2 figure (1,045 kt-CO2) is printed without stating market or location basis.", "source": "nissan-db-2026", "page": "PDF p.47" },
+    { "metric": "au_bev_sales", "year": 2025, "kind": "missing", "description": "BEV and electrified sales shown only as chart labels without attributable series or years.", "source": "nissan-db-2026", "page": "PDF p.40" }
+  ],
+  "comparabilityNotes": ["Nissan uses the Japanese start-year label: 'fiscal year 2025' = April 2025 to March 2026.", "From FY2025 the GHG, energy, water and waste boundary was changed to the consolidated financial group (previously Japanese-Act domestic sites plus overseas sites; Scope 3 previously included some equity-method associates), so prior years are restated or not strictly comparable.", "Scope 2 is a single figure with the method not stated; it is not recorded as market or location.", "Waste is regular waste only; energy, water and waste cover global corporate activities (production, R&D, offices, dealerships)."]
+}

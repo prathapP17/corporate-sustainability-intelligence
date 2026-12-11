@@ -1,0 +1,106 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "basf",
+    "name": "BASF",
+    "legalName": "BASF SE",
+    "listings": [
+      { "exchange": "XETRA", "ticker": "BAS" }
+    ],
+    "hq": {
+      "city": "Ludwigshafen am Rhein",
+      "country": "Germany",
+      "lat": 49.48,
+      "lon": 8.44
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Diversified Chemicals",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Business year = calendar year. The BASF Report 2025 covers the 2025 business year (1 Jan to 31 Dec 2025)."
+    },
+    "website": "https://www.basf.com",
+    "sustainabilityPage": "https://www.basf.com/global/en/who-we-are/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the (Consolidated) Sustainability Statement of the BASF Report 2025 (ESRS): energy table PDF pp.48-49, GHG table PDF pp.50-51, renewable electricity PDF p.39, water PDF pp.75-76, waste PDF pp.95-96. Assurance level and provider from the assurance report web page of the BASF Report 2025.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "basf-ss-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "financial_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft",
+      "scope": "Limited assurance (ISAE 3000 Revised) on the combined sustainability statement"
+    }
+  },
+  "sources": [
+    { "id": "basf-ss-2025", "organisation": "BASF SE", "title": "BASF Report 2025 – (Consolidated) Sustainability Statement (section 1.6 of the Combined Management's Report, PDF extract)", "type": "annual_report", "url": "https://report.basf.com/2025/en/_assets/downloads/sustainability-statement-basf-ar25.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "156-page extract of the BASF Report 2025. Printed page = PDF page + 144 (printed p.193 = PDF p.49). Citations use PDF pages. GHG and energy tables show two columns per year: financial control (primary; targets use it) and operational control. Units printed as 'million metric tons of CO2 equivalents' are recorded as MtCO2e, 'million MWh' as TWh, 'million cubic meters' as million m3 and 'million metric tons' as Mt (label mapping, values unchanged). Decimal point notation." },
+    { "id": "basf-assurance-2025", "organisation": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft", "title": "Assurance Report of the Independent German Public Auditor on a Limited Assurance Engagement in Relation to the Combined Sustainability Statement (BASF Report 2025)", "type": "assurance_statement", "url": "https://report.basf.com/2025/en/further-information/assurance-report-in-relation-to-the-combined-sustainability-statement.html", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "official_webpage", "notes": "Signed Frankfurt am Main, February 24, 2026. Used only for assurance level and provider." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "basf-ss-2025", "assurance": { "level": "limited", "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance (ISAE 3000 Revised) on the whole combined sustainability statement. The target-relevant Scope 1 and Scope 2 emissions are part of the statutory audit with reasonable assurance (PDF p.28)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 15.369, "unit": "MtCO2e", "page": "p.194 (PDF p.50)", "reportedWording": "Gross Scope 1 emissions 15.369 15.115", "note": "Financial control column (operational control: 15.115). Includes production companies 14.224, sale of energy to third parties 1.060, mobile emissions 0.048 and nonproduction companies 0.037." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 15.556, "unit": "MtCO2e", "page": "p.194 (PDF p.50)", "reportedWording": "Gross Scope 1 emissions 15.369 15.115 15.556c", "note": "Prior-year column of the 2025 table; footnote c: adjusted to reflect updated data (restated)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1.901, "unit": "MtCO2e", "scope2Method": "market", "page": "p.194 (PDF p.50)", "reportedWording": "Gross market-based Scope 2 emissions 1.901 2.052", "note": "Financial control. Includes 0.044 for nonproduction companies estimated with location-based factors because no market-based factors are available (footnote g, PDF p.51)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 2.396, "unit": "MtCO2e", "scope2Method": "market", "page": "p.194 (PDF p.50)", "reportedWording": "Gross market-based Scope 2 emissions 1.901 2.052 2.396" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 3.3, "unit": "MtCO2e", "scope2Method": "location", "page": "p.194 (PDF p.50)", "reportedWording": "Gross location-based Scope 2 emissions 3.300 3.452", "note": "Printed as 3.300 (financial control)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 3.564, "unit": "MtCO2e", "scope2Method": "location", "page": "p.194 (PDF p.50)", "reportedWording": "Gross location-based Scope 2 emissions 3.300 3.452 3.564" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 93.97, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "Total gross Scope 3 emissions 93.97 96.52", "note": "Financial control. Category 10 not reported (chemical-sector standard), category 13 included in Scope 1/2, category 14 not relevant; excludes BASF trading business (PDF p.50)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 92.33, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "Total gross Scope 3 emissions 93.97 96.52 92.33c", "note": "Restated prior-year figure (footnote c)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 52.56, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "1 – Purchased goods and services 52.56" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1.84, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "2 – Capital goods 1.84" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 2.49, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "included in Scope 1 or Scope 2) 2.49" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 2.37, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "4 – Upstream transportation and distribution 2.37" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0.69, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "5 – Waste generated in operations 0.69" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.09, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "6 – Business travel 0.09" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "7 – Employee commuting 0.20" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0.15, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "8 – Upstream leased assets 0.15" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1.39, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "9 – Downstream transportation 1.39" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "p.194 (PDF p.50)", "note": "Chart footnote: category 10 (processing of sold products) is not reported according to the standard for the chemical sector." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 2.78, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "11 – Use of sold products 2.78", "note": "Direct use-phase emissions only (PDF p.50)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 27.17, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "12 – End-of-life treatment of sold products 27.17" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "p.194 (PDF p.50)", "note": "Downstream leased assets are already included in Scope 1 and Scope 2; no separate emissions reported to avoid double counting." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.194 (PDF p.50)", "note": "Franchises not relevant: BASF does not operate as a franchisor." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2.24, "unit": "MtCO2e", "page": "p.195 (PDF p.51)", "reportedWording": "15 – Investments 2.24" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 74.3, "unit": "TWh", "page": "p.192 (PDF p.48)", "reportedWording": "Total energy consumption | 74.3 73.5", "note": "Printed as 74.3 million MWh (financial control; operational control 73.5). Includes fuel for own energy generation and production plus power and steam imports." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 74.8, "unit": "TWh", "page": "p.192 (PDF p.48)", "reportedWording": "Total energy consumption | 74.3 73.5 74.8" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 36, "unit": "%", "page": "p.183 (PDF p.39)", "reportedWording": "electricity consumption rose further compared with the previous year to 36% (2024: 26%)", "note": "Electricity from renewable sources as a share of total electricity consumption." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 26, "unit": "%", "page": "p.183 (PDF p.39)", "reportedWording": "to 36% (2024: 26%)" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1521, "unit": "million m3", "page": "p.219 (PDF p.75)", "reportedWording": "Our water withdrawal in 2025 amounted to 1,521 million cubic meters (2024: 1,507 million cubic", "note": "88% used for cooling and discharged back without product contact (PDF p.76)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1507, "unit": "million m3", "page": "p.219 (PDF p.75)", "reportedWording": "(2024: 1,507 million cubic" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 74, "unit": "million m3", "page": "p.220 (PDF p.76)", "reportedWording": "2025 amounted to around 74 million cubic meters (2024: 76 million cubic meters)", "note": "Printed as 'around 74'. Evaporation in cooling, water content of products and other consumption at sites." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 76, "unit": "million m3", "page": "p.220 (PDF p.76)", "reportedWording": "(2024: 76 million cubic meters)" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 2.18, "unit": "Mt", "page": "p.239 (PDF p.95)", "reportedWording": "BASF generated 2.18 million metric tons of waste in 2025 (2024: 2.18 million metric tons)", "note": "Hazardous 1.44 + nonhazardous 0.74 million metric tons (table, PDF p.96)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 2.18, "unit": "Mt", "page": "p.239 (PDF p.95)", "reportedWording": "(2024: 2.18 million metric tons)" }
+  ],
+  "targets": [
+    { "id": "basf-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce greenhouse gas emissions from production processes (Scope 1) and energy purchases (Scope 2, market-based, excluding sale of energy to third parties) by 25% by 2030 compared with 2018, from 21.9 to 16.4 million metric tons CO2e.", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 21.877, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 16.081, "unit": "MtCO2e" }, "validation": "self_declared", "source": "basf-ss-2025", "page": "p.189 (PDF p.45); figures p.195 (PDF p.51)", "note": "Company states the target is aligned with 1.5°C and 'thus science-based' but 'has not been externally audited'; SBTi validation is not stated (PDF p.45)." },
+    { "id": "basf-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Net-zero greenhouse gas emissions (Scope 1, 2 and 3.1) by 2050.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "not_stated", "source": "basf-ss-2025", "page": "p.189 (PDF p.45); p.192 (PDF p.48)", "note": "Scope 3 coverage limited to category 3.1 (PDF p.48)." },
+    { "id": "basf-2030-scope31-intensity", "category": "emissions", "type": "intensity", "description": "Reduce specific raw-materials-related Scope 3.1 emissions by 15% per kg of purchased raw material by 2030 compared with 2022 (1.64 to 1.39 kg CO2e/kg).", "scopes": ["3"], "baseline": { "year": 2022, "value": 1.64, "unit": "kg CO2e/kg raw material" }, "target": { "year": 2030, "value": 1.39, "unit": "kg CO2e/kg raw material" }, "latest": { "year": 2025, "value": 1.62, "unit": "kg CO2e/kg raw material" }, "validation": "not_stated", "source": "basf-ss-2025", "page": "p.190 (PDF p.46); latest p.191 (PDF p.47)", "note": "Footnote 24: 'The target is not science-based and has not been externally audited.' Excludes battery materials, services, technical goods and trading business." },
+    { "id": "basf-2030-water-management", "category": "water", "type": "increase_to", "description": "Introduce sustainable water management at all Verbund sites and all production sites in water stress areas by 2030 (around 90% of total water withdrawal).", "target": { "year": 2030, "value": 100, "unit": "% of target achieved" }, "latest": { "year": 2025, "value": 73, "unit": "% of target achieved" }, "validation": "not_stated", "source": "basf-ss-2025", "page": "p.218 (PDF p.74)" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "(Consolidated) Sustainability Statement prepared under ESRS with ESRS index.", "source": "basf-ss-2025", "page": "PDF p.1" },
+    { "name": "TCFD", "detail": "BASF states it supports the TCFD recommendations.", "source": "basf-ss-2025", "page": "p.183 (PDF p.39)" },
+    { "name": "CDP", "detail": "Participates in CDP climate reporting since 2004; A score in the 2025 climate change questionnaire.", "source": "basf-ss-2025", "page": "p.183 (PDF p.39)" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "No diversion rate is printed. BASF reports 'Waste recovered' including thermal recovery (hazardous 0.83 + nonhazardous 0.49 million t); whether energy recovery counts as diversion depends on definition, so no rate is recorded.", "source": "basf-ss-2025", "page": "p.240 (PDF p.96)" },
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "Gross market-based Scope 2 includes 0.044 MtCO2e for nonproduction companies estimated with location-based factors (no market-based factors available, footnote g); the market/location concept is applied to electricity only (footnote h).", "source": "basf-ss-2025", "page": "p.195 (PDF p.51)" },
+    { "kind": "other", "description": "Listing (XETRA: BAS) was not confirmed on a fetched BASF page: the investor share pages tried returned 404 and the sustainability statement does not state the ticker. A person should confirm it.", "source": "basf-ss-2025" }
+  ],
+  "comparabilityNotes": ["Figures use the financial control column; BASF also prints operational control figures (e.g. Scope 1 15.115, Scope 3 96.52 MtCO2e for 2025).", "Gross Scope 1 includes 1.060 MtCO2e from sale of energy to third parties, partly to BASF Group companies, so some emissions may be counted again under Scope 2 (footnote d, PDF p.51).", "Scope 3 excludes category 10 (chemical-sector standard) and BASF's trading business; use-phase (cat. 11) covers direct emissions only.", "Several 2024 values were restated in the 2025 report (footnote c); the latest figures are used.", "Water withdrawal is dominated by once-through cooling water (88%), which inflates withdrawal relative to consumption."]
+}

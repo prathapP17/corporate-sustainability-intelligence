@@ -1,0 +1,95 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "kao",
+    "name": "Kao",
+    "legalName": "Kao Corporation",
+    "listings": [
+      { "exchange": "TSE", "ticker": "4452" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Personal Care Products and Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Kao reports on a calendar year. The 2026 Sustainability Report covers January 1 to December 31, 2025 (GRI index p.326; assurance report p.324: 'year ended December 31, 2025'). FY2025 = calendar 2025."
+    },
+    "website": "https://www.kao.com",
+    "sustainabilityPage": "https://www.kao.com/global/en/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Kao Sustainability Report 2026 (calendar year 2025): Scope 1-3 table p.150, energy and renewable electricity p.151, waste p.164, water p.176/180, assurance p.324. Ticker 4452 is not stated in the report and is from general knowledge of the TSE listing; verify.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "kao-sr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "kao-sr-2026", "organisation": "Kao Corporation", "title": "Kao Sustainability Report 2026 (covering calendar year 2025)", "type": "sustainability_report", "url": "https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2026-e-all.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers in the data sections (e.g. p.150). Tables extract with interleaved columns; numbers are in the year order 2017 | 2022 | 2023 | 2024 | 2025." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "kao-sr-2026", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Selected environmental and social indicators marked with a check symbol (ISAE 3000 / ISAE 3410), year ended December 31, 2025" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 486, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "Total | 660 *2 | 602 *2 | 546 *2 | 509 *2 | 486", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "coverage": "All Kao Group sites excluding Oribe Hair Care, LLC and Washing Systems, LLC, including company cars in Japan", "note": "Printed unit 'Thousand tons-CO2e'. Gases: the seven Kyoto Protocol GHGs (only CO2 outside Japan). 2025 includes Inogami Co., Ltd.; earlier years restated." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 509, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "Total | 660 *2 | 602 *2 | 546 *2 | 509 *2 | 486", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "note": "Prior-year column; restated in the 2026 report." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "page": "PDF p.150", "note": "Scope 2 total (75 thousand tons-CO2e) is reported with factors 'specific factors of the country's laws or regulations' or IEA country factors; the report does not label it market- or location-based. No separate location-based figure found in the environmental data pp.149-152 or the SASB index." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF p.150", "note": "No location-based Scope 2 figure found; the single reported Scope 2 total has no stated method. See data gaps." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 10287, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "Total | 11,779 *4 | 11,449 *4 | 10,772 *4 | 10,369 *4 | 10,287", "note": "Sum of categories 1-15 as printed. Methodology changed to SKU-level basis in 2025 and prior years restated." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 10369, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "Total | 11,779 *4 | 11,449 *4 | 10,772 *4 | 10,369 *4 | 10,287", "note": "Restated on SKU basis in the 2026 report." },
+    { "metric": "energy_total", "year": 2025, "state": "not_found", "page": "PDF p.151", "note": "Total energy consumption is printed as 16.1 PJ (all sites incl. company cars in Japan), a unit with no accepted label; not converted. Component lines in TJ are printed but no total in TJ. See data gaps." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 78, "unit": "%", "page": "PDF p.151", "reportedWording": "% of renewable energy | 39*14 | 48*14 | 57*14 | 69*14", "note": "Global, '% of renewable energy in electricity used'. Same table prints 92% for '% of renewable energy in purchased electricity' (global) and 97% for purchased electricity in Japan. Values in parentheses are on a former definition." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 69, "unit": "%", "page": "PDF p.151", "reportedWording": "% of renewable energy | 39*14 | 48*14 | 57*14 | 69*14", "note": "Global, electricity used; revised." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 20.43, "unit": "million m3", "page": "PDF p.180", "reportedWording": "City water | 11.9 | 11.1 | 10.7 | 11.0 | 11.3", "status": "derived", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "note": "Derived: groundwater (renewable) 9.0 + city water 11.3 + wastewater from other organizations 0.13 million m3 (all other sources 0). Boundary all Kao Group sites excl. Oribe Hair Care, LLC and Washing Systems. The chart on p.176 labels water withdrawal 20.4 (assured), consistent with this sum." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 20.3, "unit": "million m3", "page": "PDF p.180", "reportedWording": "City water | 11.9 | 11.1 | 10.7 | 11.0 | 11.3", "status": "derived", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "note": "Derived: 9.2 + 11.0 + 0.10 million m3." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 192, "unit": "kt", "page": "PDF p.164", "reportedWording": "196 | 196 | 192", "note": "'The amount of waste generated at sites', printed unit thousand tons; columns 2023 | 2024 | 2025 (extracted header). Hazardous waste 28 thousand tons is stated separately on p.169 as of FY2025." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 196, "unit": "kt", "page": "PDF p.164", "reportedWording": "196 | 196 | 192" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 91, "unit": "%", "page": "PDF p.164", "reportedWording": "Recycling rate of waste and other materials*7 | 90%*8 | 91%*8 | 91%", "note": "'Recycling rate of waste and other materials' used as diversion rate." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4053, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "1. Purchased goods and services | 4,852 *4 | 4,434 *4 | 4,206 *4 | 4,092 *4 | 4,053" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 305, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "239 | 285 | 281 | 281 | 305" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 55, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "29 | 58 | 57 | 56 | 55" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 255, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "253 | 241 | 234 | 238 | 255" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 57, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "58 | 66 | 58 | 58 | 57" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 4, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "6. Business travel | 4 | 5 | 4 | 4 | 4" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 14, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "7. Employee commuting | 18 | 18 | 18 | 17 | 14" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 79, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "97 | 109 | 104 | 100 | 79" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 139, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "10. Processing of sold products | 119 | 131 | 128 | 140 | 139" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 4077, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "11. Use of sold products | 4,687 | 4,680 | 4,349 | 4,107 | 4,077" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1246, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "1,415 | 1,417 | 1,324 | 1,268 | 1,246" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "15. Investments | 8 | 5 | 8 | 8 | 2" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "8. Upstream leased assets | 0 | 0 | 0 | 0 | 0" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 0, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "13. Downstream leased assets | 0 | 0 | 0 | 0 | 0" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 0, "unit": "ktCO2e", "page": "PDF p.150", "reportedWording": "14. Franchises | 0 | 0 | 0 | 0 | 0" }
+  ],
+  "targets": [
+    { "id": "kao-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1+2 CO2 emissions by 55 percent by 2030 versus 2017.", "scopes": ["1", "2"], "baseline": { "year": 2017 }, "target": { "year": 2030, "value": 55, "unit": "% reduction" }, "latest": { "year": 2025, "value": 47, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kao-sr-2026", "page": "PDF p.149; SBTi validation PDF p.8", "note": "p.8 states the SBTi validated the 55% target as consistent with 1.5C." },
+    { "id": "kao-2030-lifecycle", "category": "emissions", "type": "absolute", "description": "Reduce absolute CO2 emissions across the entire product lifecycle by 22 percent by 2030 versus 2017.", "baseline": { "year": 2017 }, "target": { "year": 2030, "value": 22, "unit": "% reduction" }, "latest": { "year": 2025, "value": 17, "unit": "% reduction" }, "validation": "not_stated", "source": "kao-sr-2026", "page": "PDF p.149" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported with reference to the GRI Standards (Jan 1 to Dec 31, 2025).", "source": "kao-sr-2026", "page": "PDF p.326" },
+    { "name": "TCFD", "detail": "Compiled with reference to TCFD recommendations.", "source": "kao-sr-2026", "page": "PDF p.335" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "A single Scope 2 total (75 thousand tons-CO2e) is reported using country-specific or IEA factors; the method (market or location) is not stated, so it is not recorded under either.", "source": "kao-sr-2026", "page": "PDF p.150" },
+    { "metric": "energy_total", "year": 2025, "kind": "other", "description": "Total energy is printed only in PJ (16.1 PJ), which has no accepted unit label, and is not converted.", "source": "kao-sr-2026", "page": "PDF p.151" }
+  ],
+  "comparabilityNotes": ["Calendar-year reporting (Jan-Dec 2025). Scope 1 and 2 cover all sites excluding Oribe Hair Care and Washing Systems, including company cars in Japan; prior years were restated for Inogami Co., Ltd.", "Scope 3 was recalculated on an SKU basis from 2025 with restated history; Scope 3 categories 1, 11 and 12 use LCA-based product-group estimates and Chemical business use and disposal is excluded.", "Renewable electricity: 78% of electricity used (global) vs 92% of purchased electricity; the headline figure here is electricity used."]
+}

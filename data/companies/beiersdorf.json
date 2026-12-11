@@ -1,0 +1,89 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "beiersdorf",
+    "name": "Beiersdorf",
+    "legalName": "Beiersdorf AG",
+    "listings": [
+      { "exchange": "Xetra", "ticker": "BEI" }
+    ],
+    "hq": {
+      "city": "Hamburg",
+      "country": "Germany",
+      "lat": 53.55,
+      "lon": 9.99
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Personal Care Products (Consumer business with the tesa adhesive tapes segment)",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year; the Annual Report 2025 covers 1 January to 31 December 2025."
+    },
+    "website": "https://www.beiersdorf.com",
+    "sustainabilityPage": "https://www.beiersdorf.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Combined Non-Financial Statement of the Beiersdorf Group and Beiersdorf AG (chapter of the Annual Report 2025), downloaded from reports.beiersdorf.com. Pages used: PDF pp.23-33 (climate, energy, GHG), p.43 (water), p.53-54 (packaging, resource use). The chapter PDF has no assurance report; the statement says the key figures were validated in a limited assurance engagement by the auditing firm (auditor not named in this chapter).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "beiersdorf-nfs-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "financial_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "scope": "Combined Non-Financial Statement key figures (auditor not named in the chapter PDF; p.1)"
+    }
+  },
+  "sources": [
+    { "id": "beiersdorf-nfs-2025", "organisation": "Beiersdorf AG", "title": "Annual Report 2025 – Combined Non-Financial Statement of the Beiersdorf Group and the Beiersdorf AG", "type": "annual_report", "url": "https://reports.beiersdorf.com/annual-report/2025/_assets/downloads/nfs-non-financial-statement-beiersdorf-ar25.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Chapter PDF from the company's report site. Citations use PDF pages (the printed page number is PDF page + 47). Figures are printed with thousands commas. The Group is the Consumer segment plus tesa; tables show Consumer, tesa and Group columns." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "beiersdorf-nfs-2025", "assurance": { "level": "limited", "scope": "Key figures of the Non-Financial Statement (auditor not named in the chapter PDF)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 60547, "unit": "tCO2e", "page": "PDF p.32", "reportedWording": "tCO2e 44,537 24,729 19,542 -56 66,029 50,940 41,005 -38 110,566 75,669 60,547 -45", "note": "Group column (Consumer + tesa). Gross Scope 1." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 75669, "unit": "tCO2e", "page": "PDF p.32", "reportedWording": "tCO2e 44,537 24,729 19,542 -56 66,029 50,940 41,005 -38 110,566 75,669 60,547 -45" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 2161, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.32", "reportedWording": "Gross market-based Scope ... tCO2e 16,187 1,464 1,748 -89 17,184 477 413 -98 33,371 1,941 2,161 -94", "note": "Group column." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1941, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.32", "reportedWording": "Gross market-based Scope ... tCO2e 16,187 1,464 1,748 -89 17,184 477 413 -98 33,371 1,941 2,161 -94" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 79576, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.32", "reportedWording": "tCO2e 60,132 55,659 56,374 -6 24,358 26,630 23,202 -5 84,490 82,289 79,576 -6", "note": "Group column, gross location-based." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 82289, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.32", "reportedWording": "tCO2e 60,132 55,659 56,374 -6 24,358 26,630 23,202 -5 84,490 82,289 79,576 -6" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 1891690, "unit": "tCO2e", "page": "PDF p.33", "reportedWording": "tCO2e 1,902,600 1,546,027 1,400,347 501,369 488,019 491,343 2,403,969 2,034,046 1,891,690", "coverage": "Significant categories only (3.1, 3.4, 3.6, 3.12)", "note": "'Total significant Scope 3 GHG emissions', Group. Categories judged non-significant (3.2, 3.3, 3.5, 3.7, 3.9, 3.15 and part of 3.1) are quantified but not disclosed (p.30), so this is not a full Scope 3 inventory. 1,890,075 tCO2e when the biofuel-certificate reduction (1,615) is applied." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 1234549, "unit": "tCO2e", "page": "PDF p.32", "reportedWording": "tCO2e 1,330,395 1,002,691 893,559 337,904 339,571 340,990 1,668,299 1,342,262 1,234,549", "note": "Group column; purchased goods and services (raw materials, packaging, finished goods manufacturing). Purchased services are excluded (p.30)." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 163208, "unit": "tCO2e", "page": "PDF p.32", "reportedWording": "transportation and | tCO2e 145,657 122,310 120,539 46,338 42,081 42,669 191,995 164,391 163,208", "note": "Group column; includes finished goods transport and warehousing." },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 28095, "unit": "tCO2e", "page": "PDF p.32", "reportedWording": "Category 6: Business travel tCO2e 29,931 31,854 20,797 14,377 5,473 7,298 44,308 37,327 28,095", "note": "Group column." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 465838, "unit": "tCO2e", "page": "PDF p.33", "reportedWording": "Category 12: End-of-life ... tCO2e 396,617 389,172 365,452 102,750 100,894 100,386 499,367 490,066 465,838", "note": "Group column." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 649115, "unit": "MWh", "page": "PDF p.27", "reportedWording": "Total energy consumption MWh 333,570 335,055 319,893 314,060 653,463 649,115", "note": "Group column. 2024 tesa figures were adapted to ESRS methodology (footnote 1)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 653463, "unit": "MWh", "page": "PDF p.27", "reportedWording": "Total energy consumption MWh 333,570 335,055 319,893 314,060 653,463 649,115" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.24", "reportedWording": "Since 2020, Beiersdorf has achieved the target of sourcing 100% of all electricity purchased by the sites", "coverage": "Sites included in data collection", "note": "Footnote 7: sourced directly from suppliers or through IRECs, European Guarantees of Origin and country certificates. Group split: 37% bundled with instruments, 63% unbundled (Consumer 52/48, tesa 0/100; p.27). The tesa energy table shows tesa's purchased renewable electricity as 53,990 MWh (not 100% of tesa electricity, as tesa also buys fossil electricity), so the 100% claim is a Group target statement; check before comparing." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1943703, "unit": "m3", "page": "PDF p.43", "reportedWording": "Total water withdrawals m | 1,479,358 464,345 1,943,703", "coverage": "Production sites only (offices excluded, p.44)", "note": "Group column (Consumer 1,479,358; tesa 464,345)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 751640, "unit": "m3", "page": "PDF p.43", "reportedWording": "Total water consumption m | 626,200 125,440 751,640", "coverage": "Production sites only (offices excluded, p.44)" },
+    { "metric": "waste_total", "year": 2025, "state": "not_disclosed", "page": "PDF p.54", "reportedWording": "rather than our own operations, no KPIs are reported in this regard.", "note": "Beiersdorf states the material waste impact is downstream and reports no waste KPIs (no total waste generated). Hazardous and non-recycled waste are marked 'not material' in the ESRS index." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_disclosed", "page": "PDF p.54", "reportedWording": "rather than our own operations, no KPIs are reported in this regard." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 78, "unit": "%", "boundary": "subsidiary_only", "coverage": "Consumer Business Segment primary packaging (tesa and Group shown as n/a)", "page": "PDF p.54", "reportedWording": "Global recyclable packaging Share of recyclable packaging % 78 n/a n/a", "note": "Also 82% meets the 'Design for Recycling' criteria (p.53). Target of 100% by 2025 not achieved." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF pp.52-54", "note": "Only percentage reductions in fossil virgin plastic vs a base year are given (baseline 2019: 69,616 tons; 37% reduction 2019-2025), not the tonnes used in 2025." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.46-52", "note": "Palm-derivative deforestation-free progress is described for mills in Indonesia and Malaysia, but the report states 2025 deforestation data is expected by mid-2026; no group share of volumes is given." }
+  ],
+  "targets": [
+    { "id": "beiersdorf-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Group Scope 1 and 2 emissions by 61% by 2030 from a 2018 baseline (market-based Scope 2).", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 143937, "unit": "tCO2e" }, "target": { "year": 2030, "value": 61, "unit": "% reduction" }, "latest": { "year": 2025, "value": 56, "unit": "% reduction" }, "validation": "sbti_validated", "source": "beiersdorf-nfs-2025", "page": "PDF p.24", "note": "Report p.23: near- and long-term targets 'have been validated by the SBTi'." },
+    { "id": "beiersdorf-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce Group Scope 3 emissions by 30% by 2030 from a 2018 baseline.", "scopes": ["3"], "baseline": { "year": 2018, "value": 2403969, "unit": "tCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 21, "unit": "% reduction" }, "validation": "sbti_validated", "source": "beiersdorf-nfs-2025", "page": "PDF p.24" },
+    { "id": "beiersdorf-net-zero-2045", "category": "emissions", "type": "net_zero", "description": "Net zero by 2045: reduce Scope 1, 2 and 3 emissions by 90% from a 2018 baseline, neutralising the residual.", "target": { "year": 2045, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "beiersdorf-nfs-2025", "page": "PDF p.24" },
+    { "id": "beiersdorf-water-2025", "category": "water", "type": "intensity", "description": "Reduce water consumption per product manufactured by 25% by 2025 vs 2018 (Consumer segment).", "baseline": { "year": 2018 }, "target": { "year": 2025, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 8, "unit": "% reduction" }, "validation": "not_stated", "source": "beiersdorf-nfs-2025", "page": "PDF p.43", "note": "Target not achieved." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "source": "beiersdorf-nfs-2025", "page": "PDF p.1" }
+  ],
+  "dataGaps": [
+    { "kind": "ambiguous", "description": "No total waste generated or waste diversion rate is reported; Beiersdorf states no waste KPIs are reported because the material impact is downstream.", "source": "beiersdorf-nfs-2025", "page": "PDF p.54" },
+    { "kind": "ambiguous", "description": "Scope 3 is disclosed only for significant categories (1, 4, 6, 12); other categories are quantified but withheld. Indirect use-phase (3.11) is not included.", "source": "beiersdorf-nfs-2025", "page": "PDF p.30" },
+    { "kind": "ambiguous", "description": "The assurance provider is not named in the Non-Financial Statement chapter PDF; the auditor's limited assurance report sits in the full Annual Report.", "source": "beiersdorf-nfs-2025", "page": "PDF p.1" }
+  ],
+  "comparabilityNotes": ["Group figures combine the Consumer segment and tesa (industrial adhesive tapes); NIVEA-Kao joint venture is excluded from most data (Scope 3 for NIVEA-Kao is included).", "Scope 3 total covers significant categories only and is not a full inventory.", "Renewable electricity is mostly purchased through contractual instruments; 63% of Group renewable electricity is unbundled certificates.", "Water data covers production sites only."]
+}

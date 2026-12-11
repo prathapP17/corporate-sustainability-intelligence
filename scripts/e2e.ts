@@ -13,6 +13,17 @@ import { mkdirSync } from "node:fs";
 import { auditPage } from "./a11y-lib";
 import path from "node:path";
 import { chromium, type Page } from "playwright-core";
+import { loadCompanies } from "../src/lib/data/load";
+import { classify } from "../src/lib/industry";
+
+// Expected counts come from the curated files, so the suite keeps working as companies are added.
+const DATA = loadCompanies().companies;
+const N = DATA.length;
+const N_EUROPE = DATA.filter((c) => c.profile.region === "Europe").length;
+const N_TOYOTA = DATA.filter((c) => /toyota/i.test(`${c.profile.name} ${c.profile.legalName} ${c.profile.hq.city}`)).length;
+const N_SASB = new Set(DATA.flatMap((c) => classify(c.profile.industry).codes)).size;
+const N_PROFILE_ONLY = DATA.filter((c) => c.researchStatus === "profile_only").length;
+const N_REVIEW = DATA.filter((c) => classify(c.profile.industry).needsReview).length;
 
 const PORT = Number(process.env.E2E_PORT ?? 3107);
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -53,29 +64,32 @@ async function main() {
       // Dashboard: overview, map, sustainability overview, insights, activity
       await page.goto(BASE, { waitUntil: "networkidle" });
       check((await page.locator("h1").textContent())?.includes("Sustainability disclosure benchmark") ?? false, "dashboard heading");
-      check((await page.getByText("in 9 SASB industries").count()) === 1, "dashboard counts SASB industries from the read model");
+      check((await page.getByText(`in ${N_SASB} SASB industries`).count()) === 1, "dashboard counts SASB industries from the read model");
       check((await page.getByRole("application", { name: /Map of company headquarters/ }).count()) === 1, "dashboard: interactive map present");
       const mapSvg = await fetch(`${BASE}/map/world.svg`);
       check(mapSvg.ok && (await mapSvg.text()).includes('id="land"'), "base map served from this app (no third-party tiles)");
       const markers = await page.locator('[role=application] button[aria-label*="Scope 1 GHG emissions"], [role=application] button[aria-label*="companies here"]').count();
       check(markers >= 4, `map shows markers or clusters (got ${markers})`);
+      // With many companies, nearby markers cluster; search first, as a user would.
+      await page.getByLabel("Search the map").fill("reliance");
       await page.getByRole("button", { name: /^Reliance Industries, Mumbai/ }).click();
       check((await page.getByRole("complementary", { name: "Selected company" }).getByText("Boundary: parent only").count()) >= 1, "map panel shows Reliance's parent-only boundary");
       check((await page.getByRole("link", { name: "Open company profile" }).getAttribute("href")) === "/companies/reliance", "map panel links to the company profile");
+      await page.getByLabel("Search the map").fill("");
       await page.getByLabel("Region").selectOption("Europe");
-      check((await page.getByText("3 of 10 companies shown").count()) === 1, "map region filter (Europe: 3)");
+      check((await page.getByText(`${N_EUROPE} of ${N} companies shown`).count()) === 1, `map region filter (Europe: ${N_EUROPE})`);
       await page.getByLabel("Region").selectOption("");
       await page.getByLabel("Metric shown on the map").selectOption("au_bev_sales");
       check((await page.locator("#loc-list ~ * li, section[aria-labelledby=loc-list] li").filter({ hasText: "Does not apply" }).count()) >= 8, "industry metric marked 'does not apply' outside its industry");
       await page.getByLabel("Metric shown on the map").selectOption("ghg_scope1");
       await page.getByLabel("Search the map").fill("toyota");
-      check((await page.getByText("1 of 10 companies shown").count()) === 1, "map search");
+      check((await page.getByText(`${N_TOYOTA} of ${N} companies shown`).count()) === 1, "map search");
       check((await page.getByText("Not on the map").count()) === 0, "every company has valid coordinates (no unlocated list)");
       await page.goto(`${BASE}/companies`);
       const rows = await page.locator("#companies tbody tr").count();
-      check(rows === 10, `companies page lists 10 companies (got ${rows})`);
-      check((await page.getByText("Profile only").count()) === 2, "TSMC and Sony marked profile only");
-      check((await page.getByText("Needs review").count()) === 2, "Samsung and Siemens classification flagged for review");
+      check(rows === N, `companies page lists ${N} companies (got ${rows})`);
+      check((await page.getByText("Profile only").count()) === N_PROFILE_ONLY, `${N_PROFILE_ONLY} companies marked profile only`);
+      check((await page.getByText("Needs review").count()) === N_REVIEW, `${N_REVIEW} classifications flagged for review`);
 
       // Company page with provenance
       await page.goto(`${BASE}/companies/reliance`);
@@ -121,7 +135,7 @@ async function main() {
       check((await page.getByText(/Data as of 20\d\d-\d\d-\d\d/i).count()) >= 1, "company page: SBTi data cited with its date");
       await page.goto(`${BASE}/scope3`);
       check((await page.locator("h1").textContent()) === "Scope 3 heatmap", "Scope 3 heatmap page");
-      check((await page.locator("tbody th[scope=row]").count()) === 10, "heatmap has a row per company");
+      check((await page.locator("tbody th[scope=row]").count()) === N, "heatmap has a row per company");
       await page.goto(`${BASE}/industry`);
       check((await page.getByText(/SASB/).count()) >= 5, "industry KPI page lists SASB indicators");
 
@@ -150,7 +164,7 @@ async function main() {
       check(await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: /Peer benchmarks/ }).isVisible(), "Explore menu opens with Enter");
       await page.keyboard.press("Escape");
       check(!(await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: /Peer benchmarks/ }).isVisible()), "menu closes with Escape");
-      await page.getByRole("combobox", { name: "Search companies" }).fill("nest");
+      await page.getByRole("combobox", { name: "Search companies" }).fill("nestl");
       await page.keyboard.press("Enter");
       await page.waitForURL(/\/companies\/nestle$/);
       check(page.url().endsWith("/companies/nestle"), "header search opens a company with the keyboard");

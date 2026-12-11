@@ -1,0 +1,97 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "atlas-copco",
+    "name": "Atlas Copco",
+    "legalName": "Atlas Copco AB",
+    "listings": [
+      { "exchange": "Nasdaq Stockholm", "ticker": "ATCO A" },
+      { "exchange": "Nasdaq Stockholm", "ticker": "ATCO B" }
+    ],
+    "hq": {
+      "city": "Nacka",
+      "country": "Sweden",
+      "lat": 59.31,
+      "lon": 18.16
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Industrial Machinery (compressors, vacuum, industrial tools and power equipment)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year. The Annual Report 2025 (incl. the ESRS sustainability statement) covers 1 January to 31 December 2025."
+    },
+    "website": "https://www.atlascopcogroup.com",
+    "sustainabilityPage": "https://www.atlascopcogroup.com/en/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values read from the ESRS sustainability statement in the Annual Report 2025 (copy of the official ESEF format): energy table printed p.48 (PDF p.50), E1-6 GHG table p.53 (PDF p.55), E5-5 waste table p.56 (PDF p.58), water withdrawal under 'Additional information' p.77 (PDF p.79), targets p.45 (PDF p.47), EY limited assurance report p.167 (PDF p.169). Printed page = PDF page - 2.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "atlas-copco-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young AB",
+      "scope": "Limited assurance (FAR RevR 19, Swedish Annual Accounts Act) of the sustainability statement on printed pp.31-48 and 52-84 (PDF p.169)"
+    }
+  },
+  "sources": [
+    { "id": "atlas-copco-ar-2025", "organisation": "Atlas Copco AB", "title": "Annual Report 2025, incl. sustainability report and corporate governance report (copy of the official ESEF format)", "type": "annual_report", "url": "https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Published 20 March 2026. Printed page numbers = PDF page - 2. Numbers use a space as thousands separator (e.g. '805 620'). GHG table is in '000 tonnes CO2e." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "atlas-copco-ar-2025", "assurance": { "level": "limited", "provider": "Ernst & Young AB", "scope": "Sustainability statement printed pp.31-48 and 52-84 and EU taxonomy disclosures; prior-year comparatives only partly reviewed (PDF p.169)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 83, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "reportedWording": "Gross Scope 1 | 83 | 86 | 87 | 97", "note": "Scope 1 includes direct energy in own operations and fuel used in company vehicles." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 86, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; the auditor states prior-year disclosures were only in certain cases assured (March 2025 report) and other comparatives were not reviewed (PDF p.169)." }, "reportedWording": "Gross Scope 1 | 83 | 86", "note": "Prior-year column of the 2025 E1-6 table (labelled 'restated values')." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 18, "unit": "ktCO2e", "scope2Method": "market", "page": "p.53 (PDF p.55)", "reportedWording": "Gross market-based Scope 2 | 18 | 24 | 31 | 92" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 24, "unit": "ktCO2e", "scope2Method": "market", "page": "p.53 (PDF p.55)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Gross market-based Scope 2 | 18 | 24" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 144, "unit": "ktCO2e", "scope2Method": "location", "page": "p.53 (PDF p.55)", "reportedWording": "Gross location-based Scope 2 | 144 | 145 | 146" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 145, "unit": "ktCO2e", "scope2Method": "location", "page": "p.53 (PDF p.55)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Gross location-based Scope 2 | 144 | 145" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 216640, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "reportedWording": "Total gross indirect Scope 3 | 216 640", "note": "Categories 8, 10 and 14 stated as not applicable; use of sold products (cat. 11) is 211 992 kt, about 98% of the total." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 228683, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "assurance": { "level": "not_stated", "scope": "Restated prior-year comparative; see PDF p.169." }, "reportedWording": "Restated Scope 3 | 228 683", "note": "Restated in the 2025 report: initially reported 224 212, adjustment 4 471, restated 228 683 (restatement specification table, same page)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2459, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "reportedWording": "Purchased goods and services | 2 459 | 2 573" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 211992, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "reportedWording": "Use of sold products | 211 992 | 223 768" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 1749, "unit": "ktCO2e", "page": "p.53 (PDF p.55)", "reportedWording": "Leased assets downstream | 1 749 | 1 883" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 805620, "unit": "MWh", "page": "p.48 (PDF p.50)", "reportedWording": "Total energy | 805 620 | 782 736", "note": "Own facilities (564 094) plus company vehicles (241 526). The report says energy was not assessed as material in its DMA but is reported for context." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 782736, "unit": "MWh", "page": "p.48 (PDF p.50)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Total energy | 805 620 | 782 736" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "p.47-48 (PDF p.49-50)", "note": "No renewable share of electricity alone is printed. The report gives 'share of renewable electricity and district heating in our facilities reached 89% (85)' (PDF p.49) and 'Renewable energy sources, %' for own-facility indirect energy 89 (electricity 98% + district heating 2% of indirect energy, PDF p.50). See data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 722, "unit": "thousand m3", "page": "p.77 (PDF p.79)", "reportedWording": "Water withdrawal in ´000 m | 722 | 687 | 671", "note": "Printed unit '´000 m³' (superscript lost in text extraction). Reported under 'Additional information': water was below the DMA materiality threshold but is within the assured statement pages." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 687, "unit": "thousand m3", "page": "p.77 (PDF p.79)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Water withdrawal in ´000 m | 722 | 687" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "p.77 (PDF p.79)", "note": "Only water withdrawal and withdrawal per revenue are reported; no water consumption figure in the sustainability statement (water section p.77, ESRS data-point table pp.78-80)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 64304, "unit": "t", "page": "p.56 (PDF p.58)", "reportedWording": "Total waste | 64 304 | 60 796 | 57 598", "note": "Waste from own operations (tonnes): diverted from disposal 59 617 + directed to disposal 4 687." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 60796, "unit": "t", "page": "p.56 (PDF p.58)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Total waste | 64 304 | 60 796" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 93, "unit": "%", "page": "p.56 (PDF p.58)", "reportedWording": "Reused, recycled, recovered (%) | 93 | 91 | 91", "note": "Includes 'other recovery operations' (6 801 t). The same table also shows 'Non-recycled/non-reused waste (%) 18'." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 91, "unit": "%", "page": "p.56 (PDF p.58)", "assurance": { "level": "not_stated", "scope": "Prior-year comparative; see PDF p.169." }, "reportedWording": "Reused, recycled, recovered (%) | 93 | 91" }
+  ],
+  "targets": [
+    { "id": "atlas-copco-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce CO2e emissions (tonnes) from scopes 1 and 2 by 46% by 2030 compared with base year 2019 (1.5°C trajectory).", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 46, "unit": "% reduction" }, "latest": { "year": 2025, "value": 46, "unit": "% reduction" }, "validation": "sbti_validated", "source": "atlas-copco-ar-2025", "page": "p.45 (PDF p.47); p.6 (PDF p.8)", "note": "Footnote: 'The targets were approved by the Science Based Targets initiative (SBTi) in 2021.' Market-based Scope 1+2 used for progress (PDF p.55)." },
+    { "id": "atlas-copco-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce CO2e emissions (tonnes) from scope 3 by 28% by 2030 compared with base year 2019 (well-below 2°C trajectory).", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 28, "unit": "% reduction" }, "latest": { "year": 2025, "value": 9, "unit": "% increase" }, "validation": "sbti_validated", "source": "atlas-copco-ar-2025", "page": "p.45 (PDF p.47); p.6 (PDF p.8)", "note": "2025 Scope 3 was 9% above the 2019 base year (restated), mainly due to increased sales (PDF p.49)." },
+    { "id": "atlas-copco-2026-transition-plan", "category": "emissions", "type": "qualitative", "description": "Develop a climate transition plan and set long-term climate targets beyond 2030 for scope 1, 2 and 3, in place by end of 2026.", "scopes": ["1", "2", "3"], "target": { "year": 2026 }, "validation": "not_stated", "source": "atlas-copco-ar-2025", "page": "p.45 (PDF p.47)" },
+    { "id": "atlas-copco-2030-waste", "category": "waste", "type": "increase_to", "description": "Reuse, recycle or recover 100% of waste from internal operations by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 93, "unit": "%" }, "validation": "not_stated", "source": "atlas-copco-ar-2025", "page": "p.54 (PDF p.56)" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statement prepared in accordance with ESRS under CSRD / Swedish Annual Accounts Act for financial year 2025.", "source": "atlas-copco-ar-2025", "page": "p.43 (PDF p.45)" },
+    { "name": "TCFD", "detail": "Climate scenario analysis conducted in line with the TCFD recommendations.", "source": "atlas-copco-ar-2025", "page": "p.44 (PDF p.46)" }
+  ],
+  "ratings": [
+    { "name": "CDP", "detail": "Scored B for climate-related disclosure and B for water-related disclosure.", "source": "atlas-copco-ar-2025", "page": "p.82 (PDF p.84)" },
+    { "name": "MSCI ESG Ratings", "detail": "AA rating in 2025.", "source": "atlas-copco-ar-2025", "page": "p.82 (PDF p.84)" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Only a combined renewable share of electricity and district heating in own facilities (89%) is printed; no electricity-only share and no MWh split of renewable electricity, so the core metric is left as not_found. Company-vehicle electricity is also outside that share.", "source": "atlas-copco-ar-2025", "page": "p.47-48 (PDF p.49-50)" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "Scope 3 categories 2, 3, 4, 5, 6, 7, 9, 12 and 15 are reported only together as 'Other categories' (440 kt in 2025); individual category values are not given.", "source": "atlas-copco-ar-2025", "page": "p.53 (PDF p.55)" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "No water consumption figure; water was below the DMA materiality threshold and only withdrawal is reported.", "source": "atlas-copco-ar-2025", "page": "p.77 (PDF p.79)" },
+    { "kind": "other", "description": "The GHG consolidation approach (operational/financial control) is not stated; the statement covers all entities consolidated in the financial statements, with acquisitions included gradually (up to two years delay, mainly Scope 3).", "source": "atlas-copco-ar-2025", "page": "p.43 (PDF p.45)" }
+  ],
+  "comparabilityNotes": ["Scope 3 is about 98% use of sold products (cat. 11), calculated with Atlas Copco's Product Carbon Footprint tool over estimated product lifetimes using current grid intensities; the report notes this likely overestimates emissions.", "The E1-6 table shows restated values: 2024 Scope 3 was restated from 224 212 to 228 683 kt and the 2019 base year to 199 220 kt.", "Energy and water were not assessed as material in the double materiality assessment but are reported for context; energy covers own facilities plus company vehicles.", "Auditor (EY) states prior-year comparatives were only partly assured in the previous report and other comparatives were not reviewed."]
+}

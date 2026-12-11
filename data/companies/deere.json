@@ -1,0 +1,87 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "deere",
+    "name": "John Deere",
+    "legalName": "Deere & Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "DE" }
+    ],
+    "hq": {
+      "city": "Moline",
+      "country": "United States",
+      "lat": 41.51,
+      "lon": -90.52
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Agricultural & Farm Machinery / Construction Machinery",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "11-02",
+      "labelConvention": "end_year",
+      "note": "52/53-week fiscal year; the report says fiscal years end 'generally ... near the end of October' (PDF p.5). FY2025 is the fiscal year ended November 2, 2025 (PDF p.82)."
+    },
+    "website": "https://www.deere.com",
+    "sustainabilityPage": "https://www.deere.com/en/our-company/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the 2025 Sustainability Disclosures and Metrics Report (ESRS-informed, voluntary): E1-7 energy (PDF p.35), E1-8 GHG table (PDF pp.36-37), Appendix 4 Statement of GHG Emissions with Deloitte limited assurance (PDF pp.82-84), renewable electricity (PDF p.34), materiality results for water and waste (PDF pp.18, 22, 76-80). The 2025 Business Impact Report (downloaded, PDF p.11) only points to this report for metrics.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "deere-sdmr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte & Touche LLP",
+      "scope": "Statement of GHG Emissions FY2025: Scope 1, Scope 2 (market- and location-based), Scope 3 Categories 1 and 11 (PDF pp.6, 82)."
+    }
+  },
+  "sources": [
+    { "id": "deere-sdmr-2025", "organisation": "Deere & Company", "title": "2025 Sustainability Disclosures and Metrics Report (fiscal year ended November 2, 2025)", "type": "sustainability_report", "url": "https://johndeere.widen.net/s/qj6m8xqks7/2025-sustainability-disclosures-and-metrics-report", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Linked from deere.com/en/our-company/sustainability/ (Deere's Widen asset library); the PDF was saved from the viewer's signed CDN link. 88 pages; printed 'Page N of 88' equals the PDF page. Numbers use comma thousands separators." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "deere-sdmr-2025", "assurance": { "level": "limited", "provider": "Deloitte & Touche LLP", "scope": "Limited assurance on management's assertion on the Statement of GHG Emissions (Scope 1, Scope 2, Scope 3 Categories 1 and 11). All other metrics, including energy, were not assured (PDF p.6)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 359200, "unit": "tCO2e", "consolidation": "operational_control", "page": "PDF p.82", "reportedWording": "Scope 1 Emissions 359,200", "note": "Same figure in the E1-8 table (PDF p.36). Includes about 5,000 tCO2 of direct biogenic CO2 from biofuel combustion (PDF p.84)." },
+    { "metric": "ghg_scope1", "year": 2021, "state": "disclosed", "value": 403300, "unit": "tCO2e", "consolidation": "operational_control", "page": "PDF p.36", "assurance": { "level": "none", "scope": "Base-year values are contextual only and were not subject to limited assurance (PDF p.83)." }, "reportedWording": "Scope 1 403,300 359,200", "note": "2021 target base year; no FY2024 column is printed." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 154500, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.82", "reportedWording": "Scope 2 Emissions (market-based) 154,500" },
+    { "metric": "ghg_scope2_market", "year": 2021, "state": "disclosed", "value": 407700, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.36", "assurance": { "level": "none", "scope": "Base-year values are contextual only and were not subject to limited assurance (PDF p.83)." }, "reportedWording": "Scope 2 (market-based) 407,700 154,500", "note": "2021 target base year." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 515300, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "PDF p.82", "reportedWording": "Scope 2 Emissions (location-based) 515,300", "note": "Also stated in the E1-8 text (PDF p.36); location-based figures are outside the target boundary and are not given for the base year." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 75081000, "unit": "tCO2e", "coverage": "Scope 3 Categories 1 and 11 only", "page": "PDF p.82", "reportedWording": "Scope 3 (Category 1 and 11) 75,081,000", "note": "Deere discloses only Categories 1 and 11, the only categories above its 5% relevance threshold in a 2021 full screening; the full Scope 3 inventory has not been repeated since 2021 (PDF p.37)." },
+    { "metric": "ghg_scope3_total", "year": 2021, "state": "disclosed", "value": 101262000, "unit": "tCO2e", "coverage": "Scope 3 Categories 1 and 11 only", "page": "PDF p.36", "assurance": { "level": "none", "scope": "Base-year values are contextual only and were not subject to limited assurance (PDF p.83)." }, "reportedWording": "Scope 3 (Target Boundary) 101,262,000 75,081,000", "note": "2021 target base year; Categories 1 and 11." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 5097000, "unit": "tCO2e", "page": "PDF p.82", "reportedWording": "Scope 3 Category 1 5,097,000", "note": "Spend-based, inflation-adjusted, commodity-specific emission intensities (PDF p.83)." },
+    { "metric": "ghg_scope3_c1", "year": 2021, "state": "disclosed", "value": 8142000, "unit": "tCO2e", "page": "PDF p.36", "assurance": { "level": "none", "scope": "Base-year values are contextual only and were not subject to limited assurance (PDF p.83)." }, "reportedWording": "Scope 3 Category 1 8,142,000 5,097,000", "note": "2021 target base year." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 69984000, "unit": "tCO2e", "page": "PDF p.82", "reportedWording": "Scope 3 Category 11 69,984,000", "note": "Estimated lifetime energy use of products sold in the year, from internal product-lifetime, usage and fuel-consumption assumptions (PDF p.83)." },
+    { "metric": "ghg_scope3_c11", "year": 2021, "state": "disclosed", "value": 93120000, "unit": "tCO2e", "page": "PDF p.36", "assurance": { "level": "none", "scope": "Base-year values are contextual only and were not subject to limited assurance (PDF p.83)." }, "reportedWording": "Scope 3 Category 11 93,120,000 69,984,000", "note": "2021 target base year." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 3185300, "unit": "MWh", "page": "PDF p.35", "assurance": { "level": "none", "scope": "Only the Statement of GHG Emissions was assured (PDF p.6)." }, "reportedWording": "Total energy consumption – own operations 3,185,300", "note": "Fuel energy is reported on a higher heating value (HHV) basis, not the LHV basis ESRS requires; no breakdown by energy source is given (PDF p.35)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 75, "unit": "%", "page": "PDF p.34", "assurance": { "level": "none", "scope": "Only the Statement of GHG Emissions was assured (PDF p.6)." }, "reportedWording": "increasing the proportion of renewable ... electricity used by the Company globally to approximately 75%", "note": "Approximate figure from narrative text. The energy table gives renewable energy of 881,000 MWh of 3,185,300 MWh total energy (PDF p.35), but no electricity total, so the share cannot be checked." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_disclosed", "page": "PDF pp.18, 22, 76", "note": "Deere's double materiality assessment lists E3 Water as Not Material (PDF p.22) and the report retired public water goals (PDF p.18); the GRI index excludes non-material topics and has no GRI 303 entry (PDF pp.76-80). No water volumes anywhere in the report." },
+    { "metric": "waste_total", "year": 2025, "state": "not_disclosed", "page": "PDF pp.18, 22, 76", "note": "E5 Circular Economy and Resource Use is assessed Not Material (PDF p.22) and public waste goals were retired (PDF p.18); the GRI index has no GRI 306 entry (PDF pp.76-80). No waste quantities anywhere in the report." }
+  ],
+  "targets": [
+    { "id": "deere-2030-scope12", "category": "emissions", "type": "absolute", "description": "Achieve a 50% absolute reduction in operational CO2e emissions (Scope 1 and Scope 2, market-based) by 2030 from a 2021 base year.", "scopes": ["1", "2"], "baseline": { "year": 2021, "value": 811000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 37, "unit": "% reduction" }, "validation": "sbti_validated", "source": "deere-sdmr-2025", "page": "PDF pp.34-36", "note": "Report states the targets have been validated by the SBTi and are 1.5°C-aligned (PDF p.34). Covers operations under operational control; no interim milestones (PDF p.35)." },
+    { "id": "deere-2030-scope3", "category": "emissions", "type": "absolute", "description": "Achieve a 30% absolute reduction in selected Scope 3 CO2e emissions (Categories 1 and 11) by 2030 from a 2021 base year.", "scopes": ["3"], "baseline": { "year": 2021, "value": 101262000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 26, "unit": "% reduction" }, "validation": "sbti_validated", "source": "deere-sdmr-2025", "page": "PDF pp.34-36", "note": "SBTi-validated, 'well below 2°C' aligned (PDF p.34)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Voluntary report 'informed by' ESRS as proposed to be amended by the draft simplified ESRS (EFRAG, November 2025); Deere is not subject to CSRD.", "source": "deere-sdmr-2025", "page": "PDF p.5" },
+    { "name": "GRI", "detail": "Appendix 3 GRI Standards Index for reference; Deere does not claim compliance with the GRI Standards.", "source": "deere-sdmr-2025", "page": "PDF p.76" },
+    { "name": "ISSB", "detail": "Appendix 2 reference mapping to IFRS S1 and S2; no compliance claimed.", "source": "deere-sdmr-2025", "page": "PDF p.72" },
+    { "name": "TCFD", "detail": "Climate risks drawn from a 2021 TCFD-aligned climate-related risk assessment and scenario analysis.", "source": "deere-sdmr-2025", "page": "PDF p.26" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Reported Scope 3 covers only Categories 1 and 11 (judged the only categories above 5% in a 2021 screening, not repeated since); other categories are excluded, so the total is narrower than a full inventory.", "source": "deere-sdmr-2025", "page": "PDF pp.37, 84" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Only an approximate narrative figure ('approximately 75%') is given; no electricity consumption total is printed to verify it.", "source": "deere-sdmr-2025", "page": "PDF pp.34-35" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water assessed not material under the DMA; no water metrics reported.", "source": "deere-sdmr-2025", "page": "PDF p.22" },
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "Circular economy and resource use assessed not material under the DMA; no waste metrics reported.", "source": "deere-sdmr-2025", "page": "PDF p.22" },
+    { "kind": "other", "description": "No FY2024 comparison column is printed; only the FY2021 base year and FY2025. Earlier years would need the 2024 data book (not used).", "source": "deere-sdmr-2025", "page": "PDF p.36" }
+  ],
+  "comparabilityNotes": ["Scope 3 is limited to Categories 1 (spend-based) and 11 (modelled lifetime product use), which make up about 7% and 93% of Deere's footprint (PDF p.37).", "Scope 1 and 2 use the operational control approach rather than the financial control boundary ESRS specifies; entities acquired during FY2025 are excluded (PDF pp.37, 84).", "Energy is reported on a higher heating value (HHV) basis (PDF p.35).", "Fiscal year ended November 2, 2025 (52/53-week year), not a calendar year."]
+}

@@ -1,0 +1,83 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "valero",
+    "name": "Valero",
+    "legalName": "Valero Energy Corporation",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "VLO" }
+    ],
+    "hq": {
+      "city": "San Antonio",
+      "country": "United States",
+      "lat": 29.42,
+      "lon": -98.49
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Oil & Gas Refining & Marketing",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The August 2026 Report on Guiding Principles presents 2021-2025 data; 2025 is the latest year."
+    },
+    "website": "https://www.valero.com",
+    "sustainabilityPage": "https://www.valero.com/responsibility/esg-environmental-social-governance"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Read from the August 2026 Valero Report on Guiding Principles: GHG tables PDF p.11, assurance PDF p.10, methodology PDF pp.11-12, renewable power PDF p.27, waste PDF p.28, water table PDF p.29. Scope 1 and 2 are printed per segment (refining, low-carbon fuels) and summed here as derived values.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "valero-gpr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "scope": "Company-wide 2025 Scopes 1 and 2 GHG emissions (refining, renewable diesel, ethanol), displacements and refinery Scope 1 intensity; provider not named in the report"
+    }
+  },
+  "sources": [
+    { "id": "valero-gpr-2026", "organisation": "Valero Energy Corporation", "title": "Valero Report on Guiding Principles, August 2026 (covering 2025)", "type": "sustainability_report", "url": "https://www.valero.com/sites/default/files/valero-documents/2026-08/2026%20GPR%20FINAL%20Digital.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers. Emissions tables are printed in million metric tons CO2e to one decimal." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "valero-gpr-2026", "assurance": { "level": "limited", "scope": "Company-wide 2025 Scopes 1 and 2, lifecycle displacements, global refinery Scope 1 intensity, validation of 2035 target; provider not named in the report (PDF p.10)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 27.3, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 1 24.8 + Low-Carbon Fuels Scope 1 2.5 = 27.3 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 26.7, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 1 24.3 + Low-Carbon Fuels Scope 1 2.4 = 26.7 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 5.6, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 2 market-based 5.0 + Low-Carbon Fuels Scope 2 market-based 0.6 = 5.6 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10).", "scope2Method": "market" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 5.5, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 2 market-based 5.0 + Low-Carbon Fuels Scope 2 market-based 0.5 = 5.5 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10).", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 5.6, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 2 location-based 5.1 + Low-Carbon Fuels Scope 2 location-based 0.5 = 5.6 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10).", "scope2Method": "location" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 5.5, "unit": "MtCO2e", "status": "derived", "page": "PDF p.11", "coverage": "Refining plus low-carbon fuels (renewable diesel and ethanol) segments; printed to one decimal", "note": "Derived: Global Refining Scope 2 location-based 5.0 + Low-Carbon Fuels Scope 2 location-based 0.5 = 5.5 million metric tons CO2e (both from the PDF p.11 tables, same method and unit; sum of figures rounded to 0.1, so the total may differ by up to 0.1 from an unrounded total). The report prints no single company-wide total in the table, but its limited assurance covers company-wide Scopes 1 and 2 including refining, renewable diesel and ethanol segments (PDF p.10).", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_found", "note": "No Scope 3 inventory in the report (searched PDF pp.10-12 GHG section and data tables). The report calls Scope 3 inherently unreliable (PDF p.11)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_found", "note": "No total energy consumption in the report; only refinery energy intensity (Million Btu/bbl throughput) shown as a chart on PDF p.27." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 25, "unit": "%", "page": "PDF p.27", "coverage": "Refineries only ('total refinery power consumption'); approximate ('roughly')", "reportedWording": "roughly 25% of our total refinery power consumption originated from", "note": "Share of refinery power consumption from renewable sources (solar, wind, hydro and others), stated as 'roughly 25%'. Ethanol and renewable diesel plants are not covered." },
+    { "metric": "water_withdrawal", "year": 2021, "state": "disclosed", "value": 166.1, "unit": "million m3", "page": "PDF p.29", "coverage": "Global refining only (14 refineries); ethanol and renewable diesel plants not included", "reportedWording": "Fresh water withdrawn (million m ) | 166.1 | 182.0 | 187.0 | 185.8 | 180.7" },
+    { "metric": "water_withdrawal", "year": 2022, "state": "disclosed", "value": 182, "unit": "million m3", "page": "PDF p.29", "coverage": "Global refining only (14 refineries); ethanol and renewable diesel plants not included", "reportedWording": "Fresh water withdrawn (million m ) | 166.1 | 182.0 | 187.0 | 185.8 | 180.7" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 187, "unit": "million m3", "page": "PDF p.29", "coverage": "Global refining only (14 refineries); ethanol and renewable diesel plants not included", "reportedWording": "Fresh water withdrawn (million m ) | 166.1 | 182.0 | 187.0 | 185.8 | 180.7" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 185.8, "unit": "million m3", "page": "PDF p.29", "coverage": "Global refining only (14 refineries); ethanol and renewable diesel plants not included", "reportedWording": "Fresh water withdrawn (million m ) | 166.1 | 182.0 | 187.0 | 185.8 | 180.7" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 180.7, "unit": "million m3", "page": "PDF p.29", "coverage": "Global refining only (14 refineries); ethanol and renewable diesel plants not included", "reportedWording": "Fresh water withdrawn (million m ) | 166.1 | 182.0 | 187.0 | 185.8 | 180.7", "note": "Row labelled 'Fresh water withdrawn' (million m3) in the Global Refining table; source of withdrawal (surface, ground, municipal) not broken down. Years 2021-2024 are in the same table." },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "note": "No total waste quantity in the report (searched Waste Management PDF p.28 and data tables). Only '91% of all refinery hazardous and exempted waste was recycled in 2025' and a catalyst recycling figure are given." }
+  ],
+  "targets": [
+    { "id": "valero-2035-ghg", "category": "emissions", "type": "net_zero", "description": "Reductions and displacements (absolute refinery reductions, low-carbon fuels displacement and carbon capture) equivalent to 100% of the 2011 global refinery Scope 1 and 2 GHG emissions (32.3 million metric tons CO2e) by 2035.", "scopes": ["1", "2"], "baseline": { "year": 2011, "value": 32.3, "unit": "MtCO2e" }, "target": { "year": 2035 }, "validation": "self_declared", "source": "valero-gpr-2026", "page": "PDF p.10", "note": "Not an absolute cut of 100%: much of it is met by displacement of fossil fuels by Valero's low-carbon fuels and carbon capture. Target was revised in 2026 (Benicia refinery closure, lower CCS contribution). Report says the target was validated by an independent third party in the limited assurance; SBTi validation is not mentioned." }
+  ],
+  "frameworks": [
+    { "name": "TCFD", "detail": "TCFD-aligned climate reports issued 2018, 2021, 2022 with independent scenario analysis", "source": "valero-gpr-2026", "page": "PDF p.12" },
+    { "name": "SASB", "detail": "SASB Standards Application Guidance cited for displacement boundary", "source": "valero-gpr-2026", "page": "PDF p.12" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope1", "year": 2025, "kind": "ambiguous", "description": "Scope 1 and 2 are printed only per segment (Global Refining; Low-Carbon Fuels). Company totals are derived sums of one-decimal figures, not printed totals. Assurance provider is not named in the report.", "source": "valero-gpr-2026", "page": "PDF p.11" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "No Scope 3 emissions reported; the report calls Scope 3 inherently unreliable.", "source": "valero-gpr-2026", "page": "PDF p.11" },
+    { "metric": "energy_total", "year": 2025, "kind": "missing", "description": "No total energy consumption; only refinery energy intensity chart.", "source": "valero-gpr-2026", "page": "PDF p.27" },
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "No total waste quantity or diversion rate for the company; only '91% of all refinery hazardous and exempted waste recycled' (refineries, hazardous and exempted waste only).", "source": "valero-gpr-2026", "page": "PDF p.28" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "boundary_mismatch", "description": "Water withdrawal covers global refining only; ethanol and renewable diesel plants are not included. No water consumption figure printed.", "source": "valero-gpr-2026", "page": "PDF p.29" }
+  ],
+  "comparabilityNotes": ["Scope 1 and 2 are company totals (refining plus low-carbon fuels) derived from segment figures printed to one decimal in million tonnes; resolution is coarse (0.1 Mt).", "Renewable power share and water withdrawal cover refineries only, not ethanol and renewable diesel plants.", "Valero reports lifecycle GHG 'displacements' from low-carbon fuels separately; these are not deductions from Scope 1 or 2."]
+}

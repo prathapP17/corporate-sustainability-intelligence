@@ -1,0 +1,105 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "kraft-heinz",
+    "name": "Kraft Heinz",
+    "legalName": "The Kraft Heinz Company",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "KHC" }
+    ],
+    "hq": {
+      "city": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-28",
+      "labelConvention": "end_year",
+      "note": "Report covers the fiscal year ending December 28, 2024 (PDF p.3); labelled 2024 here."
+    },
+    "website": "https://www.kraftheinzcompany.com",
+    "sustainabilityPage": "https://www.kraftheinzcompany.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2025 ESG Report (covers fiscal year 2024): ESG Metrics tables PDF pp.9-13, targets PDF p.5. Limited assurance on starred metrics (statement not downloaded). The report is a 14-page document; the SASB, GRI and Basis of Reporting documents were not used.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "kraft-heinz-esg-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "third-party (not named in the report)",
+      "scope": "Metrics marked * in the ESG Metrics tables, 2024 data (PDF pp.3, 9-11)"
+    }
+  },
+  "sources": [
+    { "id": "kraft-heinz-esg-2025", "organisation": "The Kraft Heinz Company", "title": "Together at the Table: Kraft Heinz 2025 ESG Report", "type": "sustainability_report", "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2025-ESG-Report.pdf", "accessed": "2026-12-10", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF pages. Despite the '2025' title the data are for fiscal year 2024 (ended Dec 28, 2024). Tables use columns 2022 2023 2024." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "sustainability_report", "source": "kraft-heinz-esg-2025", "assurance": { "level": "limited", "provider": "third-party (not named in the report)", "scope": "Metrics marked * (PDF p.3)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 412646, "unit": "tCO2e", "page": "PDF p.9", "reportedWording": "Gross scope 1 emissions* | Metric Tonnes CO2e | 501,786 | 455,972 | 412,646" },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 455972, "unit": "tCO2e", "page": "PDF p.9" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 349066, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.10", "reportedWording": "Gross scope 2 emissions (market-based)* | Metric Tonnes CO2e | 457,547 | 399,330 | 349,066" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 399330, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.10" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 515498, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.10", "reportedWording": "Gross scope 2 emissions (location-based)* | Metric Tonnes CO2e | 558,444 | 548,907 | 515,498" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 548907, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 24151713, "unit": "tCO2e", "page": "PDF p.10", "reportedWording": "Total scope 3 emissions | Metric Tonnes CO2e | 27,426,878 | 24,332,316 | 24,151,713" },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 24332316, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 17771567, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 379084, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 192207, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 2293847, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 56548, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 27163, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 61139, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c8", "year": 2024, "state": "disclosed", "value": 306606, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "disclosed", "value": 386009, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 1624503, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 1053040, "unit": "tCO2e", "page": "PDF p.10" },
+    { "metric": "ghg_scope3_c10", "year": 2024, "state": "not_found", "page": "PDF p.10", "note": "Category not listed in the ESG Metrics scope 3 table (PDF p.10); no value or exclusion statement given." },
+    { "metric": "ghg_scope3_c13", "year": 2024, "state": "not_found", "page": "PDF p.10", "note": "Category not listed in the ESG Metrics scope 3 table (PDF p.10); no value or exclusion statement given." },
+    { "metric": "ghg_scope3_c14", "year": 2024, "state": "not_found", "page": "PDF p.10", "note": "Category not listed in the ESG Metrics scope 3 table (PDF p.10); no value or exclusion statement given." },
+    { "metric": "ghg_scope3_c15", "year": 2024, "state": "not_found", "page": "PDF p.10", "note": "Category not listed in the ESG Metrics scope 3 table (PDF p.10); no value or exclusion statement given." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 3669450, "unit": "MWh", "page": "PDF p.9", "reportedWording": "Total energy use* | MWh | 4,202,158 | 3,879,490 | 3,669,450" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 3879490, "unit": "MWh", "page": "PDF p.9" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 42.93, "unit": "%", "note": "'Percentage renewable electricity procured in the reporting year' (procured electricity, per the company's 2023 methodology note).", "page": "PDF p.9", "reportedWording": "electricity procured in the | 14.21% | 28.74% | 42.93%" },
+    { "metric": "renewable_electricity_share", "year": 2023, "state": "disclosed", "value": 28.74, "unit": "%", "page": "PDF p.9" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 28616, "unit": "thousand m3", "page": "PDF p.10", "reportedWording": "Total water withdrawals (all facilities)* | Thousand Cubic Meters | 32,608 | 30,455 | 28,616" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 30455, "unit": "thousand m3", "page": "PDF p.10" },
+    { "metric": "water_consumption", "year": 2024, "state": "not_found", "page": "PDF pp.9-11", "note": "Total water consumed is not in the ESG Metrics water table (withdrawals and intensity only); not searched in the separate SASB index." },
+    { "metric": "waste_total", "year": 2024, "state": "not_found", "page": "PDF p.11", "note": "Only 'Total waste to landfill' (66,194 t) and landfill intensity are reported; no total waste generated in the ESG Metrics tables (pp.9-13)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "not_found", "page": "PDF p.11", "note": "Only waste to landfill (tonnes) and a landfill-intensity reduction target are reported; no diversion rate." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "disclosed", "value": 86, "unit": "%", "note": "Share of packaging that is recyclable, widely recyclable, check locally or in specific programs such as TerraCycle (company definition); covers all packaging, not plastic only.", "page": "PDF p.11", "reportedWording": "compostable packaging | included in specific recycling programs such as | 86%" },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2024, "state": "not_found", "page": "PDF p.11", "note": "Only a 2% reduction vs 2021 baseline and total plastic packaging weight (222,000 t) are reported; virgin plastic weight is not stated." },
+    { "metric": "fb_deforestation_free_share", "year": 2024, "state": "not_found", "page": "PDF pp.9-13", "note": "No deforestation-free share in the ESG Metrics tables; only palm oil RSPO (100%) and sustainable tomatoes (83%) are reported." }
+  ],
+  "targets": [
+    { "id": "kraft-heinz-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 emissions by 50% by 2030.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2024, "value": 37, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kraft-heinz-esg-2025", "page": "PDF p.5; SBTi p.6", "note": "Report says SBTi validated the net zero and 2030 interim targets (p.6)." },
+    { "id": "kraft-heinz-scope3-flag-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 FLAG emissions by 30.3% by 2030.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 30.3, "unit": "% reduction" }, "latest": { "year": 2024, "value": 11, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kraft-heinz-esg-2025", "page": "PDF p.5; SBTi p.6" },
+    { "id": "kraft-heinz-scope3-nonflag-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 non-FLAG emissions by 50% by 2030.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2024, "value": 15, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kraft-heinz-esg-2025", "page": "PDF p.5; SBTi p.6" },
+    { "id": "kraft-heinz-renewable-electricity-2025", "category": "energy", "type": "increase_to", "description": "Procure majority (>50%) of electricity from renewable sources by 2025.", "target": { "year": 2025, "value": 50, "unit": "% (more than)" }, "latest": { "year": 2024, "value": 43, "unit": "%" }, "validation": "not_stated", "source": "kraft-heinz-esg-2025", "page": "PDF p.5" },
+    { "id": "kraft-heinz-water-intensity-2025", "category": "water", "type": "intensity", "description": "Reduce water use intensity by 15% across manufacturing facilities by 2025 (2019 baseline).", "baseline": { "year": 2019 }, "target": { "year": 2025, "value": 15, "unit": "% reduction" }, "latest": { "year": 2024, "value": 9.06, "unit": "% reduction" }, "validation": "not_stated", "source": "kraft-heinz-esg-2025", "page": "PDF pp.5, 10" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "kraft-heinz-esg-2025", "page": "PDF p.3" },
+    { "name": "SASB", "source": "kraft-heinz-esg-2025", "page": "PDF p.3" },
+    { "name": "TCFD", "source": "kraft-heinz-esg-2025", "page": "PDF p.3" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2024, "kind": "missing", "description": "Only waste to landfill is reported, not total waste generated.", "source": "kraft-heinz-esg-2025", "page": "PDF p.11" }
+  ],
+  "comparabilityNotes": ["Data are for fiscal year 2024 (ended Dec 28, 2024) although the report is titled 2025.", "Operational control boundary; energy covers manufacturing/operations as defined in the company's Basis of Reporting (not downloaded).", "Waste: only landfill tonnage is reported, so no total waste or diversion rate."]
+}

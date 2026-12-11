@@ -1,0 +1,113 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "nidec",
+    "name": "Nidec",
+    "legalName": "NIDEC CORPORATION",
+    "listings": [
+      { "exchange": "TSE", "ticker": "6594" }
+    ],
+    "hq": {
+      "city": "Kyoto",
+      "country": "Japan",
+      "lat": 35.01,
+      "lon": 135.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Electrical Components & Equipment (electric motors)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Nidec labels its April–March year by the year it starts: the JACO verification reports define 'fiscal year 2024' as April 1, 2024 to March 31, 2025, and the ESG Data page heads that column 'FY2024'. Stored as 2024 (same convention as Toyota; Honda labels the same period by its end year)."
+    },
+    "website": "https://www.nidec.com/en/",
+    "sustainabilityPage": "https://www.nidec.com/en/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from Nidec's official ESG Data web page (update 'March 2026', columns FY2022-FY2024; local HTML snapshot), cross-checked against the two JACO limited-assurance verification reports for FY2024 (dated 12 February 2026). Targets from the Climate Change Countermeasures web pages; frameworks from the Integrated Report 2024. No Integrated Report 2025 and no FY2025 environmental data were published on the English or Japanese sites when checked (December 2026).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "nidec-esg-data-fy2024",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "official_webpage",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Not marked ★ or ☆ on the ESG Data page"
+    }
+  },
+  "sources": [
+    { "id": "nidec-esg-data-fy2024", "organisation": "NIDEC CORPORATION", "title": "ESG Data (E/Environment tables, FY2022-FY2024; page dated March 2026)", "type": "webpage", "url": "https://www.nidec.com/en/sustainability/esg-data/", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "official_webpage", "notes": "Web page; local HTML snapshot saved 2026-12-03. Extracted text is one page (XHTML p.1); citations add the table name. GHG in 'kt-CO₂' (the JACO report states the same figures as ktCO2e). Water in 'Thousand ㎥'. ★ = GHG assurance, ☆ = electricity assurance." },
+    { "id": "nidec-ghg-verification-fy2024", "organisation": "Japan Audit and Certification Organization for Environment and Quality (JACO)", "title": "Greenhouse Gas Emissions Verification Report, fiscal year 2024 (12 February 2026)", "type": "assurance_statement", "url": "https://www.nidec.com/files/user/www-nidec-com/sustainability-media/environment/Third-party-verification/media/GreenhouseGasEmissions-VerificationReport_FY24_en.pdf", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "One page. Limited assurance, ISO 14064-3:2019; 346 domestic and overseas sites." },
+    { "id": "nidec-env-verification-fy2024", "organisation": "Japan Audit and Certification Organization for Environment and Quality (JACO)", "title": "Environmental Performance Data Independent Verification Report, fiscal year 2024 (12 February 2026)", "type": "assurance_statement", "url": "https://www.nidec.com/files/user/www-nidec-com/sustainability-media/environment/Third-party-verification/media/EnvironmentalPerformanceData-Independent%20VerificationReport_FY24_en.pdf", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "One page. Limited assurance, ISAE 3000; electricity consumption, renewable electricity and renewable energy introduction ratio." },
+    { "id": "nidec-climate-change", "organisation": "NIDEC CORPORATION", "title": "Climate Change Countermeasures (web page)", "type": "webpage", "url": "https://www.nidec.com/en/sustainability/environment/climate-change/", "accessed": "2026-12-03", "verificationClass": "official_webpage", "notes": "Local HTML snapshot saved 2026-12-03." },
+    { "id": "nidec-climate-scope12", "organisation": "NIDEC CORPORATION", "title": "Reducing CO₂ Emissions from Our Business Activity (web page)", "type": "webpage", "url": "https://www.nidec.com/en/sustainability/environment/climate-change/scope12/", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "official_webpage", "notes": "Local HTML snapshot saved 2026-12-03." },
+    { "id": "nidec-climate-scope3", "organisation": "NIDEC CORPORATION", "title": "Reducing CO₂ in Supply Chain and Product Use (web page)", "type": "webpage", "url": "https://www.nidec.com/en/sustainability/environment/climate-change/scope3/", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "official_webpage", "notes": "Local HTML snapshot saved 2026-12-03." },
+    { "id": "nidec-ir-2024", "organisation": "NIDEC CORPORATION", "title": "Integrated Report 2024", "type": "integrated_report", "url": "https://www.nidec.com/files/user/www-nidec-com/sustainability/integrated_report/IntegratedReport2024_en.pdf", "accessed": "2026-12-03", "reportingYear": 2023, "verificationClass": "primary_document", "notes": "Latest integrated report on the site (covers FY2023); used only for profile and frameworks. Citations use PDF pages." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "esg_data_book", "source": "nidec-esg-data-fy2024", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)", "scope": "Scope 1, Scope 2 (location and market), Scope 3 categories 1 and 11 (ISO 14064-3); total electricity, renewable electricity and renewable energy introduction ratio (ISAE 3000). Fiscal year 2024 (Apr 2024-Mar 2025), 346 sites." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 135, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)", "scope": "ISO 14064-3, limited (nidec-ghg-verification-fy2024, PDF p.1)" }, "reportedWording": "Scope 1 ★ *2 | kt-CO₂ | 282 | 253 | 135", "trendBreak": true, "note": "Footnote *5: from FY2024 the Scope 1 calculation method was revised; FY2022-FY2023 not yet recalculated, so FY2024 is not comparable with earlier years. JACO verified 'Scope 1: 135 ktCO2e'." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 253, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Scope 1 ★ *2 | kt-CO₂ | 282 | 253", "note": "Old Scope 1 method (footnote *5)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 751, "unit": "ktCO2e", "scope2Method": "market", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)" }, "reportedWording": "Scope 2 (Market-based) ★ | kt-CO₂ | 800 | 774 | 751" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 774, "unit": "ktCO2e", "scope2Method": "market", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Scope 2 (Market-based) ★ | kt-CO₂ | 800 | 774" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 879, "unit": "ktCO2e", "scope2Method": "location", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)" }, "reportedWording": "Scope 2 (Location-based) ★ | kt-CO₂ | 904 | 895 | 879" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 895, "unit": "ktCO2e", "scope2Method": "location", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Scope 2 (Location-based) ★ | kt-CO₂ | 904 | 895" },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 267872, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Scope 3 | kt-CO₂ | 329,005 | 281,461 | 267,872", "note": "Reported total of categories 1-15. Only categories 1 and 11 are assured. Category 11 (use of sold products) is 97% of the total." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 281461, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Scope 3 | kt-CO₂ | 329,005 | 281,461" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 5133, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)" }, "reportedWording": "Category 1 ★ | Purchased goods and services | kt-CO₂ | 5,814 | 5,552 | 5,133" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 346, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 2 | Capital goods | kt-CO₂ | 396 | 293 | 346" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 225, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 3 | Fuel-and-energy-related activities ... | kt-CO₂ | 207 | 209 | 225" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 1054, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 4 | Upstream transportation and distribution | kt-CO₂ | 840 | 631 | 1,054" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 21, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 5 | Waste generated in operations | kt-CO₂ | 16 | 16 | 21" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 112, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 6 | Business travel | kt-CO₂ | 13 | 21 | 112" },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 82, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 7 | Employee commuting | kt-CO₂ | 72 | 67 | 82" },
+    { "metric": "ghg_scope3_c8", "year": 2024, "state": "not_disclosed", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "note": "Shown as '- (Included in Scope 1)'." },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "not_disclosed", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "note": "Shown as 'Not relevant'." },
+    { "metric": "ghg_scope3_c10", "year": 2024, "state": "disclosed", "value": 3, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 10 | Processing of sold products | kt-CO₂ | 7 | 4 | 3" },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 259662, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)" }, "reportedWording": "Category 11 ★ | Use of sold products | kt-CO₂ | 320,105 | 273,540 | 259,662", "note": "Calculated with grid factors of the countries of manufacture, as end-use countries are unknown (Calculation Method page)." },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 1227, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 12 | End of life treatment of sold products | kt-CO₂ | 1,527 | 1,121 | 1,227" },
+    { "metric": "ghg_scope3_c13", "year": 2024, "state": "not_disclosed", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "note": "Shown as 'Not relevant'." },
+    { "metric": "ghg_scope3_c14", "year": 2024, "state": "not_disclosed", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "note": "Shown as 'Not relevant'." },
+    { "metric": "ghg_scope3_c15", "year": 2024, "state": "disclosed", "value": 7, "unit": "ktCO2e", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions", "reportedWording": "Category 15 | Investments | kt-CO₂ | 8 | 7 | 7" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 2527315, "unit": "MWh", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions (energy rows)", "reportedWording": "Total energy consumption | MWh | 2,628,309 | 2,366,640 | 2,527,315", "note": "Fuel 634,221 + steam/heat/cooling 14,085 + electricity 1,879,009 MWh. Only the electricity lines are assured." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 2366640, "unit": "MWh", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions (energy rows)", "reportedWording": "Total energy consumption | MWh | 2,628,309 | 2,366,640" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 13.6, "unit": "%", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions (energy rows)", "assurance": { "level": "limited", "provider": "Japan Audit and Certification Organization for Environment and Quality (JACO)", "scope": "ISAE 3000 (nidec-env-verification-fy2024, PDF p.1)" }, "reportedWording": "Renewable energy: introduction ratio ☆ | % | 7.8 | 12.6 | 13.6", "note": "Printed 'renewable energy introduction ratio'; it matches renewable electricity 256,777 ÷ total electricity 1,879,009 MWh (13.67%, apparently truncated to 13.6), so it is a share of electricity. See data gaps." },
+    { "metric": "renewable_electricity_share", "year": 2023, "state": "disclosed", "value": 12.6, "unit": "%", "page": "XHTML p.1, E/Environment > Greenhouse gas (GHG) emissions (energy rows)", "reportedWording": "Renewable energy: introduction ratio ☆ | % | 7.8 | 12.6" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 8197, "unit": "thousand m3", "coverage": "Manufacturing sites (98.2% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Water Resource Management", "reportedWording": "Total Water Withdrawal | Thousand ㎥ | 8,691 | 8,179 | 8,197" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 8179, "unit": "thousand m3", "coverage": "Manufacturing sites (97.3% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Water Resource Management", "reportedWording": "Total Water Withdrawal | Thousand ㎥ | 8,691 | 8,179" },
+    { "metric": "water_consumption", "year": 2024, "state": "not_found", "page": "XHTML p.1, E/Environment > Water Resource Management", "note": "No water consumption row. The table gives withdrawal (8,197) and discharge (6,465 thousand m³) only; no consumption figure is printed." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 313219, "unit": "t", "coverage": "Manufacturing sites (98.2% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Resources Management", "reportedWording": "Total waste generated (including solids and liquids) | t | 304,245 | 289,269 | 313,219" },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 289269, "unit": "t", "coverage": "Manufacturing sites (97.3% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Resources Management", "reportedWording": "Total waste generated (including solids and liquids) | t | 304,245 | 289,269" },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 84.5, "unit": "%", "coverage": "Manufacturing sites (98.2% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Resources Management", "reportedWording": "Recycled ratio | % | 37.5 | 83.9 | 84.5", "note": "Printed 'Recycled ratio' = recycled amount 264,721 ÷ total waste 313,219 t." },
+    { "metric": "waste_diversion_rate", "year": 2023, "state": "disclosed", "value": 83.9, "unit": "%", "coverage": "Manufacturing sites (97.3% data coverage by personnel)", "page": "XHTML p.1, E/Environment > Resources Management", "reportedWording": "Recycled ratio | % | 37.5 | 83.9" }
+  ],
+  "targets": [
+    { "id": "nidec-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions by 42% by FY2030 compared with FY2022.", "scopes": ["1", "2"], "baseline": { "year": 2022 }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "validation": "sbti_validated", "source": "nidec-climate-scope12", "page": "Web page, Target section", "note": "Page states the targets were validated by SBTi in August 2024 (1.5°C). Page reports an 18.1% Scope 1+2 decrease vs FY2022 in FY2024, but Scope 1 method changed in FY2024." },
+    { "id": "nidec-2040-net-zero-scope12", "category": "emissions", "type": "net_zero", "description": "Net-zero Scope 1 and 2 emissions by FY2040.", "scopes": ["1", "2"], "target": { "year": 2040 }, "validation": "not_stated", "source": "nidec-climate-scope12", "page": "Web page, Target section" },
+    { "id": "nidec-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions by 25% by FY2030 compared with FY2022.", "scopes": ["3"], "baseline": { "year": 2022 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "validation": "sbti_validated", "source": "nidec-climate-scope3", "page": "Web page, Target section", "note": "Page states the target obtained SBTi certification in August 2024." },
+    { "id": "nidec-2050-net-zero-supply-chain", "category": "emissions", "type": "net_zero", "description": "Net zero across the entire supply chain by FY2050.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "not_stated", "source": "nidec-climate-scope3", "page": "Web page, Target section" },
+    { "id": "nidec-2025-scope12-plan", "category": "emissions", "type": "absolute", "description": "Seventh medium-term environmental conservation plan: reduce Scope 1 and 2 emissions by 15.8% in FY2025 compared with FY2022.", "scopes": ["1", "2"], "baseline": { "year": 2022 }, "target": { "year": 2025, "value": 15.8, "unit": "% reduction" }, "validation": "self_declared", "source": "nidec-climate-scope12", "page": "Web page, seventh mid-term environmental conservation plan table" },
+    { "id": "nidec-2025-scope3-plan", "category": "emissions", "type": "absolute", "description": "Seventh medium-term environmental conservation plan (revised October 2024): reduce Scope 3 emissions by 9.4% in FY2025 compared with FY2022.", "scopes": ["3"], "baseline": { "year": 2022 }, "target": { "year": 2025, "value": 9.4, "unit": "% reduction" }, "validation": "self_declared", "source": "nidec-climate-scope3", "page": "Web page, Target section" },
+    { "id": "nidec-renewable-ratio", "category": "energy", "type": "increase_to", "description": "Renewable energy introduction ratio of 40% by FY2025 and 80% by FY2030.", "target": { "year": 2030, "value": 80, "unit": "%" }, "latest": { "year": 2024, "value": 13.6, "unit": "%" }, "validation": "self_declared", "source": "nidec-climate-scope12", "page": "Web page, Target section", "note": "Interim FY2025 goal of 40% is a materiality KPI; FY2024 actual 13.6%." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Listed among the reporting guidelines of the Integrated Report 2024.", "source": "nidec-ir-2024", "page": "PDF p.3" },
+    { "name": "TCFD", "detail": "Supports TCFD since April 2022 and discloses governance, strategy, risk management and metrics and targets in line with it.", "source": "nidec-climate-change", "page": "Web page, Initiatives Related to the TCFD Recommendations" }
+  ],
+  "dataGaps": [
+    { "year": 2025, "kind": "missing", "description": "No FY2025 (Apr 2025-Mar 2026) environmental data and no Integrated Report 2025 were published on the English or Japanese sites when checked; the ESG Data page (dated March 2026) ends at FY2024. FY2024 is the latest year.", "source": "nidec-esg-data-fy2024", "page": "XHTML p.1" },
+    { "metric": "renewable_electricity_share", "year": 2024, "kind": "ambiguous", "description": "The printed 'Renewable energy: introduction ratio' (13.6%) does not say its denominator; it matches renewable electricity ÷ total electricity (13.67%, truncated) and sits in the electricity rows, so it is treated as a share of electricity.", "source": "nidec-esg-data-fy2024", "page": "XHTML p.1" },
+    { "metric": "ghg_scope1", "year": 2024, "kind": "other", "description": "Scope 1 method revised from FY2024 (footnote *5); FY2022-FY2023 not yet recalculated, so the drop from 253 to 135 kt is partly methodological.", "source": "nidec-esg-data-fy2024", "page": "XHTML p.1" },
+    { "kind": "boundary_mismatch", "description": "GHG and energy cover 100% of consolidated sales; waste and water cover manufacturing sites only (98.2% of manufacturing-site personnel in FY2024). The consolidation approach (operational/financial control) is not stated.", "source": "nidec-esg-data-fy2024", "page": "XHTML p.1" }
+  ],
+  "comparabilityNotes": ["Japanese April-March fiscal year labelled by start year: FY2024 = Apr 2024-Mar 2025.", "GHG is printed as 'kt-CO₂'; the JACO verification report states the same figures as ktCO2e.", "Scope 1 for FY2024 uses a revised method (trend break vs FY2023).", "Scope 3 is dominated by category 11 (use of sold motors), computed with grid factors of the manufacturing countries over lifetime use.", "Water and waste exclude non-manufacturing sites."]
+}

@@ -1,0 +1,96 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "eneos",
+    "name": "ENEOS Holdings",
+    "legalName": "ENEOS Holdings, Inc.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "5020" },
+      { "exchange": "NSE-Nagoya", "ticker": "5020" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Integrated oil, refining, marketing, metals and energy",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "ENEOS labels its April–March year by the year it starts: the ESG Data Book 2025 (published January 2026) covers 'fiscal 2024 (April 1, 2024 to March 31, 2025)' and the tables are headed FY2024, stored as 2024. Honda labels the same period by its end year (2025); Toyota, like ENEOS, uses the start year."
+    },
+    "website": "https://www.hd.eneos.co.jp/english/",
+    "sustainabilityPage": "https://www.hd.eneos.co.jp/english/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ENEOS REPORT ESG DATA BOOK 2025 (PDF edition, January 2026; fiscal 2024): Environmental data tables PDF pp.157-160 (energy, GHG Scope 1/2, Scope 3, water, waste), targets PDF pp.26, 33, assurance report PDF p.170. Energy and water are printed in units the dictionary does not accept (million kL crude oil equivalent; million tonnes), so they are recorded as gaps rather than converted. Integrated Report not downloaded (outside the authorised scope).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "eneos-esgdb-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte Tohmatsu Sustainability Co., Ltd.",
+      "scope": "Environmental and social information marked with an assurance symbol in the data tables for the year ended 31 March 2025 (PDF pp.157, 170); the symbols are not machine-readable, so coverage of each individual indicator needs a human check"
+    }
+  },
+  "sources": [
+    { "id": "eneos-esgdb-2025", "organisation": "ENEOS Holdings, Inc.", "title": "ENEOS REPORT ESG DATA BOOK 2025", "type": "esg_data_book", "url": "https://www.hd.eneos.co.jp/english/esgdb/report/pdf/eneos_en_2024_f.pdf", "accessed": "2026-12-10", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Fiscal 2024 = 1 April 2024 to 31 March 2025; file name says 2024, edition title says 2025. Printed page = PDF page − 1 (printed p.156 = PDF p.157). Citations use PDF pages. GHG in million tonnes, energy in million kL crude oil equivalent, water in million tonnes, waste in tonnes." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "esg_data_book", "source": "eneos-esgdb-2025", "assurance": { "level": "limited", "provider": "Deloitte Tohmatsu Sustainability Co., Ltd.", "scope": "Environmental and social information marked in the data tables for the year ended 31 March 2025, ISAE 3000 / ISAE 3410 (PDF p.170)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 22.18, "unit": "MtCO2e", "page": "PDF p.157", "coverage": "166 business sites at 91 companies (ENEOS, ENEOS Xplora, ENEOS Materials, ENEOS Power, ENEOS Renewable Energy, JX Advanced Metals, NIPPO); scope of data was expanded from FY2024", "reportedWording": "(1) Scope 1 Million tonnes 25.55 23.14 22.18", "note": "Printed under 'CO2 emissions' (energy-derived CO2); non-energy-derived CO2 (0.87 Mt) and non-CO2 gases are separate lines, so total GHG (24.68 Mt) is higher than Scope 1+2. Calculated under Japan's Global Warming Countermeasures Act; GHG Protocol 'controlled approach' (PDF p.28)." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 23.14, "unit": "MtCO2e", "page": "PDF p.157", "note": "FY2023 scope excluded ENEOS Materials, Power and Renewable Energy groups (scope expanded in FY2024)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "not_found", "page": "PDF pp.157-158", "note": "Scope 2 is printed as 1.48 Mt (FY2024) 'calculated using emissions factors by electricity supplier' but the report does not call it market- or location-based, and no second Scope 2 figure is printed. Not recorded as either method." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "not_found", "page": "PDF pp.157-158", "note": "No location-based Scope 2 figure printed; the single Scope 2 figure (1.48 Mt) has an unstated method." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 184.97, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only; categories 1-7, 11 and 14 (category 9 shown as '-'; categories 8, 10, 12, 13, 15 not listed)", "page": "PDF p.158", "reportedWording": "GHG emissions Million tonnes 210.19 191.44 184.97", "note": "Printed total of the listed categories only; not group-wide (PDF pp.28, 158). Category 11 (use of sold products) is 159.00 Mt. From fiscal 2023 some transportation and distribution categories were reviewed." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 191.44, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 22.54, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158", "reportedWording": "1 Purchased goods and services Million tonnes 22.69 21.25 22.54" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 0.47, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 0.03, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 2.57, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 0.06, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 0.018, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 0.002, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "not_disclosed", "page": "PDF p.158", "note": "Shown as '-' for FY2023 and FY2024 (0.37 Mt in FY2022); the report notes a review of transportation and distribution categories from FY2023." },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 159, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158", "reportedWording": "11 Use of sold products Million tonnes 183.42 166.00 159.00", "note": "Based on latest petroleum product sales volumes (PDF p.28)." },
+    { "metric": "ghg_scope3_c14", "year": 2024, "state": "disclosed", "value": 0.28, "unit": "MtCO2e", "boundary": "subsidiary_only", "coverage": "ENEOS Corporation only", "page": "PDF p.158" },
+    { "metric": "energy_total", "year": 2024, "state": "not_found", "page": "PDF p.157", "note": "Energy consumption is printed only as 10.40 million kL crude oil equivalent (and electricity 2,898 million kWh); neither unit is an accepted energy unit, so no value is recorded and nothing is converted. No total in TJ/GJ/MWh printed." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "not_found", "page": "PDF p.157", "note": "No percentage of electricity from renewable sources in the data tables (PDF pp.157-160); the narrative mentions only generation by ENEOS Renewable Energy (about 1.6 billion kWh), not a consumption share." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "not_found", "page": "PDF p.159", "note": "The table gives 'Water used' of 1,508.02 million tonnes (incl. 1,329.79 Mt seawater), a unit ('million tonnes') not accepted by the dictionary, and it is not labelled as withdrawal; not converted. See data gap." },
+    { "metric": "water_consumption", "year": 2024, "state": "not_found", "page": "PDF p.159", "note": "Only water used and water discharged are printed; no water consumption figure." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 3749443, "unit": "t", "page": "PDF p.160", "reportedWording": "Total waste Tonnes 3,691,031 3,481,738 3,749,443", "note": "Landfill disposal 28,104 t (0.8% waste-to-landfill ratio). JX Advanced Metals total waste covers 46 sites at 31 companies, its landfill data 42 sites at 27 companies." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 3481738, "unit": "t", "page": "PDF p.160" },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "not_found", "page": "PDF p.160", "note": "Only landfill volume and a 0.8% waste-to-landfill ratio are printed; no diversion or recycling rate (GRI 306-4 not provided as a figure)." }
+  ],
+  "targets": [
+    { "id": "eneos-s12-2040", "category": "emissions", "type": "absolute", "description": "Reduce operational greenhouse gas emissions (Scope 1+2) 73% by fiscal 2040 versus fiscal 2013, in line with the government's targets.", "scopes": ["1", "2"], "baseline": { "year": 2013 }, "target": { "year": 2040, "value": 73, "unit": "% reduction" }, "validation": "self_declared", "source": "eneos-esgdb-2025", "page": "PDF p.26", "note": "Conditional on external policy and technology development (PDF p.26 footnotes). The report says SDA was not used because SBTi was still preparing oil and gas guidance (PDF p.34); not SBTi-validated." },
+    { "id": "eneos-s12-2025-27", "category": "emissions", "type": "absolute", "description": "Annual Scope 1+2 targets: 27.00 Mt or less in FY2025, 26.35 Mt or less in FY2026, 26.81 Mt or less in FY2027 (base year FY2013: 34.46 Mt).", "scopes": ["1", "2"], "baseline": { "year": 2013, "value": 34.46, "unit": "MtCO2e" }, "target": { "year": 2027, "value": 26.81, "unit": "MtCO2e" }, "validation": "self_declared", "source": "eneos-esgdb-2025", "page": "PDF p.33" },
+    { "id": "eneos-nz-2050", "category": "emissions", "type": "net_zero", "description": "Carbon neutrality (net-zero) for operational greenhouse gas emissions (Scope 1+2) by fiscal 2050.", "scopes": ["1", "2"], "target": { "year": 2050 }, "validation": "self_declared", "source": "eneos-esgdb-2025", "page": "PDF p.26" },
+    { "id": "eneos-landfill", "category": "waste", "type": "intensity", "description": "Maintain a waste-to-landfill ratio of less than 1% (zero emissions); refineries target less than 0.3%.", "target": { "year": 2025, "value": 1, "unit": "% waste-to-landfill ratio (maximum)" }, "validation": "self_declared", "source": "eneos-esgdb-2025", "page": "PDF p.47", "note": "ENEOS maintains zero emissions (landfill ratio below 1%); the 1% figure is the Keidanren petroleum-industry target for fiscal 2025, and refineries aim for below 0.3%." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "eneos-esgdb-2025", "page": "PDF pp.4, 171" },
+    { "name": "TCFD", "source": "eneos-esgdb-2025", "page": "PDF pp.4, 63" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2024, "kind": "ambiguous", "description": "Scope 2 is a single figure (1.48 Mt) using supplier-specific emission factors, which resembles a market-based approach, but the report does not label it market- or location-based and gives no second method. Not recorded under either metric; a person should check the Editorial Policy / corporate site.", "source": "eneos-esgdb-2025", "page": "PDF pp.157-158" },
+    { "metric": "energy_total", "year": 2024, "kind": "missing", "description": "Energy is printed in million kL crude oil equivalent (10.40) and electricity in million kWh (2,898), units not accepted by the dictionary; no GJ/TJ total printed.", "source": "eneos-esgdb-2025", "page": "PDF p.157" },
+    { "metric": "water_withdrawal", "year": 2024, "kind": "missing", "description": "'Water used' 1,508.02 million tonnes (of which seawater 1,329.79) is printed in 'million tonnes', not an accepted unit, and is not labelled withdrawal. Discharge 1,372.10 million tonnes. Not converted.", "source": "eneos-esgdb-2025", "page": "PDF p.159" },
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "boundary_mismatch", "description": "Scope 3 covers ENEOS Corporation only (not the group), and only categories 1-7, 11 and 14; Scope 1+2 covers 166 sites at 91 companies. Scope 3 therefore understates group Scope 3 relative to Scope 1+2.", "source": "eneos-esgdb-2025", "page": "PDF pp.28, 158" },
+    { "kind": "other", "description": "Assurance symbols that mark individual indicators in the data tables are not machine-readable, so which metrics are within Deloitte's limited assurance scope could not be confirmed.", "source": "eneos-esgdb-2025", "page": "PDF pp.157, 170" }
+  ],
+  "comparabilityNotes": ["ENEOS labels its April–March year by the year it starts: 'FY2024' = April 2024 to March 2025, stored as 2024 (same convention as Toyota; Honda uses the end year).", "Scope 1 and Scope 2 are printed as CO2 from energy sources; non-energy CO2 and non-CO2 gases are listed separately (total GHG 24.68 Mt vs Scope 1+2 23.66 Mt). The Scope 1/2 boundary was expanded in FY2024 (ENEOS Materials, Power, Renewable Energy added), so FY2024 is not like-for-like with earlier years; JX Advanced Metals became an equity-method affiliate in March 2025.", "Scope 3 is ENEOS Corporation only and covers a subset of categories; Scope 2 method is not labelled. Refinery energy and seawater use (about 88% of water used) are large and not comparable with non-refining peers."]
+}

@@ -1,0 +1,96 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "reckitt",
+    "name": "Reckitt",
+    "legalName": "Reckitt Benckiser Group plc",
+    "listings": [
+      { "exchange": "LSE", "ticker": "RKT" }
+    ],
+    "hq": {
+      "city": "Slough",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lon": -0.59
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar-year reporting; the ESG Data Book columns are 2021-2025 and the Sustainability Report 2025 covers 2025 performance (packaging data are reported a year in arrears, i.e. 2024; PDF p.5)."
+    },
+    "website": "https://www.reckitt.com",
+    "sustainabilityPage": "https://www.reckitt.com/our-impact/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Environment metrics sheet of the ESG Data Book (October 2026 version, 2025 column H). Targets and context from the Sustainability Report 2025 (PDF pp.5, 15-16). Headquarters town (Slough) is the Reckitt registered/operating HQ location and was not re-verified in the documents read.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "reckitt-databook-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "reckitt-databook-2025", "organisation": "Reckitt Benckiser Group plc", "title": "ESG Data Book 2025 (workbook, October 2026 locked version)", "type": "esg_data_book", "url": "https://eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltf3b5d8d2be914547/6ac60f0e0b44bc64baaae8ab/ESG_Databook_FINAL_locked_version_October_2026.xlsx", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Sheet 'Environment metrics': column C = 2015 baseline, E = 2022, F = 2023, G = 2024, H = 2025. A dagger after a 2025 value marks data assured by ERM CVS (limited assurance), per the sheet footnote. Some cells are text with commas and the dagger." },
+    { "id": "reckitt-sr-2025", "organisation": "Reckitt Benckiser Group plc", "title": "Sustainability Report 2025", "type": "sustainability_report", "url": "https://eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt8d0848c0b02e7e52/69cd46220c530c95012e3f8d/Reckitt_Sustainability_Report_2025.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page number = PDF page minus 1. Citations use PDF pages. Two-column layout; extracted lines interleave columns." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "reckitt-databook-2025", "assurance": { "level": "limited", "provider": "ERM CVS", "scope": "Selected 2025 sustainability data marked with a dagger in the data book (including Scope 1, Scope 2, Scope 3 total, energy, water withdrawal and renewable electricity). The assurance report itself was not read." } },
+    { "year": 2025, "type": "sustainability_report", "source": "reckitt-sr-2025", "assurance": { "level": "limited", "provider": "ERM CVS", "scope": "Selected disclosures marked '+ Assured by ERM CVS as part of its limited assurance scope' (PDF pp.2, 5, 15)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 101489, "unit": "tCO2e", "page": "'Environment metrics'!H11", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 1 GHG emission (tonnes CO2e) | 101,489†" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 106301, "unit": "tCO2e", "page": "'Environment metrics'!G11", "reportedWording": "Scope 1 GHG emission (tonnes CO2e) | 106301" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 6167, "unit": "tCO2e", "scope2Method": "market", "page": "'Environment metrics'!H12", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 2 GHG emissions (market-based) (tonnes CO2e) | 6,167†" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 6714, "unit": "tCO2e", "scope2Method": "market", "page": "'Environment metrics'!G12", "reportedWording": "Scope 2 GHG emissions (market-based) (tonnes CO2e) | 6714" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 226199, "unit": "tCO2e", "scope2Method": "location", "page": "'Environment metrics'!H13", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 2 GHG emissions (location-based)  (tonnes CO2e) | 226,199†" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 233065, "unit": "tCO2e", "scope2Method": "location", "page": "'Environment metrics'!G13", "reportedWording": "Scope 2 GHG emissions (location-based)  (tonnes CO2e) | 233065" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 7577749, "unit": "tCO2e", "page": "'Environment metrics'!H46", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Total Scope 3 emissions (direct consumer use only) (tonnes CO2e) | 7,577,749†", "note": "Reckitt's own Scope 3 total includes only direct consumer use (3.11 direct). Indirect consumer-use emissions (34.8 Mt, row 30) are reported separately and excluded. Excludes capital goods, upstream leased assets, processing of sold products, franchises and investments (PDF p.16)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 7921225.673370434, "unit": "tCO2e", "page": "'Environment metrics'!G46", "reportedWording": "Total Scope 3 emissions (direct consumer use only) (tonnes CO2e)", "note": "2024 column of the 2025 data book (any restatement is already reflected)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4253274.26, "unit": "tCO2e", "page": "'Environment metrics'!H33", "reportedWording": "Scope 3.1: GHG emissions from purchased goods and services (tonnes CO2e) | 4253274.26", "note": "Sum of raw materials (3,122,883), packaging (1,038,469) and third-party manufacturing (91,922) lines." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1028029.39, "unit": "tCO2e", "page": "'Environment metrics'!H37", "reportedWording": "Scope 3.4: GHG emissions from upstream transportation & distribution (tonnes CO2e) | 1028029.39" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 28125, "unit": "tCO2e", "page": "'Environment metrics'!H40", "reportedWording": "Scope 3.5: GHG emissions from waste generated in operations (tonnes CO2e) | 28125" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 31978.221289999998, "unit": "tCO2e", "page": "'Environment metrics'!H41", "reportedWording": "Scope 3.6: GHG emissions from business travel (tonnes CO2e) | 31978.221289999998" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1547191.193, "unit": "tCO2e", "page": "'Environment metrics'!H42", "reportedWording": "Scope 3.9: GHG emissions from downstream transportation & distribution (tonnes CO2e) | 1547191.193" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 335642.960651689, "unit": "tCO2e", "page": "'Environment metrics'!H43", "reportedWording": "Scope 3.11: GHG emissions from use of sold products (direct only) (tonnes CO2e) | 335642.960651689", "note": "Direct use only; indirect consumer use (34.8 Mt) excluded." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 323026.903640817, "unit": "tCO2e", "page": "'Environment metrics'!H44", "reportedWording": "Scope 3.12: GHG emissions from end-of-life treatment of sold products (tonnes CO2e) | 323026.903640817" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 30481, "unit": "tCO2e", "page": "'Environment metrics'!H45", "reportedWording": "Scope 3.13: GHG emissions from downstream leased assets (tonnes CO2e) | 30481" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 4187518, "unit": "GJ", "page": "'Environment metrics'!H22", "coverage": "Manufacturing and warehouses only", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Total energy use (GJ) (manufacturing and warehouses only)  | 4,187,518†" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 4256258, "unit": "GJ", "page": "'Environment metrics'!G22", "coverage": "Manufacturing and warehouses only", "reportedWording": "Total energy use (GJ) (manufacturing and warehouses only)  | 4256258" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 97, "unit": "%", "page": "PDF p.16", "source": "reckitt-sr-2025", "reportedWording": "Overall, 97% of our electricity now comes from renewable", "note": "Data book H18 prints 97%† (assured). Mix of on-site generation, PPAs, green tariffs and RECs; no split of unbundled certificates is given on the page." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 7445702, "unit": "m3", "page": "'Environment metrics'!H51", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Total water use (withdrawals) in our operations (m3) | 7,445,702†" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 7627798, "unit": "m3", "page": "'Environment metrics'!G51", "reportedWording": "Total water use (withdrawals) in our operations (m3) | 7627798" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 72596, "unit": "t", "page": "'Environment metrics'!H86", "coverage": "Manufacturing and warehouse facilities", "reportedWording": "Total waste from manufacturing and warehouse facilities (metric tonnes) | 72596", "note": "Non-hazardous 56,973 t plus hazardous 15,623 t (rows 87-88)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 72563, "unit": "t", "page": "'Environment metrics'!G86", "coverage": "Manufacturing and warehouse facilities", "reportedWording": "Total waste from manufacturing and warehouse facilities (metric tonnes) | 72563" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "'Environment metrics'!H51", "note": "Data book Environment sheet gives withdrawal and discharge only; a consumption figure (2,719,832 m3) appears only inside a multi-line text cell of the SASB Index sheet and was not recorded." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "'Environment metrics'!H93", "note": "The sheet prints 'Percentage of waste reused/recycled' (67%) as a fraction, not a diversion rate; not recorded as diversion." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "'Environment metrics'!H101", "note": "Only a % reduction in virgin plastic vs 2020 and total plastic weight are tabulated; virgin plastic tonnes not given. The report says packaging data relate to 2024." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_found", "page": "PDF p.5", "source": "reckitt-sr-2025", "note": "Packaging recyclability is tabulated in the data book 2025 column, but the Sustainability Report states all packaging data relate to 2024 (PDF p.5) and the SASB sheet says 2025 packaging data are due July 2026; year ambiguity, so not recorded." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "'Environment metrics'!H125", "note": "Only palm-oil Deforestation Conversion Free scores per commodity are tabulated, not a group deforestation-free share." }
+  ],
+  "targets": [
+    { "id": "reckitt-net-zero-2040", "category": "emissions", "type": "net_zero", "description": "Net zero across the value chain by 2040 (Scopes 1, 2, 3.1, 3.11 direct only and 3.12).", "target": { "year": 2040 }, "validation": "not_stated", "source": "reckitt-sr-2025", "page": "PDF p.5" },
+    { "id": "reckitt-s12-2030", "category": "emissions", "type": "absolute", "description": "65% absolute reduction in Scope 1 and 2 emissions by 2030 vs 2015.", "scopes": ["1", "2"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 65, "unit": "% reduction" }, "latest": { "year": 2025, "value": 73, "unit": "% reduction" }, "validation": "sbti_validated", "source": "reckitt-sr-2025", "page": "PDF p.15", "note": "Report refers to 'our SBTi validated science-based targets' and is revalidating them." },
+    { "id": "reckitt-s3-2030", "category": "emissions", "type": "absolute", "description": "50% reduction in Scope 3 emissions by 2030 vs 2015.", "scopes": ["3"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 8, "unit": "% reduction" }, "validation": "sbti_validated", "source": "reckitt-sr-2025", "page": "PDF p.15" },
+    { "id": "reckitt-renewable-elec-2030", "category": "energy", "type": "absolute", "description": "100% renewable electricity by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 97, "unit": "%" }, "validation": "not_stated", "source": "reckitt-sr-2025", "page": "PDF p.15" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "reckitt-sr-2025", "page": "PDF p.2" },
+    { "name": "SASB", "source": "reckitt-sr-2025", "page": "PDF p.5" }
+  ],
+  "dataGaps": [
+    { "kind": "ambiguous", "description": "Scope 3 total excludes indirect consumer-use emissions (34.8 Mt in 2025), which are reported separately; the headline total is therefore not comparable to peers that include use-phase indirect emissions.", "source": "reckitt-databook-2025", "page": "'Environment metrics'!H46" },
+    { "kind": "boundary_mismatch", "description": "Energy and waste cover manufacturing and warehouse facilities only, not the whole group.", "source": "reckitt-databook-2025", "page": "'Environment metrics'!H22" },
+    { "kind": "missing", "description": "Scope 3 categories 2, 3, 7, 8, 10, 14 and 15 are not reported (2, 8, 10, 14 and 15 stated as not applicable or not relevant; 3 and 7 not listed).", "source": "reckitt-sr-2025", "page": "PDF p.16" },
+    { "kind": "ambiguous", "description": "Consolidation approach (operational or financial control) is stated in the Basis of Reporting, which was not downloaded; recorded as not_stated.", "source": "reckitt-sr-2025", "page": "PDF p.5" }
+  ],
+  "comparabilityNotes": ["Reckitt's Scope 3 total covers purchased goods, logistics, waste, travel, downstream leased assets, direct use of sold products and end-of-life only; indirect consumer use (34.8 Mt) is excluded.", "Energy is reported in GJ for manufacturing and warehouses only.", "Packaging metrics are reported a year in arrears (2024) per the Sustainability Report."]
+}

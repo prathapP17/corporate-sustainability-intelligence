@@ -1,0 +1,106 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "kone",
+    "name": "KONE",
+    "legalName": "KONE Corporation",
+    "listings": [
+      { "exchange": "Nasdaq Helsinki", "ticker": "KNEBV" }
+    ],
+    "hq": {
+      "city": "Helsinki",
+      "country": "Finland",
+      "lat": 60.17,
+      "lon": 24.94
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Industrial Machinery (elevators, escalators and automatic doors; maintenance and modernization)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"],
+      "classificationNote": "KONE's ESRS Sustainability Statement 2025 maps its reporting to the SASB Electrical and Electronic Equipment (RT-EE) standard (PDF p.2), so RT-EE is used. KONE (elevators, escalators, doors and maintenance) is sometimes grouped with industrial machinery (RT-IG)."
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar-year financial and sustainability reporting period 1.1.-31.12.2025 (assurance report, Annual Review 2025 PDF p.167)."
+    },
+    "website": "https://www.kone.com",
+    "sustainabilityPage": "https://www.kone.com/global/en/sustainability/sustainability-reporting.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "GHG, energy and renewable-electricity figures read from the ESRS Sustainability Statement 2025 (standalone extract of the Annual Review 2025; tables 19-22, PDF pp.31-32; reporting principles PDF p.33; targets PDF pp.25-26). Water and waste are not material under KONE's ESRS double materiality assessment (Statement PDF p.9) and were read from the voluntary GRI-referenced Sustainability Supplement 2025 (data tables PDF p.12). Assurance and company identity from the full Annual Review 2025 (PDF pp.18, 93, 167). HQ city is the registered domicile stated in the Annual Review (Helsinki); the report does not name a separate head-office city.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "kone-ss-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young Oy",
+      "scope": "Group sustainability statement (ESRS and EU Taxonomy), limited assurance (Annual Review 2025 PDF p.167)."
+    }
+  },
+  "sources": [
+    { "id": "kone-ss-2025", "organisation": "KONE Corporation", "title": "Sustainability Statement 2025 (part of the Board of Directors' Report, KONE Annual Review 2025)", "type": "sustainability_report", "url": "https://www.kone.com/en/Images/Sustainability-Statement-2025_tcm17-141649.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Standalone 58-page extract of the Annual Review. Printed page = PDF page + 31 (PDF p.32 is printed p.63). Numbers use comma thousands separators. Table 22 Scope 3 total and category 4-6 rows print only three values; by summation they are 2023, 2024 and 2025 (no 2018 base-year value)." },
+    { "id": "kone-supplement-2025", "organisation": "KONE Corporation", "title": "KONE Sustainability Supplement 2025", "type": "sustainability_report", "url": "https://assets.kone.com/adobe/assets/urn:aaid:aem:5487a136-ed0e-4586-a6a3-79e986a33032/renditions/original/as/KONE%20Sustainability%20Supplement%202025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Voluntary report prepared with reference to the GRI Standards, covering topics outside KONE's ESRS material topics. Printed page numbers match PDF pages." },
+    { "id": "kone-ar-2025", "organisation": "KONE Corporation", "title": "KONE Annual Review 2025", "type": "annual_report", "url": "https://assets.kone.com/adobe/assets/urn:aaid:aem:f93ba782-9bb3-4d76-b2df-16301cd081cf/renditions/original/as/KONE%20Annual%20Review%202025.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Full 183-page Annual Review; used for the sustainability assurance report (PDF p.167), share listing (PDF p.18) and domicile (PDF p.93). Printed page numbers match PDF pages." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "kone-ar-2025", "assurance": { "level": "limited", "provider": "Ernst & Young Oy", "scope": "Limited assurance on the group sustainability statement (ESRS, EU Taxonomy) (Annual Review PDF p.167). Separate EY limited assurance (ISAE 3000) on selected Sustainability Supplement indicators incl. GRI 303-3 water withdrawal and GRI 306-3 waste generated (Supplement PDF p.25)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 110200, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "Gross Scope 1 GHG emissions (tCO2eq) 119,600 114,000 113,800 | 110,200", "note": "Gross Scope 1. Net Scope 1 including natural gas RECs/GOs is 107,300 tCO2 (table 22 footnote 6). Columns: base year 2018, 2023, 2024, 2025." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 113800, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "Gross Scope 1 GHG emissions (tCO2eq) 119,600 114,000 113,800", "note": "Prior-year column of table 22." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1100, "unit": "tCO2e", "scope2Method": "market", "page": "p.63 (PDF p.32)", "reportedWording": "Gross market-based Scope 2 GHG emissions (tCO2eq) | 35,100 4,900 4,400 1,100", "note": "Half from non-renewable electricity and half from district heating (PDF p.33)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 4400, "unit": "tCO2e", "scope2Method": "market", "page": "p.63 (PDF p.32)", "reportedWording": "Gross market-based Scope 2 GHG emissions (tCO2eq) | 35,100 4,900 4,400", "note": "Restated in the 2025 report due to more accurate emission factors (table 22 footnote 8)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 29800, "unit": "tCO2e", "scope2Method": "location", "page": "p.63 (PDF p.32)", "reportedWording": "Gross location-based Scope 2 GHG emissions (tCO2eq) 36,900 32,000 31,500 29,800" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 31500, "unit": "tCO2e", "scope2Method": "location", "page": "p.63 (PDF p.32)", "reportedWording": "Gross location-based Scope 2 GHG emissions (tCO2eq) 36,900 32,000 31,500" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 10181000, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 12,530,600 11,837,500 10,181,000", "note": "Covers categories 1, 4, 5, 6 and 11 (lifetime use-phase emissions); equals the sum of those rows. Annual category 11 emissions (292,500) are excluded from the total." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 11837500, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 12,530,600 11,837,500", "note": "Row prints 2023, 2024, 2025 only. Category 1 figures for 2023-2024 were restated (PDF p.34)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 3614600, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "1. Purchased goods and services 4,285,300 4,288,100 4,026,700 3,614,600", "note": "Elevators and escalators for new construction and modernization projects delivering new units (PDF p.33)." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 149300, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "4. Upstream transportation and distribution | 108,600 107,400 149,300", "trendBreak": true, "note": "The 2025 logistics calculation method was updated; 2023 and 2024 are not comparable (table 22 footnote 7)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 1800, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "5. Waste generated in operations 2,600 2,200 1,800" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 21400, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "6. Business traveling 18,000 20,500 21,400" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 6393900, "unit": "tCO2e", "page": "p.63 (PDF p.32)", "reportedWording": "11. Use of sold products ... Lifetime (included in total Scope 3) 8,308,800 8,113,300 7,680,700 6,393,900", "note": "Lifetime energy use of products ordered in the year. Annual figure (292,500) reported separately and excluded from the total." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 526900, "unit": "MWh", "page": "p.62 (PDF p.31)", "reportedWording": "Total energy consumption 526,900 546,500 537,100", "note": "Table 19; columns 2025, 2024, 2023. 17% renewable (table 20)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 546500, "unit": "MWh", "page": "p.62 (PDF p.31)", "reportedWording": "Total energy consumption 526,900 546,500" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 99.6, "unit": "%", "page": "p.57 (PDF p.26)", "reportedWording": "2030. By 2025, KONE attained a 99.6% share of | renewable electricity.", "note": "From the assured Sustainability Statement. The Sustainability Supplement KPI table gives 99.8% for 'own facilities' (Supplement p.6); see data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 268.2, "unit": "ML", "source": "kone-supplement-2025", "page": "p.12", "coverage": "Water data collected in 60% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "limited", "provider": "Ernst & Young Oy", "scope": "GRI 303-3 Water withdrawal (Supplement p.25)" }, "reportedWording": "Water withdrawal, ML ... Total | 295.2 | 278.7 | 268.2", "note": "All from municipal water (ground water 0). Columns 2023, 2024, 2025. Water is not material under KONE's ESRS assessment and is reported only in the voluntary Supplement." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 278.7, "unit": "ML", "source": "kone-supplement-2025", "page": "p.12", "coverage": "Water data collected in 60% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "limited", "provider": "Ernst & Young Oy", "scope": "GRI 303-3 Water withdrawal (Supplement p.25)" }, "reportedWording": "Water withdrawal, ML ... Total | 295.2 | 278.7" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "source": "kone-supplement-2025", "page": "p.12", "note": "Supplement water table gives withdrawal and wastewater effluents only; the ESRS Statement omits water as not material (Statement PDF pp.9-11)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 37000, "unit": "t", "source": "kone-supplement-2025", "page": "p.12", "coverage": "Waste data collected in 49% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "limited", "provider": "Ernst & Young Oy", "scope": "GRI 306-3 Waste generated (Supplement p.25)" }, "reportedWording": "Waste, tonnes | 2023 | 2024 | 2025 ... Total Waste | 40,000 | 36,100 | 37,000", "note": "Non-hazardous 36,200 + hazardous 800 t. Waste is not material under KONE's ESRS assessment and is reported only in the voluntary Supplement." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 36100, "unit": "t", "source": "kone-supplement-2025", "page": "p.12", "coverage": "Waste data collected in 49% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "limited", "provider": "Ernst & Young Oy", "scope": "GRI 306-3 Waste generated (Supplement p.25)" }, "reportedWording": "Total Waste | 40,000 | 36,100" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 91, "unit": "%", "source": "kone-supplement-2025", "page": "p.10", "coverage": "Waste data collected in 49% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "not_stated" }, "reportedWording": "proportion of recy- ... cled waste increased to 91% globally (90% 2024)", "note": "Share of waste recycled globally. Manufacturing units alone: 98% recycled, 0.3% landfill, 5% incinerated (Supplement p.10)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 90, "unit": "%", "source": "kone-supplement-2025", "page": "p.10", "coverage": "Waste data collected in 49% of operating countries, covering all manufacturing sites (Supplement p.24)", "assurance": { "level": "not_stated" }, "reportedWording": "cled waste increased to 91% globally (90% 2024)" }
+  ],
+  "targets": [
+    { "id": "kone-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions from own operations by 50% by 2030 from a 2018 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kone-ss-2025", "page": "p.56 (PDF p.25)", "note": "Statement says 'SBTi has assessed and approved the targets' (PDF p.25). Net Scope 1 and 2 reduced 30% vs 2018 in 2025 (Supplement p.6)." },
+    { "id": "kone-2030-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Reduce emissions related to products' materials and lifetime energy use (Scope 3 categories 1 and 11) by 40% by 2030 relative to orders received, from 2018.", "scopes": ["3"], "baseline": { "year": 2018, "value": 71.4, "unit": "tCO2e/order" }, "target": { "year": 2030, "value": 40, "unit": "% reduction per product ordered" }, "latest": { "year": 2025, "value": 55.2, "unit": "tCO2e/order" }, "validation": "sbti_validated", "source": "kone-ss-2025", "page": "p.56 (PDF p.25); baseline and latest Supplement p.6", "note": "Baseline and 2025 intensity values from the Sustainability Supplement KPI table (22.6% reduction vs 2018)." },
+    { "id": "kone-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Raise the proportion of renewable electricity to 100% by 2030.", "target": { "year": 2030, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 99.6, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "kone-ss-2025", "page": "p.57 (PDF p.26)" },
+    { "id": "kone-2030-water-cap", "category": "water", "type": "absolute", "description": "Keep water usage at or below the 2020 level (301,900 m3) and rely mainly on municipal water sources (short-term 2030 and annual target).", "baseline": { "year": 2020, "value": 301900, "unit": "m3" }, "target": { "year": 2030, "value": 301900, "unit": "m3 (cap)" }, "validation": "not_stated", "source": "kone-supplement-2025", "page": "p.11", "note": "KONE reports it achieved its water withdrawal targets in 2025." },
+    { "id": "kone-2030-zero-landfill", "category": "waste", "type": "absolute", "description": "0% landfill waste at manufacturing units by 2030 (long-term and annual target).", "target": { "year": 2030, "value": 0, "unit": "% of manufacturing-unit waste to landfill" }, "latest": { "year": 2025, "value": 0.3, "unit": "% of manufacturing-unit waste to landfill" }, "validation": "not_stated", "source": "kone-supplement-2025", "page": "p.10" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability Statement prepared in accordance with the CSRD and structured around the ESRS.", "source": "kone-ss-2025", "page": "p.33 (PDF p.2)" },
+    { "name": "SASB", "detail": "Activities mapped against the SASB Electrical and Electronic Equipment standard; SASB disclosures published separately at kone.com.", "source": "kone-ss-2025", "page": "p.33 (PDF p.2)" },
+    { "name": "TCFD", "detail": "TCFD-aligned climate risk and opportunity details published separately at kone.com.", "source": "kone-ss-2025", "page": "p.33 (PDF p.2)" },
+    { "name": "GRI", "detail": "Sustainability Supplement prepared with reference to the GRI Standards.", "source": "kone-supplement-2025", "page": "p.3" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change 2025", "detail": "A (13th consecutive year)", "source": "kone-supplement-2025", "page": "p.9" },
+    { "name": "EcoVadis 2025", "detail": "Gold", "source": "kone-supplement-2025", "page": "p.9" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The ESRS Statement says KONE attained a 99.6% share of renewable electricity by 2025, while the Sustainability Supplement KPI table gives 99.8% for 'share of renewable electricity used in own facilities' (2024: 99%). The difference is not explained; the assured Statement figure is recorded.", "source": "kone-ss-2025", "page": "p.57 (PDF p.26); Supplement p.6" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "Water consumption is not reported. Water is not material under KONE's ESRS double materiality assessment (Statement PDF pp.9-11); the Supplement reports withdrawal and effluents only.", "source": "kone-supplement-2025", "page": "p.12" },
+    { "kind": "boundary_mismatch", "description": "GHG and energy data cover the group under operational control (energy data collection covers 99% of Scope 1 and 2 emissions; remaining emissions extrapolated). Water and waste data are collected from 60% and 49% of operating countries respectively (all manufacturing sites), so water and waste have narrower coverage than the GHG figures.", "source": "kone-supplement-2025", "page": "p.24; Statement PDF pp.29, 33" },
+    { "kind": "ambiguous", "description": "Table 22 footnote 6 states total gross GHG emissions of 10,304,800 tCO2e (location-based) and 10,276,100 tCO2e (market-based), whereas the table rows give 10,321,000 and 10,292,300 for 2025. The difference is not explained; the table rows are used for the Scope figures recorded here.", "source": "kone-ss-2025", "page": "p.63 (PDF p.32)" },
+    { "kind": "other", "description": "KONE reports Scope 3 only for categories it identifies as relevant: 1, 4, 5, 6 and 11 (Statement PDF p.27). Other categories (2, 3, 7-10, 12-15) are not reported.", "source": "kone-ss-2025", "page": "p.58 (PDF p.27)" }
+  ],
+  "comparabilityNotes": ["Scope 1 is the gross figure (110,200 tCO2e in 2025); KONE's net Scope 1 (107,300) deducts renewable natural gas RECs/GOs.", "Scope 3 total covers categories 1, 4, 5, 6 and 11 only; category 11 is lifetime use-phase emissions of products ordered in the year (annual figure excluded).", "Scope 3 category 4 (logistics) method changed in 2025; 2023-2024 values are not comparable. Category 1 (2023-2024) and Scope 2 market-based (2023-2024) were restated in the 2025 report.", "Water and waste are outside KONE's ESRS material topics; values come from the voluntary GRI-referenced Supplement with partial country coverage."]
+}

@@ -1,0 +1,97 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "akzonobel",
+    "name": "AkzoNobel",
+    "legalName": "Akzo Nobel N.V.",
+    "listings": [
+      { "exchange": "Euronext Amsterdam", "ticker": "AKZA" }
+    ],
+    "hq": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.37,
+      "lon": 4.9
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Chemicals (paints and coatings)",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Report 2025 covers 1 January to 31 December 2025."
+    },
+    "website": "https://www.akzonobel.com",
+    "sustainabilityPage": "https://www.akzonobel.com/en/about-us/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the CSRD Sustainability statements in AkzoNobel Report 2025: energy and GHG tables (PDF pp.44-46), water (p.49), metrics table (pp.73-74), methodology (p.79) and PwC limited assurance report (pp.224-225).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "akzonobel-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers Accountants N.V.",
+      "scope": "Sustainability statements 2025 (ESRS), Dutch Standard 3810N based on ISAE 3000 (Revised)"
+    }
+  },
+  "sources": [
+    { "id": "akzonobel-ar-2025", "organisation": "Akzo Nobel N.V.", "title": "AkzoNobel Report 2025 (integrated annual report incl. CSRD Sustainability statements)", "type": "integrated_report", "url": "https://www.akzonobel.com/content/dam/akzonobel-corporate/global/en/investor-relations-images/result-center/archive-annual-reports/2029-2020/akzonobel-annual-report-2025.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "237-page PDF. Printed page numbers match PDF page numbers. Numbers use comma thousands separators; negative changes in parentheses." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "integrated_report", "source": "akzonobel-ar-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers Accountants N.V.", "scope": "Limited assurance on the Sustainability statements 2025 (ESRS and EU Taxonomy Article 8), dated 23 February 2026 (PDF pp.223-225)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 54664, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Scope 1 GHG emissions 57,645 54,664 (2,981) (5)", "note": "Columns: 2024, 2025, change. Excludes transport (immaterial, p.79)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 57645, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Scope 1 GHG emissions 57,645 54,664", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 97513, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.46", "reportedWording": "Gross market-based Scope 2 GHG emissions 111,738 97,513 (14,225) (13)" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 111738, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.46", "reportedWording": "Gross market-based Scope 2 GHG emissions 111,738 97,513" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 196690, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.46", "reportedWording": "Gross location-based Scope 2 GHG emissions 202,927 196,690 (6,237) (3)", "note": "Grid factors: IEA 2022 emission data set (p.79)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 202927, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.46", "reportedWording": "Gross location-based Scope 2 GHG emissions 202,927 196,690" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 12097159, "unit": "tCO2e", "status": "derived", "page": "PDF p.46", "note": "Derived: 'Significant Scope 3 categories' (11,631,185) + 'Other Scope 3 categories' (465,974). Reconciles with printed total GHG emissions (market-based) 12,249,336 minus Scopes 1+2 market-based 152,177. No single Scope 3 total line is printed." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 13240007, "unit": "tCO2e", "status": "derived", "page": "PDF p.46", "note": "Derived: significant categories (12,761,437) + other categories (478,570); reconciles with total market-based 13,409,389 minus Scopes 1+2 169,382." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 5396911, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "1 Purchased goods and services 6,771,061 5,988,301 5,396,911", "note": "Includes packaging (p.83). Columns: base year 2018, 2024, 2025." },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 5988301, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "1 Purchased goods and services 6,771,061 5,988,301" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1725909, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "12 End-of-life treatment of sold products 1,840,382 1,873,042 1,725,909" },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 1873042, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "12 End-of-life treatment of sold products 1,840,382 1,873,042" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 826606, "unit": "MWh", "page": "PDF p.73", "reportedWording": "Total energy consumption related to own operations MWh 905,814 844,508 843,146 847,081 826,606" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 847081, "unit": "MWh", "page": "PDF p.73", "reportedWording": "Total energy consumption related to own operations MWh 905,814 844,508 843,146 847,081" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 69, "unit": "%", "page": "PDF p.74", "reportedWording": "Renewable electricity (own operations) % 45 50 62 65 69 100", "note": "Own-generated plus imported renewable electricity relative to total electricity consumption (definition p.79). Purchased renewable share 67% includes unbundled certificates 26% (p.45)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 65, "unit": "%", "page": "PDF p.74", "reportedWording": "Renewable electricity (own operations) % 45 50 62 65" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 7.6, "unit": "million m3", "page": "PDF p.49", "reportedWording": "The overall company water withdrawal was 7.6 million", "note": "Rounded figure from the narrative; no unrounded total withdrawal is printed in the metrics table." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 7.7, "unit": "million m3", "page": "PDF p.49", "reportedWording": "(2024: 7.7 million)" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.49, 74", "note": "Overall water consumption is reported as not material and not disclosed; only consumption in high water-stress areas is given (698,484 m3, p.74)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 95646, "unit": "t", "page": "PDF p.74", "reportedWording": "Total waste generated Metric ton 96,910 95,646" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 96910, "unit": "t", "page": "PDF p.74", "reportedWording": "Total waste generated Metric ton 96,910" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 70.9, "unit": "%", "status": "derived", "page": "PDF p.74", "note": "Derived: (hazardous waste diverted 32,597 + non-hazardous diverted 35,226) / total waste 95,646 t. Consistent with p.50: 29.1% of total waste directed to disposal." }
+  ],
+  "targets": [
+    { "id": "akzonobel-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and Scope 2 (market-based) carbon emissions by 50% by 2030 versus 2018 (absolute).", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 288919, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 47, "unit": "% reduction" }, "validation": "sbti_validated", "source": "akzonobel-ar-2025", "page": "PDF pp.37, 44, 46", "note": "p.37 says the full value chain 50% target (two distinct targets: Scopes 1+2 and Scope 3) is approved by the SBTi; SBTi validated it as 42% vs 2020. The p.46 footnote mentions SBTi only for the Scope 3 target. 2030 milestone 144,459 tCO2e (p.46)." },
+    { "id": "akzonobel-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions of significant categories (1, 10/11 incl. VOC, 12; ~96% of Scope 3) by 50% by 2030 versus 2018.", "scopes": ["3"], "baseline": { "year": 2018, "value": 14438628, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 19, "unit": "% reduction" }, "validation": "sbti_validated", "source": "akzonobel-ar-2025", "page": "PDF pp.37, 46", "note": "Footnote 2 p.46: 'SBTi approved'. 2030 milestone 7,219,314 tCO2e." },
+    { "id": "akzonobel-2050-carbon-neutral", "category": "emissions", "type": "qualitative", "description": "Carbon neutral ambition for 2050.", "target": { "year": 2050 }, "validation": "not_stated", "source": "akzonobel-ar-2025", "page": "PDF pp.37-38", "note": "Described as a 'carbon neutral ambition', not as a net-zero target." },
+    { "id": "akzonobel-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "100% renewable electricity in own operations by 2030 (interim 50% by 2025).", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 69, "unit": "%" }, "validation": "not_stated", "source": "akzonobel-ar-2025", "page": "PDF p.74" },
+    { "id": "akzonobel-2030-energy-intensity", "category": "energy", "type": "intensity", "description": "Total energy consumption per ton of production of 220 kWh/t by 2030 (2018 baseline 275 kWh/t).", "baseline": { "year": 2018, "value": 275, "unit": "kWh/t" }, "target": { "year": 2030, "value": 220, "unit": "kWh/t" }, "latest": { "year": 2025, "value": 248, "unit": "kWh/t" }, "validation": "not_stated", "source": "akzonobel-ar-2025", "page": "PDF p.74" },
+    { "id": "akzonobel-2030-circular-materials", "category": "waste", "type": "increase_to", "description": "100% circular use of materials in own operations by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 75, "unit": "%" }, "validation": "not_stated", "source": "akzonobel-ar-2025", "page": "PDF p.74" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statements prepared in line with CSRD/ESRS (voluntary basis, CSRD not yet transposed in Dutch law).", "source": "akzonobel-ar-2025", "page": "PDF p.26" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate", "detail": "A score (Corporate A list), as stated by the company.", "source": "akzonobel-ar-2025", "page": "PDF p.37" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c10", "year": 2025, "kind": "ambiguous", "description": "Categories 10 and 11 (and VOC emissions) are reported as one line: 'Processing of sold products (including Category 11: Use of sold products)' 4,508,365 tCO2e. Cannot be split.", "source": "akzonobel-ar-2025", "page": "PDF p.46" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "No single Scope 3 total line; total derived from the printed 'Significant' and 'Other' Scope 3 subtotals. 'Other Scope 3 categories' (465,974 t) are not broken down by category.", "source": "akzonobel-ar-2025", "page": "PDF p.46" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "Overall water consumption not reported (not material per DMA); only consumption in high water-stress areas (698,484 m3; 2024 restated basis not comparable).", "source": "akzonobel-ar-2025", "page": "PDF pp.49, 74" },
+    { "kind": "other", "description": "Consolidation approach for GHG (operational/financial control) is not named; the report states the Sustainability statements are consolidated with the same scope as the Financial statements.", "source": "akzonobel-ar-2025", "page": "PDF p.26" }
+  ],
+  "comparabilityNotes": ["Scope 3 includes VOC emissions from product application as part of categories 10/11 (paints and coatings specific, p.83).", "Scopes 1 and 2 exclude transport in own operations (immaterial, p.79).", "Akzo Nobel India Limited was divested in December 2025; prior-year data are presented as originally reported with no baseline recalculation (p.26).", "2025 Scope 3 decrease partly reflects updates to industry databases (CEPE V4, EcoInvent 3.10) and more supplier-specific data (pp.45-46).", "Proposed all-stock merger with Axalta Coating Systems announced November 2025 (PDF p.15); not reflected in 2025 data."]
+}

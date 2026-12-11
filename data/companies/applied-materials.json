@@ -1,0 +1,63 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "applied-materials",
+    "name": "Applied Materials",
+    "legalName": "Applied Materials, Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "AMAT" }
+    ],
+    "hq": {
+      "city": "Santa Clara",
+      "country": "United States",
+      "lat": 37.35,
+      "lon": -121.96
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Semiconductor Materials & Equipment",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"],
+      "classificationNote": "Applied Materials makes semiconductor manufacturing equipment (deposition, etch, ion implant and inspection systems), not chips. Classified under SASB Semiconductors (TC-SC) as the closest industry; fab-specific TC-SC metrics may not apply."
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "10-26",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends on the last Sunday of October; the 10-K covers the fiscal year ended October 26, 2025 (cover page). Whether the Impact Report's environmental data uses the same period was not checked because the report was not read."
+    },
+    "website": "https://www.appliedmaterials.com",
+    "sustainabilityPage": "https://www.appliedmaterials.com/us/en/corporate-responsibility.html"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. The Applied Materials 2025 Impact Report and data annexes could not be read: on 2026-12-11 curl -L with a browser user-agent and WebFetch got HTTP 403 for appliedmaterials.com and investor.appliedmaterials.com copies; the block was not bypassed. Profile facts (legal name, NASDAQ ticker AMAT, Santa Clara HQ, fiscal year end) come from the Form 10-K for the fiscal year ended October 26, 2025 on SEC EDGAR. The 10-K has no emissions, energy, water or waste figures.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "amat-10k-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "amat-10k-2025", "organisation": "Applied Materials, Inc.", "title": "Annual Report on Form 10-K for the fiscal year ended October 26, 2025", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Inline XBRL filing from SEC EDGAR. The text extractor produces a single page marker (XHTML page 0) for the whole filing. Used for profile facts only." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1).", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1).", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: the Impact Report could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "Applied Materials 2025 Impact Report (Powering Sustainable Growth, 83 pp., fiscal 2025), its 2025 GRI index and the independent limited assurance report on appliedmaterials.com (e.g. https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2025-gri-index.pdf.coredownload.inline.pdf; prior year https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2024_impact_report.pdf.coredownload.inline.pdf) could not be obtained: on 2026-12-11 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai block) for the reports page, the PDFs and the investor-site copy; the block was not bypassed. The FY2025 Form 10-K has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1). Needs a person to save the report into data/external/reports/applied-materials/.", "source": "amat-10k-2025" }
+  ],
+  "comparabilityNotes": []
+}

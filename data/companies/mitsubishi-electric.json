@@ -1,0 +1,109 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "mitsubishi-electric",
+    "name": "Mitsubishi Electric",
+    "legalName": "Mitsubishi Electric Corporation",
+    "listings": [
+      { "exchange": "TSE", "ticker": "6503" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Electrical Components & Equipment",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"],
+      "classificationNote": "Diversified electrical and electronics manufacturer (infrastructure, industry & mobility, life/air-conditioning, semiconductors & devices; business areas listed in the ESG Data Book PDF p.10). RT-EE assigned by the benchmark; the company does not state a SASB industry."
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "end_year",
+      "note": "Mitsubishi Electric labels its April–March year by the year it ends: 'Years preceded by \"FY\" refer to the fiscal year ending March 31 of the same year' (ESG Data Book 2026, PDF p.4). FY2026 = 1 April 2025 to 31 March 2026 (reporting period, PDF p.1), stored as 2026. Same convention as Honda; Toyota labels the same twelve months '2025' (start_year)."
+    },
+    "website": "https://www.mitsubishielectric.com",
+    "sustainabilityPage": "https://www.mitsubishielectric.com/en/sustainability/index/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Sustainability Data Book 2026 (ESG Data), Environmental Data (PDF pp.4-8), and the KPMG AZSA limited assurance report (PDF pp.21-22). Targets, frameworks and SBTi status from the full Sustainability Data Book 2026 (PDF pp.6, 16, 51, 59, 68, 69, 80, 180). The ESG data PDF marks assured items with a symbol that does not survive text extraction; assurance is attributed from the section statements on PDF pp.4 and 7. HQ (Tokyo Building, Marunouchi, Chiyoda-ku, Tokyo) and TSE code 6503 are from the company's corporate data/investor pages, not the data book.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "melco-esg-data-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "No section-level assurance statement for this item"
+    }
+  },
+  "sources": [
+    { "id": "melco-esg-data-2026", "organisation": "Mitsubishi Electric Corporation", "title": "Mitsubishi Electric Group Sustainability Data Book 2026 (ESG Data)", "type": "esg_data_book", "url": "https://www.mitsubishielectric.com/en/sustainability/reports/pdf/2026/databook-esg-2026-en.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Printed page = PDF page − 2 (printed '- 2 -' = PDF p.4). Citations use PDF pages. Tables show FY2024, FY2025, FY2026 (fiscal years ending 31 March). Assurance symbol not extractable from the text layer." },
+    { "id": "melco-databook-2026", "organisation": "Mitsubishi Electric Corporation", "title": "Mitsubishi Electric Group Sustainability Data Book 2026", "type": "sustainability_report", "url": "https://www.mitsubishielectric.com/en/sustainability/reports/pdf/2026/databook-2026-en.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Printed page = PDF page − 2 (printed '− 66 −' = PDF p.68). Used for targets, frameworks and SBTi status; the Environmental Plan 2030 KPI table is an image without a text layer." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "esg_data_book", "source": "melco-esg-data-2026", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Selected environmental indicators for the year ended 31 March 2026 (ISAE 3000 / ISAE 3410): value-chain GHG emissions (PDF p.4) and water intake and discharge (PDF p.7); report dated 28 October 2026 (PDF pp.21-22)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 225, "unit": "ktCO2e", "page": "PDF p.4", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Scope 1 | 234 | 216 | 225", "note": "Printed unit 'kt-CO2'; includes SF6, HFCs and PFCs (footnote *1, PDF p.5), so recorded as CO2e." },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 216, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Scope 1 | 234 | 216 | 225" },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "disclosed", "value": 446, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.4", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Market-based | 676 | 520 | 446" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 520, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.4", "reportedWording": "Market-based | 676 | 520 | 446", "note": "From FY2025 transmission and distribution losses moved to Scope 3 category 3 and generation-side factors are used overseas (footnote *3, PDF p.5); FY2024 (676) is not comparable and is not recorded." },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "disclosed", "value": 767, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.4", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Location-based | 837 | 776 | 767" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 776, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.4", "reportedWording": "Location-based | 837 | 776 | 767" },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 157779, "unit": "ktCO2e", "page": "PDF p.4", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Scope 3: | 180,316 | 164,280 | 157,779", "note": "Includes extrapolated estimates (footnote *4); 87% is category 11 (use of sold products)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 164280, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Scope 3: | 180,316 | 164,280 | 157,779", "note": "Calculation method reviewed and updated from the aggregation of FY2025 results (footnote *5)." },
+    { "metric": "ghg_scope3_c1", "year": 2026, "state": "disclosed", "value": 15064, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Purchased goods and | 11,282 | 14,286 | 15,064" },
+    { "metric": "ghg_scope3_c2", "year": 2026, "state": "disclosed", "value": 245, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "775 | 207 | 245 | Emissions generated by the construction and manufacturing of" },
+    { "metric": "ghg_scope3_c3", "year": 2026, "state": "disclosed", "value": 119, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Fuel- and energy-related activities | 128 | 141 | 119" },
+    { "metric": "ghg_scope3_c4", "year": 2026, "state": "disclosed", "value": 930, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Upstream transportation and | 492 | 1,340 | 930" },
+    { "metric": "ghg_scope3_c5", "year": 2026, "state": "disclosed", "value": 118, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "0.4 | 103 | 118 | Emissions associated with transporting and processing waste" },
+    { "metric": "ghg_scope3_c6", "year": 2026, "state": "disclosed", "value": 128, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "24.3 | 119 | 128" },
+    { "metric": "ghg_scope3_c7", "year": 2026, "state": "disclosed", "value": 121, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "41 | 125 | 121 | Emissions associated with employees commuting to and from" },
+    { "metric": "ghg_scope3_c9", "year": 2026, "state": "disclosed", "value": 2.8, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "Downstream transportation | 5.0 | 6.1 | 2.8" },
+    { "metric": "ghg_scope3_c10", "year": 2026, "state": "disclosed", "value": 2846, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "2.2 | 2,532 | 2,846 | Emissions associated with the processing of interim" },
+    { "metric": "ghg_scope3_c11", "year": 2026, "state": "disclosed", "value": 137606, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "167,527 | 144,361 | 137,606 | Emissions associated with the use of products by users" },
+    { "metric": "ghg_scope3_c12", "year": 2026, "state": "disclosed", "value": 363, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "End-of-life treatment of sold | 4.9 | 676 | 363", "note": "Excludes certain operational sites (footnote *9)." },
+    { "metric": "ghg_scope3_c15", "year": 2026, "state": "disclosed", "value": 209, "unit": "ktCO2e", "page": "PDF p.4", "reportedWording": "23 | 385 | 209" },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 13760, "unit": "TJ", "page": "PDF p.5", "reportedWording": "Total energy input | kGJ | 17,910 | 17,560 | 13,760", "note": "Printed unit kGJ (thousand GJ), recorded as TJ without scaling. Includes electricity, city gas, LPG, oil and company vehicles (footnotes *2, *3). See data gap on the drop from FY2025." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 17560, "unit": "TJ", "page": "PDF p.5", "reportedWording": "Total energy input | kGJ | 17,910 | 17,560 | 13,760" },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "disclosed", "value": 45.3, "unit": "%", "page": "PDF p.5", "reportedWording": "Renewable energy usage rate | % | 22.8 | 35.9 | 45.3", "note": "Row label says 'energy' but the row sits under Electricity and equals renewable electricity / electricity (803 / 1,772 GWh = 45.3%), so it is a share of electricity." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 35.9, "unit": "%", "page": "PDF p.5", "reportedWording": "Renewable energy usage rate | % | 22.8 | 35.9 | 45.3", "note": "634 / 1,768 GWh = 35.9%." },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 9621, "unit": "thousand m3", "page": "PDF p.5", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Intake | thousand m³ | 9,776 | 9,612 | 9,621", "note": "Group intake; also in the FY2026 water table (PDF p.7: surface 20, groundwater 4,267, third-party 5,335). Some tenant sites estimated from headcount (footnote *4)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 9612, "unit": "thousand m3", "page": "PDF p.5", "reportedWording": "Intake | thousand m³ | 9,776 | 9,612 | 9,621" },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 2092, "unit": "thousand m3", "page": "PDF p.7", "reportedWording": "Water consumption (water intake minus discharge volume) thousand m³ | 2,092", "note": "Defined by the company as intake minus discharge." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 2483, "unit": "thousand m3", "page": "PDF p.8", "reportedWording": "Water consumption (water intake minus discharge volume) thousand m³ | 2,483" },
+    { "metric": "waste_total", "year": 2026, "state": "disclosed", "value": 252502, "unit": "t", "page": "PDF p.6", "reportedWording": "Generation | t | 294,590 | 253,305 | 252,502", "note": "Production waste generation: non-hazardous 244,855 + hazardous Japan 2,966 + hazardous overseas 4,681." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 253305, "unit": "t", "page": "PDF p.6", "reportedWording": "Generation | t | 294,590 | 253,305 | 252,502" },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "disclosed", "value": 92.1, "unit": "%", "status": "derived", "page": "PDF p.6", "note": "Derived: amount recycled 232,583 t / waste generation 252,502 t. The report prints no diversion rate; it prints direct landfill rates by region (Japan 0.04%, overseas 1.27%)." }
+  ],
+  "targets": [
+    { "id": "melco-s12-2031-sbt", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 GHG emissions by 42% by the fiscal year ending March 31, 2031 compared with the fiscal year ended March 31, 2022.", "scopes": ["1", "2"], "baseline": { "year": 2022 }, "target": { "year": 2031, "value": 42, "unit": "% reduction" }, "validation": "sbti_validated", "source": "melco-databook-2026", "page": "PDF p.68", "note": "Report states the FY2031 targets were validated by the SBT initiative in January 2024 (1.5°C level for Scope 1 and 2)." },
+    { "id": "melco-s3-2031-sbt", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 GHG emissions by 30% by the fiscal year ending March 31, 2031 compared with the fiscal year ended March 31, 2019.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2031, "value": 30, "unit": "% reduction" }, "validation": "sbti_validated", "source": "melco-databook-2026", "page": "PDF p.68; KPI table PDF p.16", "note": "Validated by the SBT initiative in January 2024 at a 'well below 2°C' level (PDF p.68). FY2026 result: reduced by 29% (PDF p.22)." },
+    { "id": "melco-cn-factories-2031", "category": "emissions", "type": "net_zero", "description": "Achieve carbon neutrality at Group factories and offices (Scope 1 and 2) by the fiscal year ending March 31, 2031 (Environmental Plan 2030).", "scopes": ["1", "2"], "target": { "year": 2031 }, "validation": "self_declared", "source": "melco-databook-2026", "page": "PDF pp.16, 51, 68", "note": "Footnote *1 on PDF p.51: 'Including carbon offsets'. The report says this goes beyond the SBTi-certified targets but does not say this target itself is validated." },
+    { "id": "melco-cn-value-chain-2051", "category": "emissions", "type": "net_zero", "description": "Aim for carbon neutrality throughout the entire value chain by the fiscal year ending March 31, 2051 (Environmental Sustainability Vision 2050).", "scopes": ["1", "2", "3"], "target": { "year": 2051 }, "validation": "self_declared", "source": "melco-databook-2026", "page": "PDF pp.16, 59" },
+    { "id": "melco-water-highrisk-2031", "category": "water", "type": "absolute", "description": "Reduce water intake at high-risk bases (basins) by 6% or more by FY2031 compared with FY2025.", "baseline": { "year": 2025 }, "target": { "year": 2031, "value": 6, "unit": "% reduction" }, "validation": "not_stated", "source": "melco-databook-2026", "page": "PDF p.16", "note": "Covers 14 high-risk bases in 11 basins; set with reference to the SBTs for Nature methodology (footnote *5), not stated as validated." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "GRI content index; reported 'with reference to the GRI Standards' for 1 April 2025 – 31 March 2026.", "source": "melco-databook-2026", "page": "PDF p.180" },
+    { "name": "TCFD", "detail": "Supports the TCFD recommendations; Climate Change Initiatives (TCFD-Based Disclosure).", "source": "melco-databook-2026", "page": "PDF p.59" },
+    { "name": "TNFD", "detail": "TNFD-Based Disclosure in line with the TNFD framework (v1.0), with TNFD core global metrics table.", "source": "melco-databook-2026", "page": "PDF pp.80, 85, 88" },
+    { "name": "CDP", "detail": "Responds to CDP; A rating in Climate Change and Water Security in 2025.", "source": "melco-databook-2026", "page": "PDF p.6" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change and Water Security A List (2025)", "detail": "Eighth time and third consecutive year; Supplier Engagement Assessment leaderboard ninth time.", "source": "melco-databook-2026", "page": "PDF p.6" }
+  ],
+  "dataGaps": [
+    { "metric": "energy_total", "year": 2026, "kind": "ambiguous", "description": "Total energy input falls from 17,560 to 13,760 kGJ (−22%) while electricity is flat (1,768 → 1,772 GWh) and fuels barely change; no footnote explains it. A change in the electricity conversion factor is possible but not stated. Needs a human check before year-on-year comparison.", "source": "melco-esg-data-2026", "page": "PDF p.5" },
+    { "metric": "ghg_scope3_c8", "year": 2026, "kind": "missing", "description": "Categories 8 (upstream leased assets, counted in Scope 1 and 2), 13 (downstream leased assets) and 14 (franchises) are shown as '-'.", "source": "melco-esg-data-2026", "page": "PDF p.4" },
+    { "kind": "ambiguous", "description": "Plastic waste target year differs: the KPI table gives 'FY2031: 100% effective utilization of plastic waste' (PDF p.16), while the circular-economy section gives the fiscal year ending March 31, 2036 (PDF p.69). Not recorded as a target.", "source": "melco-databook-2026", "page": "PDF pp.16, 69" },
+    { "kind": "other", "description": "The assurance symbol marking assured items does not survive text extraction from the ESG Data Book. Assurance is attributed only to GHG (PDF p.4) and water intake/discharge (PDF p.7) for FY2026, as the section statements say; whether energy or waste are also assured could not be confirmed. Needs a visual check of the PDF.", "source": "melco-esg-data-2026", "page": "PDF pp.4-7, 21" }
+  ],
+  "comparabilityNotes": ["Fiscal year ends 31 March and is labelled by the end year (FY2026 = Apr 2025–Mar 2026, stored as 2026), unlike Toyota's start-year labels.", "Environmental boundary: Mitsubishi Electric Corporation and consolidated subsidiaries, excluding certain companies such as those acquired during the period (PDF pp.3-4). Consolidation approach (control basis) not stated.", "From FY2025, Scope 2 excludes transmission and distribution losses (moved to Scope 3 category 3) and overseas factors changed to generation-side; FY2024 Scope 2 is not comparable (PDF p.5).", "Scope 3 is dominated by category 11 (use of sold products, 87%), calculated over product lifetime including refrigerant and insulating-gas leakage (PDF p.5).", "Energy is printed in kGJ (recorded as TJ). Waste total is production waste generation."]
+}

@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "cummins",
+    "name": "Cummins",
+    "legalName": "Cummins Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CMI" }
+    ],
+    "hq": {
+      "city": "Columbus, Indiana",
+      "country": "United States",
+      "lat": 39.2,
+      "lon": -85.92
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Industrial machinery: engines, power generation and powertrain components",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025-26 Sustainability Progress Report covers January 1 to December 31, 2025 for all data (p.5); financial years also end December 31 (p.56)."
+    },
+    "website": "https://www.cummins.com",
+    "sustainabilityPage": "https://www.cummins.com/company/esg"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Scope 1/2 from the 2025-26 Sustainability Progress Report goal table (p.17) and the PwC Scope 1 and 2 assurance letter with management assertion (PDF p.3); Scope 3 categories, water withdrawal and total waste from the Apex assurance statements (PDF pp.1, 12, 15). The report has no environmental data appendix (its appendix is only a non-GAAP reconciliation, p.56) and no 2025 GRI data book could be located; energy and renewable electricity figures were not found in any 2025 document obtained.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "cummins-spr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers LLP",
+      "scope": "Scope 1, Scope 2 location-based and market-based, year ended December 31, 2025 (AICPA AT-C 210 review)"
+    }
+  },
+  "sources": [
+    { "id": "cummins-spr-2026", "organisation": "Cummins Inc.", "title": "2025-26 Sustainability Progress Report", "type": "sustainability_report", "url": "https://www.cummins.com/sites/default/files/2026-06/2025-26-cummins-sustainability-progress-report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "57 PDF pages; printed page numbers equal PDF page numbers. Narrative report with goal-progress tables only; no environmental data annex." },
+    { "id": "cummins-pwc-ghg-2026", "organisation": "Cummins Inc. / PricewaterhouseCoopers LLP", "title": "2025 Cummins PwC Scope 1 and 2 Assurance Letter (Report of Independent Accountants and Management Assertion)", "type": "assurance_statement", "url": "https://www.cummins.com/sites/default/files/2026-06/2025-cummins-pwc-scope-1-and-2-assurance-letter.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PwC report dated June 23, 2026 (PDF pp.1-2); Cummins management assertion with the metrics table and methodology (PDF pp.3-6)." },
+    { "id": "cummins-apex-assurance-2026", "organisation": "Cummins Inc. / Apex Companies, LLC", "title": "2025 Cummins Social, Water, Waste and Scope 3 Assurance Letters", "type": "assurance_statement", "url": "https://www.cummins.com/sites/default/files/2026-06/2025-cummins-social-water-waste-and-scope-3-assurance-letters.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "16 PDF pages, no printed page numbers. Waste PDF pp.1-3, social pp.4-11, Scope 3 pp.12-14, water pp.15-16." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "cummins-spr-2026", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers LLP; Apex Companies, LLC", "scope": "PwC: Scope 1 and Scope 2 (location and market). Apex: Scope 3 categories (ISO 14064-3), water withdrawal and waste (ISAE 3000), social metrics. All limited assurance." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 315788, "unit": "tCO2e", "source": "cummins-pwc-ghg-2026", "page": "PDF p.3", "reportedWording": "Scope 1 | 315,788 MT CO2e", "note": "Also printed in the report goal table (p.17). Operational control; includes owned and leased sites, fleet and corporate jets (PDF p.3)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 310804, "unit": "tCO2e", "page": "PDF p.17", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 1 340,115 342,138 291,719 309,804 311,991 316,447 310,804 315,788", "note": "2024 column of the 2018-2025 goal-progress table. Prior years were recalculated in 2025 (AR6 GWPs, updated factors; p.5)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 405926, "unit": "tCO2e", "scope2Method": "market", "source": "cummins-pwc-ghg-2026", "page": "PDF p.3", "reportedWording": "Scope 2 (market-based) | 405,926 MT CO2e", "note": "Also printed in the report goal table (p.17)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 418822, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.17", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 market-based 697,565 518,323 425,620 461,877 435,975 440,907 418,822 405,926", "note": "2024 column of the goal-progress table; recalculated values (p.5)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 479436, "unit": "tCO2e", "scope2Method": "location", "source": "cummins-pwc-ghg-2026", "page": "PDF p.3", "reportedWording": "Scope 2 (location-based) | 479,436 MT CO2e", "note": "Only in the management assertion accompanying the PwC letter; the report itself shows market-based Scope 2 only." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_found", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "note": "No Scope 3 total is printed in the report or the Apex Scope 3 verification statement, which lists categories 1-13 and 15 separately. Categories are recorded individually and not summed." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4983000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 1 - Purchased Goods & Services: 4,983,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 704000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 2 - Capital Goods: 704,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 178000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 3 - Fuel- and Energy-Related Activities : 178,000 metric tons of CO2 equivalent", "note": "Footnote 1: Apex did not verify the energy consumption totals used for this category." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1367000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 4 - Upstream Transportation and Distribution: 1,367,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 19200, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 5 - Waste Generated in Operations : 19,200 metric tons of CO2 equivalent", "note": "Footnote 2: covers only waste disposed of via landfill, combustion and composting." },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 16300, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 6 - Business Travel (air travel and rental cars): 16,300 metric tons of CO2 equivalent", "coverage": "Air travel and rental cars only" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 120000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 7 - Employee Commuting: 120,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 28000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 8 - Upstream Leased Assets: 28,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1367000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 9 - Downstream Transportation and Distribution: 1,367,000 metric tons of CO2 equivalent", "note": "Estimated as equal to Category 4; Apex qualification notes actual emissions may vary by more than 5% (PDF p.13)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 2100, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 10 - Processing of Sold Products: 2,100 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 1064000000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 11 - Use of Sold Products: 1,064,000,000 metric tons of CO2 equivalent", "note": "Lifetime emissions of products sold in 2025; the report chart (p.18) includes consolidated and non-consolidated joint-venture volumes and shows 1,064 million metric tons for 2025." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 50100, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 12 - End-of-Life Treatment of Sold Products: 50,100 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 85000, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 13 - Downstream Leased Assets: 85,000 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_found", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "note": "Category 14 (franchises) is not listed in the Scope 3 statement; no explanation given." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 54100, "unit": "tCO2e", "source": "cummins-apex-assurance-2026", "page": "PDF p.12", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 3 categories, ISO 14064-3" }, "reportedWording": "Category 15 – Investments : 54,100 metric tons of CO2 equivalent", "note": "Footnote 1: Apex did not verify the GHG totals used as inputs for this category." },
+    { "metric": "energy_total", "year": 2025, "state": "not_found", "assurance": { "level": "not_stated" }, "page": "PDF pp.5, 16-17, 27", "note": "No energy consumption figure (MWh, GJ or similar) appears in the 2025-26 report (searched all pages for energy units; environment section pp.16-27) or in the PwC and Apex assurance documents. No 2025 GRI data book was found on the company site." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "assurance": { "level": "not_stated" }, "page": "PDF p.17", "note": "The report describes renewable projects and states the renewable energy impact on emissions (119,024 tCO2e, p.17) but prints no renewable electricity percentage or electricity MWh figures." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 3462, "unit": "ML", "source": "cummins-apex-assurance-2026", "page": "PDF p.15", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Water metrics, ISAE 3000" }, "reportedWording": "Total Water Withdrawal | 914,495,788 3,462", "note": "Groundwater 230 + rainwater 18 + municipal 3,214 ML (914,495,788 gallons). The report gives 914 million gallons for 2025 (p.25)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 994, "unit": "million gallons", "page": "PDF p.25", "assurance": { "level": "not_stated" }, "reportedWording": "2024 994 million 16.1%", "note": "Water goal table, column 'Water withdrawn (in gallons)'. The surrounding text calls the same figure 'consumption'." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "assurance": { "level": "not_stated" }, "page": "PDF p.25", "note": "The report uses 'consumed' for the 914 million gallons that the goal table and the Apex statement label as withdrawal; no separate consumption (withdrawal minus discharge) figure is given." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 335419, "unit": "t", "source": "cummins-apex-assurance-2026", "page": "PDF p.1", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Waste data, ISAE 3000" }, "reportedWording": "Total Waste Generated 335,419", "note": "Metric tons. Disposed 92,592; recycled 218,091; composted 361; burned for energy recovery 18,445; hazardous 12,188." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "source": "cummins-apex-assurance-2026", "assurance": { "level": "not_stated" }, "page": "PDF p.1", "note": "No diversion rate printed; not derived because whether energy recovery counts as diversion is not stated." }
+  ],
+  "targets": [
+    { "id": "cummins-2030-facilities-ghg", "category": "emissions", "type": "absolute", "description": "Reduce absolute GHG emissions from facilities and operations by 50% by 2030 compared with 2018 (goal calculated with market-based Scope 2).", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 1037679, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 30.4, "unit": "% reduction" }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.17, p.27" },
+    { "id": "cummins-2030-product-lifetime", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 absolute lifetime GHG emissions from newly sold products by 25% by 2030 (2018 baseline).", "scopes": ["3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.18, p.27", "note": "2025 status 'Flat' (p.27); absolute emissions flat versus 2018 (p.18)." },
+    { "id": "cummins-2030-supplier-engagement", "category": "emissions", "type": "qualitative", "description": "Reduce upstream Scope 3 GHG emissions by engaging with key suppliers while continuing to deliver on customers' commitments (new 2030 goal established in 2025).", "scopes": ["3"], "target": { "year": 2030 }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.20, p.27", "note": "No quantified reduction level found; p.27 shows a 2025 status of 10% whose meaning is not defined." },
+    { "id": "cummins-2030-zero-waste-growth", "category": "waste", "type": "absolute", "description": "Achieve zero waste growth in facilities and operations by 2030 versus 2018 (decoupling waste generation from business growth) and minimize single-use plastics.", "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 0, "unit": "% absolute growth" }, "latest": { "year": 2025, "value": -7.6, "unit": "% absolute growth" }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.22, p.27" },
+    { "id": "cummins-2030-water", "category": "water", "type": "absolute", "description": "Reduce absolute water consumption in facilities and operations by 30% by 2030 versus 2018 (1,184 million gallons to about 829 million gallons).", "baseline": { "year": 2018, "value": 1184, "unit": "million gallons" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 22.8, "unit": "% reduction" }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.25, p.27", "note": "Measured on the water-withdrawn figures of the goal table." },
+    { "id": "cummins-2030-net-water-benefits", "category": "water", "type": "qualitative", "description": "Produce net water benefits that exceed Cummins' annual water use in all Cummins regions by 2030.", "target": { "year": 2030 }, "validation": "not_stated", "source": "cummins-spr-2026", "page": "p.26, p.27", "note": "Seven of eight regions net water positive in 2025." }
+  ],
+  "frameworks": [
+    { "name": "CDP", "detail": "Report says Cummins has posted to CDP platforms (2019-2024).", "source": "cummins-spr-2026", "page": "p.5" },
+    { "name": "TCFD", "detail": "TCFD reports listed for 2021-2024.", "source": "cummins-spr-2026", "page": "p.5" },
+    { "name": "SASB", "detail": "SASB reports listed for 2019, 2023, 2024.", "source": "cummins-spr-2026", "page": "p.5" },
+    { "name": "GRI", "detail": "GRI Content Index and Data Book listed for 2019, 2023, 2024; none for 2025 found.", "source": "cummins-spr-2026", "page": "p.5" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "energy_total", "year": 2025, "kind": "missing", "description": "No 2025 energy consumption figure in the report or assurance letters. The document library page (cummins.com/company/esg/sustainability-progress-reports/library) returned HTTP 403 to automated fetches, so a 2025 GRI index or data book, if published, could not be located. A person should check the library.", "source": "cummins-spr-2026" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable electricity percentage or electricity MWh printed for 2025; see energy_total gap regarding the document library.", "source": "cummins-spr-2026", "page": "PDF p.17" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "Scope 3 is given only by category (1-13 and 15) in the Apex verification statement; no total is printed, so none is recorded.", "source": "cummins-apex-assurance-2026", "page": "PDF p.12" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "kind": "ambiguous", "description": "Category 9 is estimated as equal to Category 4; the verifier qualifies its opinion on this category.", "source": "cummins-apex-assurance-2026", "page": "PDF p.13" },
+    { "metric": "water_consumption", "year": 2025, "kind": "ambiguous", "description": "The report calls the 914 million gallons 'consumption' while its goal table and the Apex statement label it withdrawal; recorded as withdrawal only.", "source": "cummins-spr-2026", "page": "PDF p.25" }
+  ],
+  "comparabilityNotes": ["Scope 2 market-based uses EU residual-mix factors and falls back to location-based grid factors elsewhere; all RECs for 2025 consumption were retired (PwC management assertion, PDF p.6).", "Historical 2018-2024 data was recalculated in 2025 (AR4 to AR6 GWPs, updated fuel factors, measured refrigerants); prior-year figures here come from the restated table in the 2025-26 report (p.5, p.17).", "Scope 1 process emissions use AR4 GWPs while other gases use AR6 (PDF p.4 of the PwC document).", "Category 11 (use of sold products, 1,064 MtCO2e) dominates the inventory and includes non-consolidated joint-venture product volumes (p.18)."]
+}

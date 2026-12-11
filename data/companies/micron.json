@@ -1,0 +1,98 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "micron",
+    "name": "Micron",
+    "legalName": "Micron Technology, Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "MU" }
+    ],
+    "hq": {
+      "city": "Boise",
+      "country": "United States",
+      "lat": 43.62,
+      "lon": -116.2
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Semiconductors",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "08-28",
+      "labelConvention": "end_year",
+      "note": "52/53-week fiscal year. The 2026 Sustainability Report covers fiscal year 2025 (Aug. 30, 2024, to Aug. 28, 2025) (PDF p.3). Environmental data were reported by calendar year until CY23 and by fiscal year from FY24 onward (PDF p.93, footnote 5)."
+    },
+    "website": "https://www.micron.com",
+    "sustainabilityPage": "https://www.micron.com/about/sustainability/sustainability-report"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the 'Performance at a glance' data tables of the Micron Sustainability Report 2026 (energy PDF p.92, GHG p.93, water p.94, waste p.95), the SASB index (p.88) and goals (pp.34-35); location-based Scope 2 and Scope 3 from the FY25 Climate-Related Financial Risk Report (PDF p.9); assurance scope and boundary from the Apex limited assurance statement (PDF pp.1, 4-5). Nasdaq: MU from the report's back page (PDF p.100); Boise, Idaho headquarters from PDF p.7 and GRI 2-1 (PDF p.75).",
+  "lastReviewed": "2026-11-25",
+  "defaults": {
+    "source": "micron-sr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Apex Companies, LLC",
+      "scope": "FY2025 Scope 1, Scope 2 (market- and location-based), energy, renewable electricity, water withdrawn and consumed, total and hazardous waste (ISAE 3000 Revised / ISO 14064-3)"
+    }
+  },
+  "sources": [
+    { "id": "micron-sr-2026", "organisation": "Micron Technology, Inc.", "title": "Micron Sustainability Report 2026 (covering fiscal year 2025)", "type": "sustainability_report", "url": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Published April 2026; 100 pages. Printed page numbers match PDF page numbers. Numbers use comma thousands separators; subscript '2' in 'MTCO2e' and superscript '3' in 'Thousand m3' are extracted on separate lines." },
+    { "id": "micron-assurance-2026", "organisation": "Apex Companies, LLC (for Micron Technology, Inc.)", "title": "Independent Limited Assurance Statement on the Micron 2026 Sustainability Report (fiscal year 2025 data)", "type": "assurance_statement", "url": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/2026-micron-assurance-statement.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "5 pages, dated March 16, 2026. Table 1 (PDF pp.4-5) lists the assured FY2025 figures, including a location-based Scope 2 figure marked 'not included in report'." },
+    { "id": "micron-climate-risk-fy25", "organisation": "Micron Technology, Inc.", "title": "Micron FY25 Climate-Related Financial Risk Report", "type": "other", "url": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/climate-related-financial-risk-report.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "11 PDF pages laid out as two-page spreads (PDF p.9 = printed pp.16-17); cite PDF pages. Covers FY2025 for all of Micron's controlled entities (PDF p.2). States that data are not audited or externally assured unless otherwise noted (PDF p.11)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "micron-sr-2026", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Limited assurance (ISAE 3000 Revised; GHG per ISO 14064-3; ±5% materiality) over selected FY2025 data: Scope 1 (by source, including PFC contribution), Scope 2 market- and location-based, energy and renewable electricity, water withdrawn and consumed, water-stress share, total waste, hazardous waste and hazardous waste diverted, waste RRR rate, and selected SASB social metrics. Scope 3 is not in scope. Boundary: operational control, worldwide (assurance statement PDF pp.1, 4-5)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 2280963, "unit": "tCO2e", "page": "p.93", "reportedWording": "Emissions from operations (scope 1) | MTCO2e | 3,478,449 | 2,698,572 | 2,574,449 | 2,280,963", "note": "FY25 column. Same figure in the SASB index (p.88) and the Apex assured data table (assurance statement PDF p.4)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 2574449, "unit": "tCO2e", "page": "p.93", "assurance": { "level": "not_stated", "scope": "The 2026 assurance statement covers FY2025 data only." }, "reportedWording": "Emissions from operations (scope 1) | MTCO2e | 3,478,449 | 2,698,572 | 2,574,449", "note": "FY24 column (Sep 2023-Aug 2024)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 3820977, "unit": "tCO2e", "scope2Method": "market", "page": "p.93", "reportedWording": "Emissions from purchased energy ... MTCO2e | 4,132,206 | 4,138,062 | 4,002,529 | 3,820,977 ... (scope 2, market-based)", "note": "FY25 column. Same figure in the assured data table (assurance statement PDF p.4)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 4002529, "unit": "tCO2e", "scope2Method": "market", "page": "p.93", "assurance": { "level": "not_stated", "scope": "The 2026 assurance statement covers FY2025 data only." }, "reportedWording": "Emissions from purchased energy ... MTCO2e | 4,132,206 | 4,138,062 | 4,002,529 ... (scope 2, market-based)" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 4437982, "unit": "tCO2e", "scope2Method": "location", "source": "micron-climate-risk-fy25", "page": "PDF p.9", "reportedWording": "Scope 2 emissions (location-based) | MTCO e | 3,936,763 | 4,118,730 | 4,437,982", "note": "Not printed in the sustainability report. Footnote 3: calculated with the most recently available EPA Emission Factors for Greenhouse Gas Inventories (2025 edition). The same figure appears in the Apex assured data table as 'Scope 2 GHG emissions (Location-based, not included in report)' (assurance statement PDF p.4)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 4118730, "unit": "tCO2e", "scope2Method": "location", "source": "micron-climate-risk-fy25", "page": "PDF p.9", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 emissions (location-based) | MTCO e | 3,936,763 | 4,118,730" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_disclosed", "source": "micron-climate-risk-fy25", "page": "PDF p.9", "note": "The FY25 Scope 3 cell is printed as '-'; footnote 6 states that as of publication Micron is still working to collect data and calculate FY25 scope 3 emissions. The sustainability report has no Scope 3 figure and refers to the CDP questionnaire (pp.37, 81)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 4619821, "unit": "tCO2e", "source": "micron-climate-risk-fy25", "page": "PDF p.9", "assurance": { "level": "not_stated", "scope": "Not in the 2026 assurance scope; the climate report says data are not externally assured unless noted (PDF p.11)." }, "reportedWording": "Scope 3 emissions | MTCO2e | 3,716,190 | 4,619,821 | -", "note": "Total only; the categories included and their breakdown are not given in the documents read." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 12428550, "unit": "MWh", "page": "p.92", "reportedWording": "Total energy consumption | MWh | 11,140,042 | 11,388,860 | 11,792,797 | 12,428,550", "note": "Purchased nonrenewable electricity 8,530,107 + purchased renewable electricity 1,260,476 + on-site renewable 938 + purchased steam 78,910 + purchased cooling 103,984 + fuel 2,454,135 MWh. Same figure in the SASB index (p.88) and assured data table." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 11792797, "unit": "MWh", "page": "p.92", "assurance": { "level": "not_stated" }, "reportedWording": "Total energy consumption | MWh | 11,140,042 | 11,388,860 | 11,792,797" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 13, "unit": "%", "page": "p.92", "reportedWording": "Renewable electricity consumed | % | 2% | 4% | 9% | 13%", "note": "Share of electricity: (1,260,476 + 938) / (8,530,107 + 1,260,476 + 938) MWh = 12.9%. The assurance table labels the same 13% 'of total energy'; the SASB index gives renewable energy as 10% of total energy (p.88). Footnote 5 (p.92): totals include 683,641 MWh of renewable electricity preferentially allocated to customers; unassigned renewable electricity is 5.9% of total electricity supply." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 9, "unit": "%", "page": "p.92", "assurance": { "level": "not_stated" }, "reportedWording": "Renewable electricity consumed | % | 2% | 4% | 9%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 62033, "unit": "thousand m3", "page": "p.94", "reportedWording": "Total volume of ... water withdrawn ... Thousand m | 58,336 | 56,138 | 58,182 | 62,033", "note": "All sources: surface water 1,683, groundwater 4,315, municipal water 56,033, rainwater 2 thousand m3. 18% from regions with high or extremely high baseline water stress. SASB index (p.88) and assured table give 62,033 thousand cubic meters." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 58182, "unit": "thousand m3", "page": "p.94", "assurance": { "level": "not_stated" }, "reportedWording": "Total volume of ... water withdrawn ... Thousand m | 58,336 | 56,138 | 58,182" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 15483, "unit": "thousand m3", "page": "p.94", "reportedWording": "Total water consumption | Thousand m | 14,590 | 14,319 | 14,628 | 15,483", "note": "Withdrawal 62,033 minus total discharge 46,550 thousand m3." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 14628, "unit": "thousand m3", "page": "p.94", "assurance": { "level": "not_stated" }, "reportedWording": "Total water consumption | Thousand m | 14,590 | 14,319 | 14,628" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 287473, "unit": "t", "page": "p.95", "reportedWording": "Total waste | Metric ton | 233,712 | 195,564 | 232,861 | 287,473", "note": "Hazardous 171,348 t + nonhazardous 116,125 t. Assured as 'Total waste generated' (assurance statement PDF p.4)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 232861, "unit": "t", "page": "p.95", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste | Metric ton | 233,712 | 195,564 | 232,861" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 80.3, "unit": "%", "status": "derived", "page": "p.95", "assurance": { "level": "not_stated" }, "note": "Derived: total waste diverted 230,875 t / total waste 287,473 t, rounded to one decimal. Waste diverted excludes energy recovery (footnote 2). Micron's headline 'Waste reuse/recycle/recovery rate' of 96% includes energy recovery (footnote 4)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 80, "unit": "%", "status": "derived", "page": "p.95", "assurance": { "level": "not_stated" }, "note": "Derived: total waste diverted 186,185 t / total waste 232,861 t (80.0%). Printed RRR rate including energy recovery: 95%." },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "disclosed", "value": 1410038, "unit": "tCO2e", "page": "p.88", "reportedWording": "2. FY25 emissions from perfluorinated compounds: 1,410,038 MTCO e", "note": "SASB TC-SC-110a.1 disclosure; part of Scope 1 process GHGs (1,582,073). Assured as 'Scope 1 process GHG emissions - Perfluoro-compound contribution' (assurance statement PDF p.4)." }
+  ],
+  "targets": [
+    { "id": "micron-s1-42pct-2030", "category": "emissions", "type": "absolute", "description": "42% absolute reduction in Scope 1 emissions by calendar year 2030 from the CY20 baseline.", "scopes": ["1"], "baseline": { "year": 2020, "value": 3047919, "unit": "tCO2e" }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 25, "unit": "% reduction" }, "validation": "not_stated", "source": "micron-sr-2026", "page": "p.34, p.35; baseline p.93 footnote 6", "note": "Micron states it has not committed to establishing an SBTi-based target (p.34, footnote 1). Goals are targeted for the end of the calendar year; performance is measured by fiscal year (p.35)." },
+    { "id": "micron-net-zero-s12-2050", "category": "emissions", "type": "net_zero", "description": "Net-zero Scope 1 and 2 emissions by calendar year 2050.", "scopes": ["1", "2"], "target": { "year": 2050 }, "validation": "not_stated", "source": "micron-sr-2026", "page": "p.34, p.35", "note": "Described as a target in the text (p.34) and listed as an 'aspiration' in the goals table (p.35)." },
+    { "id": "micron-us-re100-2025", "category": "energy", "type": "increase_to", "description": "100% renewable electricity in U.S. operations by the end of CY25; maintain 100% renewable electricity in Malaysia and mainland China.", "target": { "year": 2025, "value": 100, "unit": "% renewable electricity (U.S.)" }, "validation": "not_stated", "source": "micron-sr-2026", "page": "p.34, p.35", "note": "Reported as met at the end of CY25 through physical and virtual PPAs, unbundled RECs and utility green tariffs (p.35, footnote 2). The FY25 U.S. renewable electricity share in the assured data table is 17% (assurance statement PDF p.4), because the fiscal year ended in August 2025." },
+    { "id": "micron-water-75pct-2030", "category": "water", "type": "increase_to", "description": "75% water conservation through reuse, recycling and restoration by CY30 (aspiration: 100%).", "target": { "year": 2030, "value": 75, "unit": "% water reuse, recycle and restoration rate" }, "latest": { "year": 2025, "value": 71, "unit": "% water reuse, recycle and restoration rate" }, "validation": "not_stated", "source": "micron-sr-2026", "page": "p.35; latest p.94" },
+    { "id": "micron-waste-rrr-95pct-2030", "category": "waste", "type": "increase_to", "description": "95% waste reuse, recycling and recovery, and zero (<1%) hazardous waste to landfill, by CY30, subject to vendor availability.", "target": { "year": 2030, "value": 95, "unit": "% reuse, recycling and recovery" }, "latest": { "year": 2025, "value": 96, "unit": "% reuse, recycling and recovery" }, "validation": "not_stated", "source": "micron-sr-2026", "page": "p.34, p.35; latest p.95", "note": "The RRR rate includes energy recovery (p.95, footnote 4)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Prepared with reference to the GRI Standards; GRI content index included.", "source": "micron-sr-2026", "page": "p.3, pp.75-87" },
+    { "name": "SASB", "detail": "Follows the SASB Semiconductors standard (Version 2023-12); SASB index included.", "source": "micron-sr-2026", "page": "p.3, pp.88-90" },
+    { "name": "TCFD", "detail": "Follows the TCFD framework; TCFD index refers to the FY25 climate-related financial risk report.", "source": "micron-sr-2026", "page": "p.3, p.91" },
+    { "name": "CDP", "detail": "GHG, energy and water data reported annually to CDP; Scope 3 reported through the CDP questionnaire.", "source": "micron-sr-2026", "page": "p.36, p.37, p.92" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "FY25 Scope 3 is not disclosed: the climate-related financial risk report prints '-' and says Micron is still calculating FY25 scope 3 emissions. No Scope 3 category breakdown is given for any year in the documents read.", "source": "micron-climate-risk-fy25", "page": "PDF p.9" },
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "other", "description": "Location-based Scope 2 is absent from the sustainability report; it is taken from the climate-related financial risk report and matches the assurance statement entry marked 'not included in report'. It uses EPA emission factors (footnote 3), so the factor basis for non-U.S. sites is not stated.", "source": "micron-climate-risk-fy25", "page": "PDF p.9" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The 13% figure is labelled 'Renewable electricity consumed' in the report and 'Percentage renewable electricity (of total energy)' in the assurance table; arithmetic on the energy table shows it is a share of electricity (12.9%), while 10% (SASB index) is the share of total energy. It includes 683,641 MWh of renewable electricity preferentially allocated to customers; the unassigned share is 5.9% of electricity.", "source": "micron-sr-2026", "page": "p.88, p.92" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "No diversion rate excluding energy recovery is printed. The recorded rate (80.3%) is derived from total waste diverted / total waste; Micron's headline 96% reuse/recycle/recovery rate includes energy recovery.", "source": "micron-sr-2026", "page": "p.95" }
+  ],
+  "comparabilityNotes": ["Fiscal year 2025 ran Aug. 30, 2024 to Aug. 28, 2025. Environmental data moved from calendar-year (CY22, CY23) to fiscal-year reporting from FY24; the CY22 and CY23 columns are not recorded here because their periods overlap FY24.", "Boundary is operational control, worldwide (assurance statement PDF p.1); the climate report covers all controlled entities.", "Market-based Scope 2 and the 13% renewable electricity share include renewable electricity that Micron allocates preferentially to specific customers (683,641 MWh in FY25); for customers without designated supply, Scope 2 intensity is higher (114 vs 102 tCO2e per million USD revenue, p.93 footnote 7).", "GHG data follow the GHG Protocol and the IPCC 2006 Guidelines 2019 Refinement (p.93 footnote 4); location-based Scope 2 uses EPA emission factors (2025 edition).", "Scope 1 is dominated by process GHGs (1,582,073 tCO2e in FY25), of which PFCs are 1,410,038 tCO2e.", "Water withdrawal is mostly municipal water (56,033 of 62,033 thousand m3 in FY25)."]
+}

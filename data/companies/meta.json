@@ -1,0 +1,110 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "meta",
+    "name": "Meta",
+    "legalName": "Meta Platforms, Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "META" }
+    ],
+    "hq": {
+      "city": "Menlo Park",
+      "country": "United States",
+      "lat": 37.45,
+      "lon": -122.18
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Interactive Media & Services",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"],
+      "classificationNote": "Meta's report is prepared in reference to the SASB Internet and Media Services Industry Standards (TC-IM, 2026 Sustainability Report PDF p.70). TC-IM is not in the benchmark's industry list (src/lib/industry.ts), so the closest listed industry, Software & IT Services (TC-SI), is used; both share the data-centre energy/water topics. A reviewer may want to add TC-IM."
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The report calls it 'Fiscal Year 2025' (PDF p.70); the EY review covers the year ended December 31, 2025."
+    },
+    "website": "https://www.meta.com",
+    "sustainabilityPage": "https://sustainability.atmeta.com/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Data Tables (PDF pp.71-77), Notes on Data Tables (p.78) and Environmental Metrics Methodology (pp.80-84) of the 2026 Meta Sustainability Report (FY2025), and from the EY Independent Accountants' Review Report schedules (PDF pp.3, 9, 12-15), which give the GHG Protocol-aligned Scope 1 and Scope 3 totals used here.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "meta-sr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young LLP",
+      "scope": "Review engagement (AICPA AT-C 105/210) on FY2025 Scope 1, 2 and 3 emissions (Management's Criteria and GHG Protocol-aligned schedules), energy, water withdrawal and consumption, percent of electricity matched by clean and renewable sources, carbon credits, PUE and WUE."
+    }
+  },
+  "sources": [
+    { "id": "meta-sr-2026", "organisation": "Meta Platforms, Inc.", "title": "2026 Meta Sustainability Report (fiscal year 2025)", "type": "sustainability_report", "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF pages. Data tables on pp.71-77 show 2021-2025 columns; the extracted text interleaves two side-by-side tables on several pages. Water is in million gallons, energy in GJ." },
+    { "id": "meta-ey-review-2025", "organisation": "Ernst & Young LLP (for Meta Platforms, Inc.)", "title": "2025 Independent Accountants' Review Report", "type": "assurance_statement", "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/2025-Independent-Accountants-Review-Report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Two review reports dated October 30, 2026 with Appendix A schedules: Scope 1 and 2 (pp.1-5) and Select Sustainability Metrics (pp.6-24), including separate 'Meta's Management's Criteria' and 'Greenhouse Gas Protocol Aligned' schedules." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "meta-sr-2026", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Limited assurance (AT-C 210 review) on select FY2025 environmental metrics; 2023 and 2024 Scope 1 and 2 market-based values corrected (EY review report PDF p.7)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 35812, "unit": "tCO2e", "source": "meta-ey-review-2025", "consolidation": "operational_control", "page": "PDF p.9", "reportedWording": "Scope 1 GHG emissions | 35,812 tCO2e", "note": "GHG Protocol-aligned schedule (also in the report's data tables, PDF p.73). Meta's headline Scope 1 under its Management's Criteria, with Renewable Thermal Credits applied, is 33,555 (PDF p.71)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 47242, "unit": "tCO2e", "consolidation": "operational_control", "page": "PDF p.71", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 1 | 55,173 | 66,943 | 48,963 | 47,242 | 33,555", "note": "Prior-year column; the table footnote says Scope 1 before FY2025 is calculated using the GHG Protocol. Restated in the 2026 report to correct errors (Notes on Data Tables 6, PDF p.78)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 10861, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.72", "reportedWording": "Total operational GHG emissions | 5,561 | 3,080,194 | ... | 10,861 | 7,844,361", "note": "Same value in the EY GHG Protocol-aligned schedule (EY PDF p.9)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 7876, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.72", "assurance": { "level": "not_stated" }, "note": "Restated in the 2026 report to correct errors (Notes on Data Tables 6, PDF p.78)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 7844361, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "PDF p.72", "reportedWording": "Total operational GHG emissions | 5,561 | 3,080,194 | ... | 10,861 | 7,844,361" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 5967348, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "PDF p.72", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 11985785, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "reportedWording": "Scope 3 GHG emissions – Total 11,985,785 tCO2e", "trendBreak": true, "note": "GHG Protocol-aligned total (schedule 'Scope 3 Emissions – Greenhouse Gas Protocol Aligned'). Meta's headline Scope 3 under its Management's Criteria (with SAF, SMF, RTC and MiQ certificates applied) is 11,858,913 (report PDF p.73). The 2024 value below is on the Management's Criteria basis, so the two years are not comparable." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 8151769, "unit": "tCO2e", "page": "PDF p.73", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 5,772,583 | 8,466,264 | 7,445,621 | 8,151,769 | 11,858,913", "note": "Meta's Management's Criteria basis (contractual instruments applied to select categories from FY2024). No GHG Protocol-aligned 2024 total is printed." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2687620, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 2,619,324)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 8732316, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 8,727,109)." },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 12463, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 12,898)." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 97350, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 96,647)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 29555, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 290513, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 280,513)." },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 86198, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 68,879)." },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 26129, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 515)." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 96, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 20271, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12", "note": "GHG Protocol-aligned (Management's Criteria: 20,102)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 3276, "unit": "tCO2e", "source": "meta-ey-review-2025", "page": "PDF p.12" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 90242815, "unit": "GJ", "page": "PDF p.74", "reportedWording": "Total energy consumption | 34,882,163 | 42,560,221 | 55,956,522 | 67,115,737 | 90,242,815", "note": "Direct 677,203 GJ + indirect 89,565,612 GJ." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 67115737, "unit": "GJ", "page": "PDF p.74", "assurance": { "level": "not_stated" } },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.74", "reportedWording": "Clean and Renewable | 100% | 100% | 100% | 100% | 100%", "note": "Electricity mix (in % of total electricity used). Meta's 'clean and renewable' category may include nuclear (clean, not renewable; Notes on Data Tables 7, PDF p.78), and EY describes the metric as 'Percent of electricity matched by clean and renewable sources' via contractual instruments (EY PDF p.14). A renewable-only share is not printed; see data gaps." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.74", "assurance": { "level": "not_stated" }, "note": "Same 'clean and renewable' definition as 2025." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1517, "unit": "million gallons", "page": "PDF p.75", "reportedWording": "Total water withdrawal | 1,344 | 1,292 | 1,394 | 1,489 | 1,517", "note": "Excludes an additional 566 million gallons withdrawn for the construction of Meta data centers (Notes on Data Tables 9, PDF p.78)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1489, "unit": "million gallons", "page": "PDF p.75", "assurance": { "level": "not_stated" } },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 790, "unit": "million gallons", "page": "PDF p.76", "reportedWording": "Total water consumption | 679 | 697 | 813 | 825 | 790" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 825, "unit": "million gallons", "page": "PDF p.76", "assurance": { "level": "not_stated" } },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "page": "PDF pp.71-77, 49-53", "assurance": { "level": "not_stated" }, "note": "The data tables (pp.71-77) cover only GHG, energy and water; the Circularity & Waste chapter gives no total waste tonnage. See data gaps." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.12, 24, 51", "assurance": { "level": "not_stated" }, "note": "No company-wide operational waste diversion rate. Only 'construction waste from our owned data centers' diversion (90%) is given, which is a different waste stream. See data gaps." },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "disclosed", "value": 1.08, "unit": "ratio", "page": "PDF p.75", "reportedWording": "PUE (data center energy efficiency) | 1.09 | 1.08 | 1.08 | 1.08 | 1.08", "note": "Annual PUE of Meta's owned data centers (methodology PDF p.83). Also in the EY schedule (EY PDF p.15)." },
+    { "metric": "sw_datacenter_pue", "year": 2024, "state": "disclosed", "value": 1.08, "unit": "ratio", "page": "PDF p.75", "assurance": { "level": "not_stated" } }
+  ],
+  "targets": [
+    { "id": "meta-net-zero-2030", "category": "emissions", "type": "net_zero", "description": "Achieve net zero emissions across the value chain in 2030.", "scopes": ["1", "2", "3"], "target": { "year": 2030 }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8", "note": "The report says Meta is re-evaluating timelines, sequencing and interim milestones, including the 2030 timeframe for the net zero goal and its near-term intensity targets (PDF p.5)." },
+    { "id": "meta-scope12-2031", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions by 42% by the end of 2031 from a 2021 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2031, "value": 42, "unit": "% reduction" }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8", "note": "The methodology says Meta maintains 'a Science Based Targets initiative (SBTi)-validated emissions reduction target' (PDF p.80) but does not say which target; human check needed before marking sbti_validated." },
+    { "id": "meta-scope3-2031", "category": "emissions", "type": "absolute", "description": "Not exceed the 2021 baseline Scope 3 emissions by the end of 2031.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2031 }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8" },
+    { "id": "meta-clean-electricity", "category": "energy", "type": "increase_to", "description": "Continue to match 100% of annual electricity use with clean and renewable energy.", "target": { "year": 2025, "value": 100, "unit": "% of electricity matched" }, "latest": { "year": 2025, "value": 100, "unit": "% of electricity matched" }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8; data PDF p.74", "note": "Ongoing goal without an end year; target.year set to the reporting year." },
+    { "id": "meta-water-positive-2030", "category": "water", "type": "qualitative", "description": "Become water positive in 2030: restore 200% of the water consumed in high water stress regions and 100% in medium water stress regions.", "target": { "year": 2030 }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8" },
+    { "id": "meta-supplier-targets-2026", "category": "other", "type": "qualitative", "description": "Enable at least two-thirds of suppliers to set science-aligned emissions reduction targets by the end of 2026.", "target": { "year": 2026 }, "validation": "not_stated", "source": "meta-sr-2026", "page": "PDF p.8" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Report prepared in reference to the GRI Standards", "source": "meta-sr-2026", "page": "PDF p.70" },
+    { "name": "TCFD", "detail": "Report prepared in reference to the TCFD recommendations", "source": "meta-sr-2026", "page": "PDF p.70" },
+    { "name": "SASB", "detail": "SASB Internet and Media Services Industry Standards", "source": "meta-sr-2026", "page": "PDF p.70" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "No total waste generated is reported in the data tables or the Circularity & Waste chapter.", "source": "meta-sr-2026", "page": "PDF pp.49-53, 71-77" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "Only construction waste diversion at owned data centers is reported (90% in 2025); no operational waste diversion rate.", "source": "meta-sr-2026", "page": "PDF pp.12, 24, 51" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The 100% figure is 'clean and renewable' electricity matched through contractual instruments; Meta's clean category includes nuclear. A renewable-only share is not printed.", "source": "meta-sr-2026", "page": "PDF pp.74, 78" },
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "ambiguous", "description": "The 2024 Scope 3 total is printed only on Meta's Management's Criteria basis (contractual instruments applied); no GHG Protocol-aligned 2024 total, so 2024 is not comparable with the 2025 GHG Protocol-aligned value.", "source": "meta-sr-2026", "page": "PDF p.73" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "boundary_mismatch", "description": "Reported water withdrawal excludes 566 million gallons withdrawn for data center construction.", "source": "meta-sr-2026", "page": "PDF p.78" },
+    { "kind": "other", "description": "Scope 3 categories 10, 13, 14 and 15 are not reported; Meta says it assessed which categories are relevant.", "source": "meta-sr-2026", "page": "PDF p.19" }
+  ],
+  "comparabilityNotes": ["Meta's headline figures (net total 11.8 MtCO2e, Scope 1 33,555, Scope 3 11,858,913) use its Management's Criteria, which apply contractual instruments (RTCs, SAF/SMF certificates, MiQ certificates) to Scope 1 and select Scope 3 categories. Scope 1, Scope 3 total and categories here use the GHG Protocol-aligned values from the same report and the EY schedules.", "2023 and 2024 Scope 1 and Scope 2 market-based values were restated to correct errors (Notes on Data Tables 6, PDF p.78); 2024 values here are as restated.", "Operational control is stated for the Scope 1 and 2 inventory (PDF p.80; EY PDF p.5); the boundary of other metrics is not described separately.", "Water withdrawal excludes data center construction water (566 million gallons in 2025)."]
+}

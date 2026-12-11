@@ -1,0 +1,105 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "alphabet",
+    "name": "Alphabet (Google)",
+    "legalName": "Alphabet Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "GOOGL" },
+      { "exchange": "NASDAQ", "ticker": "GOOG" }
+    ],
+    "hq": {
+      "city": "Mountain View",
+      "country": "United States",
+      "lat": 37.39,
+      "lon": -122.08
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Interactive Media & Services",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The report calls the period fiscal year 2025: January 1 to December 31, 2025 (PDF p.82)."
+    },
+    "website": "https://abc.xyz",
+    "sustainabilityPage": "https://sustainability.google/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Environmental metrics data tables (PDF pp.90-97) and methodology (PDF pp.82-89) of Google's 2026 Environmental Report (fiscal year 2025). Targets from the Ambitions section (PDF pp.72-79). Tickers and HQ city cross-checked with SEC EDGAR submissions data for CIK 0001652044.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "google-er-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young LLP",
+      "scope": "Review of select 2025 GHG emissions, energy and water metrics in the Schedules of Select Environmental Metrics for FY2025 (PDF p.89)."
+    }
+  },
+  "sources": [
+    { "id": "google-er-2026", "organisation": "Google LLC / Alphabet Inc.", "title": "Google 2026 Environmental Report (fiscal year 2025)", "type": "sustainability_report", "url": "https://sustainability.google/files/google-2026-environmental-report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF pages. Emissions rounded to the nearest hundred (scope 3 to the nearest thousand); waste to the nearest hundred (PDF pp.82, 88). The text layer prints the CO2 subscript on a separate line ('tCO e')." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "google-er-2026", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Limited review of select GHG emissions, energy and water metrics for the fiscal year ended 31 December 2025; detailed in the separate 2026 (FY2025) Independent Accountants' Review Report (PDF p.89)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 86100, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Scope 1 | tCO e | 65,300 | ... | 71,700 | 86,100" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 71700, "unit": "tCO2e", "page": "PDF p.90", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 1 | tCO e | 65,300 | ... | 71,700 | 86,100", "note": "Prior-year column of the 2026 report; Google recalculated certain prior-year metrics (endnote 194, PDF p.89)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 2815000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.90", "reportedWording": "Scope 2 (market-based) | tCO e | 788,200 | ... 2,898,600 2,815,000" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 2898600, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.90", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 (market-based) | tCO e | 788,200 | ... 2,898,600 2,815,000" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 15148700, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.90", "reportedWording": "Scope 2 (location-based) | tCO e | 5,173,000 | ... | 11,067,100 | 15,148,700" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 11067100, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.90", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 (location-based) | tCO e | 5,173,000 | ... | 11,067,100 | 15,148,700" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 15946000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Total scope 3 | GHGP-aligned | tCO e 9,501,000 | ... 12,967,000 15,946,000", "note": "GHGP-aligned total. Google's ambition-based scope 3 (after boundary exclusions and market-instrument reductions) is 11,572,000 tCO2e and is not used here." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 12967000, "unit": "tCO2e", "page": "PDF p.90", "assurance": { "level": "not_stated" }, "reportedWording": "Total scope 3 | GHGP-aligned | tCO e 9,501,000 | ... 12,967,000 15,946,000", "note": "GHGP-aligned total, as presented (and possibly recalculated) in the 2026 report." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4023000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 1: Purchased goods and services | GHGP-aligned | tCO e 2,837,000 | ... 3,584,000 4,023,000", "note": "GHGP-aligned line (before ambition boundary exclusions)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "not_disclosed", "page": "PDF p.90", "note": "Reported only combined with category 11 (GHGP-aligned 8,979,000 tCO2e) 'for business reasons' (endnote 196, PDF p.116)." },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 718000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "GHGP-aligned | tCO e | 430,000 | 519,000 | 704,000 | 971,000 | 1,230,000 | 666,000 | 718,000" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1073000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 4: Upstream transportation and distribution | GHGP-aligned | tCO e | 476,000 | ... | 853,000 | 1,073,000", "note": "GHGP-aligned line, before SAFc reductions." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 9000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 5: Waste generated in operations | GHGP-aligned | tCO e | 14,000 | ... | 12,000 | 9,000" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 449000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 6: Business travel | GHGP-aligned | tCO e | 472,000 | ... | 399,000 | 449,000" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 140000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 7: Employee commuting | GHGP-aligned | tCO e | 203,000 | ... | 137,000 | 140,000" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 555000, "unit": "tCO2e", "page": "PDF p.90", "reportedWording": "Category 8: Upstream leased assets | GHGP-aligned | tCO e | 127,000 | ... | 437,000 | 555,000", "note": "GHGP-aligned line, before EAC reductions. Includes colocation overhead electricity, newly accounted here in 2025 (PDF p.89)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "not_disclosed", "page": "PDF p.90", "note": "Reported only combined with category 2 (GHGP-aligned 8,979,000 tCO2e) 'for business reasons' (endnote 196, PDF p.116)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 44046500, "unit": "MWh", "page": "PDF p.93", "reportedWording": "Total energy consumption | MWh | 18,419,800 | 22,177,900 | 25,597,500 | 32,262,400 | 44,046,500" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 32262400, "unit": "MWh", "page": "PDF p.93", "assurance": { "level": "not_stated" }, "reportedWording": "Total energy consumption | MWh | 18,419,800 | 22,177,900 | 25,597,500 | 32,262,400 | 44,046,500" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.93", "assurance": { "level": "not_stated" }, "reportedWording": "Global renewable energy match | Unit | 2021 | 2022 | 2023 | 2024 | 2025 | Electricity procured from renewable sources | % | 100 | 100 | 100 | 100 | 100", "note": "Annual global renewable energy match: renewable electricity procured (PPAs and other agreements, on-site and grid renewables) equals total electricity consumption of 43,586,600 MWh, with surplus procurement in some regions offsetting shortfalls in others (PDF p.87). Hourly carbon-free energy across data centres and offices was 65% (PDF p.94)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.93", "assurance": { "level": "not_stated" }, "reportedWording": "Electricity procured from renewable sources | % | 100 | 100 | 100 | 100 | 100" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 14689, "unit": "million gallons", "page": "PDF p.96", "reportedWording": "Water withdrawal | Million gallons | 6,297 | 7,600 | 8,653 | 11,011 | 14,689", "note": "Data centres 13,562 and offices and other facilities 1,127 million gallons." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 11011, "unit": "million gallons", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Water withdrawal | Million gallons | 6,297 | 7,600 | 8,653 | 11,011 | 14,689" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 10869, "unit": "million gallons", "page": "PDF p.96", "reportedWording": "Water consumption | Million gallons | 4,562 | 5,565 | 6,352 | 8,135 | 10,869" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 8135, "unit": "million gallons", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Water consumption | Million gallons | 4,562 | 5,565 | 6,352 | 8,135 | 10,869" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 65900, "unit": "t", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste generated | Metric tons | 43,200 | 40,300 | 52,100 | 58,700 | 65,900", "note": "Data centres (owned and operated) 55,700 t and offices 10,200 t." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 58700, "unit": "t", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste generated | Metric tons | 43,200 | 40,300 | 52,100 | 58,700 | 65,900" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 88, "unit": "%", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste diversion rate | % | 83 | 81 | 84 | 84 | 88", "note": "Incineration with or without energy recovery counts as disposal, not diversion (PDF p.88)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 84, "unit": "%", "page": "PDF p.96", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste diversion rate | % | 83 | 81 | 84 | 84 | 88" },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "disclosed", "value": 1.09, "unit": "ratio", "coverage": "Google-owned and -operated data centre campuses only", "page": "PDF p.95", "assurance": { "level": "not_stated" }, "reportedWording": "Average annual fleet-wide PUE across Google-owned and -operated data | PUE | 1.10 | 1.10 | 1.10 | 1.09 | 1.09", "note": "Measured continuously through the year and including all overhead energy sources (PDF p.87)." },
+    { "metric": "sw_datacenter_pue", "year": 2024, "state": "disclosed", "value": 1.09, "unit": "ratio", "coverage": "Google-owned and -operated data centre campuses only", "page": "PDF p.95", "assurance": { "level": "not_stated" }, "reportedWording": "Average annual fleet-wide PUE across Google-owned and -operated data | PUE | 1.10 | 1.10 | 1.10 | 1.09 | 1.09" }
+  ],
+  "targets": [
+    { "id": "alphabet-net-zero-2030", "category": "emissions", "type": "net_zero", "description": "Reach net-zero emissions across all operations and value chain by 2030, neutralising remaining emissions with carbon removals.", "scopes": ["1", "2", "3"], "target": { "year": 2030 }, "validation": "not_stated", "source": "google-er-2026", "page": "PDF p.74" },
+    { "id": "alphabet-50pct-reduction", "category": "emissions", "type": "absolute", "description": "Reduce absolute combined scope 1, 2 (market-based) and 3 (ambition-based) emissions by 50% from a 2019 base year, as part of the 2030 net-zero ambition.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019, "value": 8002500, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 14473100, "unit": "tCO2e" }, "validation": "sbti_validated", "source": "google-er-2026", "page": "PDF p.74; SBTi PDF p.77, p.82; values PDF p.90", "note": "The report says the SBTi validated Alphabet's near-term science-based emissions reduction ambition in 2025 (PDF p.77). Target year 2030 is taken from the net-zero ambition the reduction sits within (PDF p.74); the 50% sentence itself does not repeat the year. 2025 ambition-based emissions are 81% above 2019 (PDF p.74). Ambition-based scope 3 excludes certain category 1 and 2 activities." },
+    { "id": "alphabet-24-7-cfe-2030", "category": "energy", "type": "qualitative", "description": "Run on 24/7 carbon-free energy on every grid where Google operates by 2030.", "target": { "year": 2030 }, "latest": { "year": 2025, "value": 65, "unit": "% hourly CFE (data centres and offices)" }, "validation": "not_stated", "source": "google-er-2026", "page": "PDF p.72; latest PDF p.94" },
+    { "id": "alphabet-water-replenish-2030", "category": "water", "type": "increase_to", "description": "Replenish 120% of the freshwater volume consumed, on average, across offices and data centres by 2030.", "target": { "year": 2030, "value": 120, "unit": "% replenished" }, "latest": { "year": 2025, "value": 78, "unit": "% replenished" }, "validation": "not_stated", "source": "google-er-2026", "page": "PDF p.78; latest PDF p.96" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Total energy consumption calculated as defined by GRI Disclosure 302-1e-f; electricity accounting consistent with GRI reporting.", "source": "google-er-2026", "page": "PDF p.86" },
+    { "name": "TCFD", "detail": "Climate risk assessment aligned with TCFD recommendations and categories.", "source": "google-er-2026", "page": "PDF p.108" },
+    { "name": "CDP", "detail": "Google has reported its carbon footprint to CDP since 2009.", "source": "google-er-2026", "page": "PDF p.105" }
+  ],
+  "narratives": [
+    { "name": "Data centre Zero Waste to Landfill ambition", "detail": "Aim (set in 2016, no target year) to achieve Zero Waste to Landfill (>90% diversion) for global data centre operations; 50% of Google-owned and -operated campuses achieved it in 2025.", "source": "google-er-2026", "page": "PDF p.79" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c2", "year": 2025, "kind": "ambiguous", "description": "Scope 3 categories 2 (capital goods) and 11 (use of sold products) are reported only as one combined line (GHGP-aligned 8,979,000 tCO2e) 'for business reasons'; neither category can be recorded on its own.", "source": "google-er-2026", "page": "PDF p.90; endnote 196 PDF p.116" },
+    { "year": 2025, "kind": "other", "description": "The data tables mark which 2025 values were in EY's limited review, but the markers are graphical and not in the text layer. GHG, energy and water totals are recorded as assured from the methodology text ('select GHG emissions, energy, and water metrics'); waste, renewable share and PUE are recorded as not_stated. A human should check the markers on PDF pp.90-97 or the separate Independent Accountants' Review Report.", "source": "google-er-2026", "page": "PDF p.89" }
+  ],
+  "comparabilityNotes": ["Scope 3 values here are GHGP-aligned. Google's headline 'ambition-based' scope 3 (11,572,000 tCO2e for 2025) excludes some category 1 and 2 activities and nets off EACs and SAF certificates; it is not used for benchmarking.", "The 100% renewable electricity figure is an annual global volume match that counts surplus purchases in one region against shortfalls in another. On an hourly, same-grid basis Google reports 65% carbon-free energy (2025).", "Google recalculated several prior-year metrics in the 2026 report (colocation electricity, category 2 LCA data, new data system); 2024 values are as presented in the 2026 report and may differ from the 2025 report.", "PUE covers only Google-owned and -operated data centre campuses; third-party colocation facilities are excluded.", "Water is reported in US million gallons."]
+}

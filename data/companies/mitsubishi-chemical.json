@@ -1,0 +1,103 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "mitsubishi-chemical",
+    "name": "Mitsubishi Chemical Group",
+    "legalName": "Mitsubishi Chemical Group Corporation",
+    "listings": [
+      { "exchange": "TSE", "ticker": "4188" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Diversified Chemicals",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"],
+      "classificationNote": "Chemicals plus industrial gases (Nippon Sanso Holdings). The pharma business (Mitsubishi Tanabe Pharma, MTPC) was in the FY2023-FY2024 environmental boundary but is no longer included from FY2025 (Data Sheet PDF p.4), so no pharma SASB code is listed."
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Japanese April-March year labelled by the year it starts: the 'Fiscal 2025 Data Sheet' (aggregation period April 1-March 31) covers companies consolidated as of March 31, 2026, so 'FY2025' = 1 April 2025 to 31 March 2026, stored as 2025 (same convention as Toyota)."
+    },
+    "website": "https://www.mcgc.com/english/",
+    "sustainabilityPage": "https://www.mcgc.com/english/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Fiscal 2025 Data Sheet (Environmental Data, PDF pp.2-6), MCG Group columns (the right-hand 'MCC and its Group companies' columns are a sub-boundary and not used). Targets from the Sustainability Briefing 2026 (25 Feb 2026, PDF pp.11-12). The latest KAITEKI (integrated) Report listed on the IR library page is the 2024 edition, so it was not used. Neither document names a reporting framework (GRI, TCFD, SASB, ISSB, SSBJ, CDP, TNFD); none recorded. Ticker 4188 (TSE Prime) and the Marunouchi, Chiyoda-ku, Tokyo head office from the company's FAQ and group outline pages.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "mcg-datasheet-fy2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "EY ShinNihon limited assurance covers indicators marked with an icon; the icon and the assurance report (PDF pp.10-11) are images not readable in the text layer, so coverage per indicator was not confirmed."
+    }
+  },
+  "sources": [
+    { "id": "mcg-datasheet-fy2025", "organisation": "Mitsubishi Chemical Group Corporation", "title": "Fiscal 2025 Data Sheet", "type": "esg_data_book", "url": "https://www.mcgc.com/english/sustainability/pdf/data25.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page - 1 (printed p.1 = PDF p.2). Citations use PDF pages. Units: 'thousand metric tons-CO2e', GWh, 'million m3' (superscript 3 lost in the text layer as 'million m )'), 'thousand metric tons'. The assurance report (PDF pp.10-11) is image-only." },
+    { "id": "mcg-sust-briefing-2026", "organisation": "Mitsubishi Chemical Group Corporation", "title": "Sustainability Briefing 2026 (February 25, 2026)", "type": "other", "url": "https://www.mcgc.com/english/ir/pdf/02568/02811.pdf", "accessed": "2026-12-10", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Investor presentation; slide number = PDF page. Used for targets only." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "mcg-datasheet-fy2025", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC", "scope": "Indicators marked with an icon in the Fiscal 2025 Data Sheet; Independent Practitioner's Limited Assurance Report on PDF pp.10-11 (image only)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 5807, "unit": "ktCO2e", "coverage": "96% of MCG Group revenue (FY2025)", "page": "PDF p.2", "reportedWording": "Scope 1 | 6,497 | 6,277 | 5,807 (93%)", "trendBreak": true, "note": "FY2025 boundary excludes Mitsubishi Tanabe Pharma (included in FY2023-FY2024). Includes emissions for electricity and steam sold externally and half of a joint operation in Japan (PDF p.4)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 6277, "unit": "ktCO2e", "page": "PDF p.2", "note": "Includes Mitsubishi Tanabe Pharma." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 6497, "unit": "ktCO2e", "page": "PDF p.2", "note": "Includes Mitsubishi Tanabe Pharma." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "page": "PDF p.2, p.4", "note": "A single Scope 2 figure (6,212 kt) is printed without a market/location label; the method uses supplier-specific or IEA country factors (PDF p.4). See data gap." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF p.2, p.4", "note": "No location-based Scope 2 figure; the single Scope 2 total has no stated method. See data gap." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 36004, "unit": "ktCO2e", "page": "PDF p.2", "reportedWording": "Scope 3 | 47,046 | 40,962 36,004 (88%)", "trendBreak": true, "note": "FY2025 excludes Mitsubishi Tanabe Pharma, and Category 1 scope was expanded from FY2025 (PDF p.4)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 40962, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 47046, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 17591, "unit": "ktCO2e", "page": "PDF p.2", "reportedWording": "Category 1 | Purchased goods and services | 17,749 | 16,904 17,591 (104%)", "trendBreak": true, "note": "Scope of raw materials and services expanded from FY2025 (PDF p.4)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 887, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 1759, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 312, "unit": "ktCO2e", "page": "PDF p.2", "note": "Includes transport of sold products paid by the Group (Category 9 reported here)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 84, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 7, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 26, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.2; method PDF p.5", "note": "N/A: applicable leased assets negligible, not estimated." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF p.2; method PDF p.5", "note": "N/A: included in Category 4." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.2; method PDF p.5", "note": "N/A: excluded per WBCSD chemical sector guidance." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 6182, "unit": "ktCO2e", "page": "PDF p.2", "reportedWording": "Category 11 Use of sold products | 16,146 | 11,364 | 6,182 (54%)" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 7174, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 48, "unit": "ktCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.2; method PDF p.5", "note": "N/A: no franchise businesses." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 1934, "unit": "ktCO2e", "page": "PDF p.2", "note": "Some investee figures are the most recently published (pre-FY2024) values (PDF p.5)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 37652, "unit": "GWh", "page": "PDF p.3", "reportedWording": "Energy consumption (GWh) | 42,579 | 40,488 37,652 (93%)", "trendBreak": true, "note": "Includes energy used to produce electricity and steam sold externally (PDF p.5). FY2025 excludes Mitsubishi Tanabe Pharma." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 40488, "unit": "GWh", "page": "PDF p.3" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 42579, "unit": "GWh", "page": "PDF p.3" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.3", "note": "Energy table splits purchased electricity (13,073 GWh) by source type only; no renewable electricity figure or share in the Data Sheet. The Sustainability Briefing 2026 (PDF pp.11, 15) mentions renewable electricity only qualitatively." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 186, "unit": "million m3", "coverage": "Excluding seawater", "page": "PDF p.3", "reportedWording": "Water withdrawal (million m ) (excluding seawater) | 203 | 195 | 186", "trendBreak": true, "note": "FY2025 excludes Mitsubishi Tanabe Pharma." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 195, "unit": "million m3", "coverage": "Excluding seawater", "page": "PDF p.3" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 203, "unit": "million m3", "coverage": "Excluding seawater", "page": "PDF p.3" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF p.3", "note": "Only withdrawal and discharge are printed; no consumption figure." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 299, "unit": "kt", "page": "PDF p.3", "reportedWording": "Waste generated (thousand metric tons) | 367 | 349 | 299", "trendBreak": true, "note": "Includes valuables (PDF p.6). FY2025 excludes Mitsubishi Tanabe Pharma." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 349, "unit": "kt", "page": "PDF p.3" },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 367, "unit": "kt", "page": "PDF p.3" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF p.3", "note": "Only waste generated, landfill disposal (16 kt) and hazardous waste (37 kt) are printed; no recycled/diverted quantity or rate." }
+  ],
+  "targets": [
+    { "id": "mcg-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 GHG emissions 29% by FY2030 vs FY2019.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 29, "unit": "% reduction" }, "validation": "not_stated", "source": "mcg-sust-briefing-2026", "page": "PDF p.12", "note": "Chart shows FY2019 base 1,570 and FY2030 target 1,115 (10,000 t-CO2), with -23% actual reported for FY2024. SBTi validation not mentioned." },
+    { "id": "mcg-cn-2050", "category": "emissions", "type": "net_zero", "description": "Achieve carbon neutrality within MCG (Scope 1 and 2) by FY2050.", "scopes": ["1", "2"], "target": { "year": 2050 }, "validation": "not_stated", "source": "mcg-sust-briefing-2026", "page": "PDF p.12", "note": "Shown on the FY50 column of the Scope 1&2 target chart: 'Achievement of CN within MCG'." },
+    { "id": "mcg-coal-2030", "category": "energy", "type": "qualitative", "description": "Convert in-house power generation fuel from coal to LNG and aim to complete coal phase-out by FY2030.", "target": { "year": 2030 }, "validation": "not_stated", "source": "mcg-sust-briefing-2026", "page": "PDF p.11" }
+  ],
+  "frameworks": [],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "Scope 2 is printed as one figure (FY2025: 6,212 kt-CO2e; FY2024: 6,542; FY2023: 7,299) with no market/location label. Method: energy-company-specific factors or IEA country factors; in Japan the statutory base emission factors with alternative values if the supplier is unknown. Not recorded as either method.", "source": "mcg-datasheet-fy2025", "page": "PDF p.2, p.4" },
+    { "metric": "ghg_scope1", "year": 2025, "kind": "boundary_mismatch", "description": "FY2025 data covers MCC, NSHD and their Group companies (96% of MCG revenue); FY2023-FY2024 also included Mitsubishi Tanabe Pharma. All FY2025 environmental values are therefore not comparable with prior years.", "source": "mcg-datasheet-fy2025", "page": "PDF p.4" },
+    { "kind": "other", "description": "Assurance: EY ShinNihon limited assurance applies to indicators marked with an icon, but the icon and the assurance report (PDF pp.10-11) are images; which metrics are assured needs a human check of the PDF.", "source": "mcg-datasheet-fy2025", "page": "PDF p.2, pp.10-11" },
+    { "kind": "missing", "description": "No consolidation approach (operational/financial control or equity share) is stated; boundary is described as companies consolidated as of March 31, 2026 plus half of a joint operation in Japan.", "source": "mcg-datasheet-fy2025", "page": "PDF p.4" }
+  ],
+  "comparabilityNotes": ["Mitsubishi Chemical uses the Japanese start-year label: FY2025 = April 2025 to March 2026.", "FY2025 boundary excludes the former pharma business (Mitsubishi Tanabe Pharma), which FY2023-FY2024 included; year-on-year declines partly reflect this.", "Scope 1 and energy include generation of electricity and steam sold externally.", "Water withdrawal excludes seawater."]
+}

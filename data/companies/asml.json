@@ -1,0 +1,105 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "asml",
+    "name": "ASML",
+    "legalName": "ASML Holding N.V.",
+    "listings": [
+      { "exchange": "Euronext Amsterdam", "ticker": "ASML" },
+      { "exchange": "NASDAQ", "ticker": "ASML" }
+    ],
+    "hq": {
+      "city": "Veldhoven",
+      "country": "Netherlands",
+      "lat": 51.42,
+      "lon": 5.4
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Semiconductor Materials & Equipment",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"],
+      "classificationNote": "ASML makes semiconductor manufacturing equipment (lithography, metrology and inspection systems), not chips. Classified under SASB Semiconductors (TC-SC) as the closest industry; fab-specific TC-SC metrics such as PFC emissions do not apply in the same way."
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year (consolidated statements 'Year ended December 31'). The Sustainability statements are prepared on the same consolidated scope as the Consolidated financial statements (Basis for preparation, p.138). '2025' = 1 Jan to 31 Dec 2025."
+    },
+    "website": "https://www.asml.com",
+    "sustainabilityPage": "https://www.asml.com/en/investors/annual-report/2025/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS Sustainability statements in the Annual Report 2025 (EU-IFRS), ESEF filing obtained from the AFM register: E1 metrics table p.172 (GHG) and p.173 (energy), renewable electricity p.160, methodology pp.176-177, water p.205, waste pp.195-197, targets pp.142, 152, 175-176, 192, PwC limited assurance report p.341. asml.com and investor.asml.com returned HTTP 403 to automated requests and SEC EDGAR refuses undeclared automated clients, so the regulator copy (AFM) was used. Page numbers are the printed page numbers, which equal the XHTML page markers of the extracted text.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "asml-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers Accountants N.V.",
+      "scope": "Limited assurance (Dutch Standard 3810N, based on ISAE 3000 Revised) on the consolidated Sustainability statements 2025 (ESRS)"
+    }
+  },
+  "sources": [
+    { "id": "asml-ar-2025", "organisation": "ASML Holding N.V.", "title": "Annual Report 2025 based on EU-IFRS, including the Sustainability statements (ESRS) – ESEF filing asml-2025-12-31-1-en", "type": "annual_report", "url": "https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03564", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Official ESEF reporting package filed with the Dutch AFM on 25 Feb 2026 (register entry A2510-03564); the local copy is the iXBRL XHTML report from that package. Printed page numbers equal the XHTML page markers. Numbers use comma thousands separators; GHG in ktCO2e. The research checker treats XHTML as one unpaged document, so values are verified against the whole report, not the cited page." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "asml-ar-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers Accountants N.V.", "scope": "Limited assurance on the consolidated Sustainability statements 2025 prepared under ESRS and Article 8 EU Taxonomy Regulation (p.341)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 25, "unit": "ktCO2e", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross scope 1 GHG emissions | 22 | | 24 | 25", "note": "Columns: base year 2019 | 2024 | 2025. Includes HFC from cooling-agent leaks (p.176). Operational control per methodology p.176." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 24, "unit": "ktCO2e", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross scope 1 GHG emissions | 22 | | 24 | 25", "note": "Prior-year column of the 2025 metrics table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1, "unit": "ktCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross market-based scope 2 GHG emissions | 38 | | 9 | 1" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 9, "unit": "ktCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross market-based scope 2 GHG emissions | 38 | | 9 | 1" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 151, "unit": "ktCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross location-based scope 2 GHG emissions1 | 176 | | 228 | 151", "note": "Footnote 1: base-year location-based value revised from 145 to 176." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 228, "unit": "ktCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.172", "reportedWording": "Gross location-based scope 2 GHG emissions1 | 176 | | 228 | 151" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 11617, "unit": "ktCO2e", "page": "p.172", "reportedWording": "Total gross indirect (scope 3) GHG emissions | 7,578 | | 11,961 | 11,617", "note": "Gross, before carbon credits. 10 of 15 categories reported as material (p.177)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 11961, "unit": "ktCO2e", "page": "p.172", "reportedWording": "Total gross indirect (scope 3) GHG emissions | 7,578 | | 11,961 | 11,617", "note": "Comparative as printed in the 2025 report (category 15 comparative updated, footnote 2)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4373, "unit": "ktCO2e", "page": "p.172", "reportedWording": "1 Purchased goods and services | 2,546 | | 4,415 | 4,373", "note": "Spend-based method (p.177)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 408, "unit": "ktCO2e", "page": "p.172", "reportedWording": "2 Capital goods | 295 | | 536 | 408" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 9, "unit": "ktCO2e", "page": "p.172", "reportedWording": "3 Fuel and energy-related activities (not included in scope 1 or scope 2) | 10 | | 13 | 9" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 302, "unit": "ktCO2e", "page": "p.172", "reportedWording": "4 Upstream transportation and distribution | 213 | | 322 | 302" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 2, "unit": "ktCO2e", "page": "p.172", "reportedWording": "5 Waste generated in operations | 1 | | 2 | 2" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 32, "unit": "ktCO2e", "page": "p.172", "reportedWording": "6 Business traveling | 97 | | 65 | 32" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 45, "unit": "ktCO2e", "page": "p.172", "reportedWording": "7 Employee commuting | 42 | | 36 | 45" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 6443, "unit": "ktCO2e", "page": "p.172", "reportedWording": "11 Use of sold products | 4,374 | | 6,569 | 6,443", "note": "Calculated with actual sales data (p.177)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 0.3, "unit": "ktCO2e", "page": "p.172", "reportedWording": "12 End-of-life treatment of sold products | 0.1 | | 0.2 | 0.3" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 3, "unit": "ktCO2e", "page": "p.172", "reportedWording": "15 Investments2 | 0 | | 3 | 3", "note": "Preparation method changed in 2025; comparatives updated (footnote 2)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 639585, "unit": "MWh", "page": "p.173", "reportedWording": "Total energy consumption (calculated as the sum of lines 6, 7 and 11) | 582,244 | 639,585" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 582244, "unit": "MWh", "page": "p.173", "reportedWording": "Total energy consumption (calculated as the sum of lines 6, 7 and 11) | 582,244 | 639,585" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "p.160", "reportedWording": "At the end of 2025, the share of renewable electricity was 100%", "note": "Measured as renewable electricity purchased (including energy attribute certificates) versus total electricity consumption (p.176). The 2024 bar value is not labelled clearly in the chart, so no 2024 value is recorded. The energy table (p.173) still shows 3,251 MWh of purchased electricity, heat, steam and cooling from fossil sources in 2025; renewable share of total energy is 82.5%." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "p.205", "note": "Water withdrawal is defined in the methodology (p.205) but no withdrawal volume is printed; only water consumption (508 thousand m3). Searched the whole report for 'withdrawal'." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 508, "unit": "thousand m3", "page": "p.205", "reportedWording": "Water consumption in our own operations (in 1,000 m3) | | Total water consumption | 508", "note": "Text gives 507,740 m3. Water was not identified as a material topic in the DMA; reported voluntarily (p.205)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 28719, "unit": "t", "page": "p.195", "reportedWording": "Total amount of waste generated by waste type | 27,368 | 28,719", "note": "Includes 13,461 t construction and demolition waste. Excluding C&D, waste from operations was 15,258 t (p.142)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 27368, "unit": "t", "page": "p.195", "reportedWording": "Total amount of waste generated by waste type | 27,368 | 28,719", "note": "Comparative revised in the 2025 report (footnote 2)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 66, "unit": "%", "coverage": "Excludes construction and demolition waste", "page": "p.192", "reportedWording": "Our recycling rate was 66%", "note": "Company's recycling rate of waste from operations excluding C&D waste; not a diversion rate over total waste. ESRS table gives non-recycled waste (incl. preparation for reuse) as 26.3% of total waste (p.196)." },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "not_found", "page": "pp.172, 176", "note": "No PFC emissions are reported. Scope 1 consists of natural gas, lease-car fuel, CO2 process gas from immersion systems and HFC from cooling-agent leaks (p.176). ASML is an equipment maker, not a wafer fab." }
+  ],
+  "targets": [
+    { "id": "asml-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute gross scope 1 and 2 GHG emissions by 75% by 2030 compared with 2019 (below 15 kt).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 60, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 75, "unit": "% reduction" }, "latest": { "year": 2025, "value": 26, "unit": "ktCO2e" }, "validation": "sbti_validated", "source": "asml-ar-2025", "page": "p.175; SBTi validation p.152", "note": "Report states SBTi validated the near-term (2030) and long-term (2040) targets in 2025 (p.152). Market-based scope 2." },
+    { "id": "asml-2040-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute gross scope 1 and 2 GHG emissions by 90% by 2040 compared with 2019 (below 6 kt) – SBTi long-term target.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 60, "unit": "ktCO2e" }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "asml-ar-2025", "page": "p.175; SBTi validation p.152" },
+    { "id": "asml-2025-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute gross scope 1 and 2 GHG emissions by 25.2% by 2025 compared with 2019 (below 45 kt). Achieved: 26 kt in 2025.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 60, "unit": "ktCO2e" }, "target": { "year": 2025, "value": 25.2, "unit": "% reduction" }, "latest": { "year": 2025, "value": 26, "unit": "ktCO2e" }, "validation": "not_stated", "source": "asml-ar-2025", "page": "p.175; performance p.142", "note": "Labelled 'SBTi near-term target'; explicit validation wording found only for the 2030/2040 targets." },
+    { "id": "asml-2030-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Reduce scope 3 GHG emissions by 55% per €m gross profit (US GAAP) by 2030 from 2019 (aim: below 19.5 Mt).", "scopes": ["3"], "baseline": { "year": 2019, "value": 1.44, "unit": "ktCO2e per €m gross profit" }, "target": { "year": 2030, "value": 55, "unit": "% reduction" }, "latest": { "year": 2025, "value": 0.67, "unit": "ktCO2e per €m gross profit" }, "validation": "sbti_validated", "source": "asml-ar-2025", "page": "p.175; SBTi validation p.152; latest p.142" },
+    { "id": "asml-2040-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Reduce scope 3 GHG emissions by 97% per €m gross profit by 2040 from 2019 (aim: below 2.3 Mt) – SBTi long-term target.", "scopes": ["3"], "baseline": { "year": 2019, "value": 1.44, "unit": "ktCO2e per €m gross profit" }, "target": { "year": 2040, "value": 97, "unit": "% reduction" }, "validation": "sbti_validated", "source": "asml-ar-2025", "page": "p.175; SBTi validation p.152" },
+    { "id": "asml-2040-scope3-neutral", "category": "emissions", "type": "net_zero", "description": "Become GHG neutral for all scope 3 emissions (all categories) by 2040.", "scopes": ["3"], "target": { "year": 2040 }, "validation": "not_stated", "source": "asml-ar-2025", "page": "p.175", "note": "'GHG neutral' relies on compensation with carbon credits for residual emissions; the report says it replaces earlier 'net zero' terminology." },
+    { "id": "asml-2025-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Purchase 100% renewable electricity for own operations worldwide by 2025. Achieved.", "target": { "year": 2025, "value": 100, "unit": "% of electricity" }, "latest": { "year": 2025, "value": 100, "unit": "% of electricity" }, "validation": "not_stated", "source": "asml-ar-2025", "page": "p.160; definition p.176" },
+    { "id": "asml-2030-recycling", "category": "waste", "type": "increase_to", "description": "Achieve an 85% recycling rate of waste from operations by 2030 (previous target: 65% by 2025, achieved 66%).", "target": { "year": 2030, "value": 85, "unit": "% recycling rate" }, "latest": { "year": 2025, "value": 66, "unit": "% recycling rate" }, "validation": "not_stated", "source": "asml-ar-2025", "page": "p.192", "note": "2025 target excluded construction and demolition waste; the report also states an ambition of zero waste to landfill and incineration by 2030." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statements prepared in accordance with ESRS and Article 8 EU Taxonomy Regulation", "source": "asml-ar-2025", "page": "p.138" },
+    { "name": "TCFD", "detail": "Applies TCFD guidelines for climate scenario analysis and publishes a separate TCFD report", "source": "asml-ar-2025", "page": "pp.179, 202" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Only water consumption (withdrawal minus discharge) is reported; no withdrawal volume. Water was not assessed as material in the DMA.", "source": "asml-ar-2025", "page": "p.205" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "Recorded value is ASML's recycling rate excluding construction and demolition waste (66%). Over total waste including C&D, recovery operations (reuse + recycling) total 21,327 t of 28,719 t; the ESRS table gives 26.3% non-recycled waste including preparation for reuse.", "source": "asml-ar-2025", "page": "pp.192, 195-196" },
+    { "metric": "renewable_electricity_share", "year": 2024, "kind": "ambiguous", "description": "The progress chart shows a 96% label alongside 2024 and 2025 bars, but the year it belongs to is not stated in text, so no 2024 value is recorded.", "source": "asml-ar-2025", "page": "p.160" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "kind": "missing", "description": "Scope 3 categories 8, 9, 10, 13 and 14 are not reported; ASML states 10 of 15 categories are material.", "source": "asml-ar-2025", "page": "pp.172, 177" },
+    { "kind": "other", "description": "asml.com and investor.asml.com returned HTTP 403 (Akamai/Vercel) to automated requests; SEC EDGAR refuses undeclared automated clients. The ESEF package from the AFM register was used instead; it prevails over the PDF version.", "source": "asml-ar-2025" }
+  ],
+  "comparabilityNotes": ["ASML reports GHG in kilotonnes CO2e rounded to whole kt, so scope 1 and 2 values have low precision (e.g. market-based scope 2 = 1 kt).", "'Net scope 1 and 2 = 0 kt' is after carbon credits (104 kt removal credits cancelled in 2025); all figures here are gross.", "Scope 3 is dominated by category 11 (use of sold products, 6,443 kt) and category 1 (spend-based, 4,373 kt).", "Total waste includes construction and demolition waste (13,461 t in 2025); ASML's own KPIs exclude it. 2024 waste comparatives were revised in the 2025 report.", "ASML is a semiconductor equipment maker classified under TC-SC; its operational footprint is not comparable with wafer fabs."]
+}

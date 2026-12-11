@@ -1,0 +1,106 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "skf",
+    "name": "SKF",
+    "legalName": "AB SKF (publ)",
+    "listings": [
+      { "exchange": "Nasdaq Stockholm", "ticker": "SKF B" },
+      { "exchange": "Nasdaq Stockholm", "ticker": "SKF A" }
+    ],
+    "hq": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "lat": 57.71,
+      "lon": 11.97
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Machinery (bearings, seals, lubrication systems and condition monitoring)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The report calls the period 'the financial year 2025' (assurance report, PDF p.96)."
+    },
+    "website": "https://www.skf.com",
+    "sustainabilityPage": "https://www.skf.com/group/investors/financials/annual-reports"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ESRS sustainability statements (pp.31-95) of the Annual and Sustainability Report 2025: energy table PDF p.59, GHG table PDF p.60, accounting principles p.61-62, climate targets pp.57-58, waste table p.68, datapoint list p.93, Deloitte limited assurance report pp.96-97.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "skf-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte AB",
+      "scope": "Whole 2025 sustainability statement (pp.31-95), FAR recommendation RevR 19"
+    }
+  },
+  "sources": [
+    { "id": "skf-ar-2025", "organisation": "AB SKF (publ)", "title": "Annual and Sustainability Report 2025", "type": "annual_report", "url": "https://www.skf.com/financial-reports-service/download/2242/report/Annual%20Report%202025", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers. Sustainability statements are pp.31-95. Numbers use comma thousands separators and full stop decimals." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "skf-ar-2025", "assurance": { "level": "limited", "provider": "Deloitte AB", "scope": "Limited assurance of the whole ESRS sustainability statement 2025 (pp.31-95) under FAR recommendation RevR 19; the 2024 comparatives were not subject to limited assurance under RevR 19 (PDF p.96)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 51199, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "Gross scope 1 | 64,620 | 51,199 | –1.8%", "trendBreak": true, "note": "First number is the 2019 base year, second is 2025. From 2025, scope 1 includes methanol and refrigerants (+6,764 tCO2e; accounting principles, PDF p.61); the 2019 baseline was restated." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 52153, "unit": "tCO2e", "status": "derived", "page": "PDF p.60", "assurance": { "level": "not_stated" }, "note": "Derived: sum of the 2024 column of the 'Direct (scope 1)' source table: LPG 3,638 + fuel oil 1,477 + natural gas 40,615 + biomass 117 + methanol 1,764 + refrigerants 4,542. The main table prints no 2024 scope 1, only '-1.8%' change, which this sum matches. 2024 comparatives were not assured under RevR 19 (PDF p.96)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 39055, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.60", "reportedWording": "Gross market-based | 360,873 | 39,055 | –69%", "note": "First number is the 2019 base year (restated), second is 2025. Electricity 31,484 + district heating and cooling 7,571." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 125505, "unit": "tCO2e", "scope2Method": "market", "status": "derived", "page": "PDF p.60", "assurance": { "level": "not_stated" }, "note": "Derived: 2024 column of 'Supplied (scope 2), market-based': electricity 117,817 + district heating and cooling 7,688. Consistent with the -69% change printed for 2025. Not assured under RevR 19 (PDF p.96)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 338562, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.60", "reportedWording": "Gross location-based | 518,500 | 338,562 | –14%", "note": "First number is the 2019 base year (restated), second is 2025." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 4843580, "unit": "tCO2e", "status": "derived", "page": "PDF p.60", "trendBreak": true, "note": "Derived: 'Total market-based' 4,933,834 minus gross scope 1 (51,199) and gross market-based scope 2 (39,055). The same figure results from total location-based 5,233,341 minus scope 1 and location-based scope 2 (338,562), and equals the sum of the eleven reported categories. No scope 3 total is printed. Category 1 roughly doubled in 2025 because spend-based emissions were added (PDF p.61)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2743246, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "1. Purchased goods | 3,299,269 | 2,743,246", "trendBreak": true, "note": "2019 base year restated with spend-based emissions; 2025 includes spend-based (CEDA) emissions for spend without supplier data, roughly doubling the category (PDF p.61)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 19105, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "2. Capital goods | 16,500 | 19,105" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 37894, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "3. Fuel- and energy-related | 97,527 | 37,894" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 111465, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "4. Upstream transportation | 136,669 | 111,465", "note": "New calculation tool for logistics emissions in 2025; the 2019 baseline was recalculated (PDF p.61)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 20772, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "5. Waste generated | 38,378 | 20,772" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 12565, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "6. Business travel | 12,954 | 12,565" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 46292, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "7. Employee commuting | 56,132 | 46,292" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.60; p.62", "note": "Reported as 'NA'; SKF states categories 8, 13, 14 and 15 are not reported because they are not relevant to its business model (PDF p.62)." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 17834, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "9. Downstream transportation | 21,867 | 17,834", "note": "Estimated as 20% of category 4 outbound logistics (customer pick-ups) (PDF p.61)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 8667, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "10. Processing of sold products | 8,390 | 8,667" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 1803859, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "11. Use of sold products | 1,012,016 | 1,803,859" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 21881, "unit": "tCO2e", "page": "PDF p.60", "reportedWording": "12. End-of-life treatment of | 21,713 | 21,881" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.60; p.62", "note": "Reported as 'NA'; not relevant to SKF's business model (PDF p.62)." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.60; p.62", "note": "Reported as 'NA'; not relevant to SKF's business model (PDF p.62)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.60; p.62", "note": "Reported as 'NA'; not relevant to SKF's business model (PDF p.62)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1442.5, "unit": "GWh", "page": "PDF p.59", "reportedWording": "Total energy consumption | 1,442.5 | 1,494.0 | –3%" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1494, "unit": "GWh", "page": "PDF p.59", "assurance": { "level": "not_stated" }, "reportedWording": "Total energy consumption | 1,442.5 | 1,494.0", "note": "Prior-year column; not assured under RevR 19 (PDF p.96)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 91, "unit": "%", "page": "PDF p.58", "reportedWording": "100% renewable electricity use | 100% | 2030 | Drive the increase in renewable | 91% | 72%", "note": "Sub-target table (RE100 criteria). Also stated on PDF p.54 ('Use of renewable electricity increased to 91%'). The energy table (PDF p.59) would give about 93% (renewable purchased 998.8 + self-generated 15.8 of 1,085.7 GWh electricity); see data gaps." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 72, "unit": "%", "page": "PDF p.58", "assurance": { "level": "not_stated" }, "reportedWording": "100% renewable electricity use | 100% | 2030 | Drive the increase in renewable | 91% | 72%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_disclosed", "page": "PDF p.93", "note": "ESRS E3 Water and marine resources is assessed as not material; the datapoint list marks E3 disclosures 'Not material' (PDF p.93). No water volumes anywhere in the report (searched 'water', 'withdraw', 'm3')." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_disclosed", "page": "PDF p.93", "note": "E3 not material; 'Total water consumption ... Not material' in the ESRS datapoint list (PDF p.93)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 119485, "unit": "t", "page": "PDF p.68", "reportedWording": "Total waste | 119,485 | 126,713 | -6%", "trendBreak": true, "note": "2025 adds hazardous waste other than grinding swarf (20,276 t) and 'prepared for reuse' lines that are 'NA' for 2024, so the totals have different coverage." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 126713, "unit": "t", "page": "PDF p.68", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste | 119,485 | 126,713", "note": "Prior-year column; excludes hazardous waste other than grinding swarf (NA for 2024). Not assured under RevR 19 (PDF p.96)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 84, "unit": "%", "page": "PDF p.68", "reportedWording": "Diverted from disposal, % | 84 | 82" },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 82, "unit": "%", "page": "PDF p.68", "assurance": { "level": "not_stated" }, "reportedWording": "Diverted from disposal, % | 84 | 82", "note": "Prior-year column with narrower coverage (see waste_total 2024)." }
+  ],
+  "targets": [
+    { "id": "skf-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce scope 1 and 2 emissions by 95% by 2030 compared with 2019.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 425493, "unit": "tCO2e" }, "target": { "year": 2030, "value": 95, "unit": "% reduction" }, "latest": { "year": 2025, "value": 79, "unit": "% reduction" }, "validation": "sbti_validated", "source": "skf-ar-2025", "page": "PDF p.57-58", "note": "Report states near-term and long-term targets were approved by the SBTi (PDF p.57). SKF will revalidate its targets after the Automotive separation, and the scope 1 baseline restatement exceeded the SBTi significance threshold (PDF p.58)." },
+    { "id": "skf-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce scope 3 emissions by 31% by 2030 compared with 2019 (categories 1, 3, 4 and 11 in focus).", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 31, "unit": "% reduction" }, "validation": "sbti_validated", "source": "skf-ar-2025", "page": "PDF p.57-58", "note": "Category milestones for 2030 on PDF p.57: category 1 32%, category 4 35%, category 11 28% absolute reduction vs 2019." },
+    { "id": "skf-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Net-zero emissions across scopes 1, 2 and 3 by 2050 through a 95% reduction of scope 1 and 2 and 90% reduction of scope 3 vs 2019, with remaining emissions addressed by carbon dioxide removals.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019 }, "target": { "year": 2050 }, "validation": "sbti_validated", "source": "skf-ar-2025", "page": "PDF p.57-58" },
+    { "id": "skf-2025-scope3-c1-forgings", "category": "emissions", "type": "absolute", "description": "Reduce scope 3 category 1 emissions from forgings and rings suppliers by 15% by 2025 compared with 2019.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2025, "value": 15, "unit": "% reduction" }, "latest": { "year": 2025, "value": 18.2, "unit": "% reduction" }, "validation": "not_stated", "source": "skf-ar-2025", "page": "PDF p.58", "note": "Sub-target based on primary data." },
+    { "id": "skf-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "100% renewable electricity use by 2030 in accordance with RE100 requirements.", "target": { "year": 2030, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 91, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "skf-ar-2025", "page": "PDF p.58" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statement prepared on a consolidated basis in accordance with ESRS (CSRD).", "source": "skf-ar-2025", "page": "PDF p.32" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "ambiguous", "description": "No scope 3 total is printed; the value is derived as total GHG (market-based) minus scope 1 and market-based scope 2, which equals the sum of the categories. The climate-targets table gives a 2019 full-value-chain baseline of 3,528,869 tCO2e market-based (PDF p.57), whereas the GHG table's 2019 total market-based is 5,146,908 (PDF p.60); the difference is not explained.", "source": "skf-ar-2025", "page": "PDF p.57; p.60" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The reported 91% (RE100 basis) differs from the share implied by the energy table, about 93% (renewable purchased 998.8 + self-generated 15.8 of 1,085.7 GWh total electricity). The calculation basis of the 91% is not explained.", "source": "skf-ar-2025", "page": "PDF p.58; p.59" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water (ESRS E3) is assessed as not material; no water withdrawal or consumption figures are reported.", "source": "skf-ar-2025", "page": "PDF p.93" },
+    { "metric": "ghg_scope2_location", "year": 2024, "kind": "missing", "description": "The GHG table prints only the 2019 base year and 2025 plus a % change; no 2024 location-based scope 2 is printed.", "source": "skf-ar-2025", "page": "PDF p.60" },
+    { "metric": "waste_total", "year": 2025, "kind": "boundary_mismatch", "description": "2024 waste totals exclude hazardous waste other than grinding swarf and 'prepared for reuse' lines (NA), which are included for 2025.", "source": "skf-ar-2025", "page": "PDF p.68" },
+    { "kind": "other", "description": "GHG consolidation approach (operational/financial control) is not stated; the report says only that the scope of consolidation is the same as for the financial statements.", "source": "skf-ar-2025", "page": "PDF p.32" }
+  ],
+  "comparabilityNotes": ["2025 figures cover the whole SKF Group including the Automotive business, whose separation and listing is planned for 2026; targets will be revalidated after the separation (PDF p.58).", "2025 scope 3 category 1 adds spend-based emissions for spend without supplier data, roughly doubling it, and scope 1 adds methanol and refrigerants; the 2019 baseline was restated, so 2025 is not comparable with figures in earlier reports.", "Prior-year (2024) comparatives were not subject to limited assurance under RevR 19 (PDF p.96).", "Scope 3 total is derived (total GHG minus scope 1 and 2); categories 8, 13, 14 and 15 are reported as not relevant."]
+}

@@ -1,0 +1,89 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "sk-innovation",
+    "name": "SK Innovation",
+    "legalName": "SK Innovation Co., Ltd.",
+    "listings": [
+      { "exchange": "KRX", "ticker": "096770" }
+    ],
+    "hq": {
+      "city": "Seoul",
+      "country": "South Korea",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Oil & Gas Refining & Marketing (with battery and E&S energy businesses)",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"],
+      "classificationNote": "SK Innovation is a holding company for refining and petrochemicals (SK Energy, SK Geo Centric), lubricants (SK Enmove), EV batteries (SK On) and, since 2025, LNG and power (SK E&S). The 2024 report applies the SASB Oil & Gas Refining & Marketing standard (PDF p.2), so EM-RM is used; battery-specific metrics are not covered by this code (PDF p.2)."
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2024 report covers 1 January to 31 December 2024 (PDF p.2); ESG data workbook columns are labelled 2025, 2024 and 2023."
+    },
+    "website": "https://www.skinnovation.com",
+    "sustainabilityPage": "https://www.skinnovation.com/esg/Sustainability_Report?lng=en"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Latest year (2025) from the company's ESG Data workbook (sheets 1 and 3, Korean domestic sites; Korean row labels). The 2025 Integrated Report is web-only (esg.skinnovation.com, no PDF); the 2024 Integrated Report PDF (pp.2, 160-161, 201, 205) was used for scope notes, frameworks, targets and assurance.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "ski-esg-data-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "ski-esg-data-2026", "organisation": "SK Innovation Co., Ltd.", "title": "SK Innovation ESG Data workbook (SK_Innovation_ESG_Data_ko_20260915.xlsx; 2025, 2024, 2023)", "type": "esg_data_book", "url": "https://www.skinnovation.com/file/download?filePath=/esg/SK_Innovation_ESG_Data_ko_20260915.xlsx&fileName=SK_Innovation_ESG_Data_ko_20260915.xlsx", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Workbook with English sheet names and Korean row labels. Values cited as Sheet!Cell; 2025 columns D, 2024 columns R, 2023 columns AB. Water and waste in tonnes, Scope 3 in 만tCO2e." },
+    { "id": "ski-ir-2024", "organisation": "SK Innovation Co., Ltd.", "title": "SK Innovation Integrated Report 2024 (listed on the site as the 2024 Sustainability Report)", "type": "sustainability_report", "url": "https://www.skinnovation.com/file/download?filePath=/esg_report/RE/1/ENG_SKI_2024.pdf&fileName=ENG_SKI_2024.pdf", "accessed": "2026-12-11", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Published June 2025. Printed page numbers match PDF page numbers." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "ski-esg-data-2026", "assurance": { "level": "not_stated", "scope": "Workbook notes state independent verification under AA1000AS v3 (2020), and that Scope 1 and 2 are the Korean Ministry of Environment certified results; the provider and level are not named in the workbook." } },
+    { "year": 2024, "type": "sustainability_report", "source": "ski-ir-2024", "assurance": { "level": "limited", "provider": "LRQA", "scope": "GHG inventory for calendar year 2024 (limited assurance, PDF pp.205-206); report data also verified by BSI against AA1000AS v3 (PDF p.2)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 19189892.9, "unit": "tCO2e", "page": "'1. E- Energy & GHG(Korea)'!D23", "reportedWording": "Scope1 (총 직접 배출량) | tCO2e", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Certified emissions under the Korean GHG Emissions Trading Scheme (sheet note A43).", "trendBreak": true },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 9434689.6, "unit": "tCO2e", "page": "'1. E- Energy & GHG(Korea)'!R23", "reportedWording": "Scope1 (총 직접 배출량) | tCO2e", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; 2024 and earlier are on the pre-2025 boundary (without SK E&S), so not comparable with 2025." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 9379374.68, "unit": "tCO2e", "page": "'1. E- Energy & GHG(Korea)'!AB23", "reportedWording": "Scope1 (총 직접 배출량) | tCO2e", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; pre-2025 boundary (without SK E&S)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 380748.675, "unit": "TJ", "page": "'1. E- Energy & GHG(Korea)'!D6", "reportedWording": "총 에너지 소비량 | TJ", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "trendBreak": true },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 193198.12, "unit": "TJ", "page": "'1. E- Energy & GHG(Korea)'!R6", "reportedWording": "총 에너지 소비량 | TJ", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; 2024 and earlier are on the pre-2025 boundary (without SK E&S), so not comparable with 2025." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 201385.69, "unit": "TJ", "page": "'1. E- Energy & GHG(Korea)'!AB6", "reportedWording": "총 에너지 소비량 | TJ", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; pre-2025 boundary (without SK E&S)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 57678541.68, "unit": "tonnes", "page": "'3. E- Water, Waste, etc.'!D6", "reportedWording": "총 용수 취수량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Printed in tonnes; reporting convention 1 t = 1 m3.", "trendBreak": true },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 42186130.48, "unit": "tonnes", "page": "'3. E- Water, Waste, etc.'!R6", "reportedWording": "총 용수 취수량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; 2024 and earlier are on the pre-2025 boundary (without SK E&S), so not comparable with 2025. Printed in tonnes; reporting convention 1 t = 1 m3." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 42009773.85, "unit": "tonnes", "page": "'3. E- Water, Waste, etc.'!AB6", "reportedWording": "총 용수 취수량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; pre-2025 boundary (without SK E&S). Printed in tonnes; reporting convention 1 t = 1 m3." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 98796.58, "unit": "t", "page": "'3. E- Water, Waste, etc.'!D34", "reportedWording": "폐기물 처리량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Row is 'waste treated/generated' (폐기물 처리량); landfill, incineration, recycling and other sum to it.", "trendBreak": true },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 111671.89, "unit": "t", "page": "'3. E- Water, Waste, etc.'!R34", "reportedWording": "폐기물 처리량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; 2024 and earlier are on the pre-2025 boundary (without SK E&S), so not comparable with 2025. Row is 'waste treated/generated' (폐기물 처리량); landfill, incineration, recycling and other sum to it." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 117172.36, "unit": "t", "page": "'3. E- Water, Waste, etc.'!AB34", "reportedWording": "폐기물 처리량 | 톤", "coverage": "Korean domestic sites only; overseas entities reported separately and not added", "note": "Prior-year column; pre-2025 boundary (without SK E&S). Row is 'waste treated/generated' (폐기물 처리량); landfill, incineration, recycling and other sum to it." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "page": "Sheets 1-3", "note": "Scope 2 (Scope2 총 간접 배출량, 2,087,936 tCO2e in 2025, sheet 1 row 24) is printed without a market or location method, in both the ESG data workbook and the 2024 report (pp.160-161); no market-based figure found." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "Sheets 1-3", "note": "See ghg_scope2_market: only a single Scope 2 total with no stated method; no location-based figure found in the workbook or the 2024 report pp.160-161." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_found", "page": "Sheets 1-3", "note": "Total Scope 3 is printed (sheet 1 row 26, 2025: 17,107.73) but in unit '만tCO2e' (10,000 tCO2e), which has no accepted unit label; not converted. See data gap." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "Sheets 1-3", "note": "Workbook row 16 gives renewable energy as a share of total energy (0.0027% in 2025), not of electricity; electricity share not printed." }
+  ],
+  "targets": [
+    { "id": "ski-net-zero-2050", "category": "emissions", "type": "net_zero", "description": "Achieve Net Zero in Scope 1 and 2 emissions before 2050 (company-wide roadmap; each affiliate has its own pathway).", "scopes": ["1", "2"], "target": { "year": 2050 }, "validation": "not_stated", "source": "ski-ir-2024", "page": "PDF p.66; PDF p.201" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Prepared in accordance with the GRI Standards and GRI 11 Oil and Gas", "source": "ski-ir-2024", "page": "PDF p.2" },
+    { "name": "SASB", "detail": "Oil & Gas Refining & Marketing standard", "source": "ski-ir-2024", "page": "PDF p.2" },
+    { "name": "TCFD", "detail": "Complies with TCFD disclosure recommendations", "source": "ski-ir-2024", "page": "PDF p.2" },
+    { "name": "ESRS", "detail": "Complies with ESRS disclosure recommendations", "source": "ski-ir-2024", "page": "PDF p.2" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "Scope 2 is printed as one total (2,087,936 tCO2e) with no market or location method stated, so it is recorded as neither.", "source": "ski-esg-data-2026", "page": "'1. E- Energy & GHG(Korea)'!D24" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Scope 3 total and categories 1, 3, 4, 5, 6, 7, 9, 11, 12 are printed in 만tCO2e (10,000 tCO2e), a unit not in the accepted list; not converted. Categories 2, 8, 10, 13, 14, 15 are stated as not managed.", "source": "ski-esg-data-2026", "page": "'1. E- Energy & GHG(Korea)'!D26" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Only renewable share of total energy is printed (0.0027%); electricity-specific share not printed.", "source": "ski-esg-data-2026", "page": "'1. E- Energy & GHG(Korea)'!D16" },
+    { "kind": "boundary_mismatch", "description": "2025 data reorganises the boundary to include SK E&S (LNG and power); 2024 and 2023 columns exclude it, so 2025 values are about double 2024 for Scope 1 and energy. Overseas entities (sheet 2) are reported separately and not added.", "source": "ski-esg-data-2026", "page": "'1. E- Energy & GHG(Korea)'!A38" },
+    { "kind": "other", "description": "The 2025 Integrated Report is published only as a web report (esg.skinnovation.com); no PDF was available, so only the ESG data workbook was used for 2025.", "source": "ski-esg-data-2026" }
+  ],
+  "comparabilityNotes": ["Boundary is Korean domestic sites; overseas entities (mainly battery plants) are reported separately and excluded here.", "2025 boundary includes SK E&S (gas power), roughly doubling Scope 1 and energy versus 2024; do not read the change as performance.", "Scope 1 and 2 are Korean government-certified emissions; Scope 2 method is not stated.", "Water is withdrawal in tonnes (1 t = 1 m3) including 11.8 million t of other (rain) water in 2025.", "Row labels in the workbook are Korean; reportedWording quotes them verbatim."]
+}

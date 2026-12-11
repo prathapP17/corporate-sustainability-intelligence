@@ -1,0 +1,63 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "conagra-brands",
+    "name": "Conagra Brands",
+    "legalName": "Conagra Brands, Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CAG" }
+    ],
+    "hq": {
+      "city": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats (branded frozen, refrigerated and shelf-stable foods)",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "05-25",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends on the last Sunday of May; the 10-K covers the fiscal year ended May 25, 2025 (cover page). The Fiscal 2025 Citizenship Report states its data primarily covers fiscal 2025 (per the company press release); the report itself was not read."
+    },
+    "website": "https://www.conagrabrands.com",
+    "sustainabilityPage": "https://www.conagrabrands.com/citizenship"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. Conagra's Fiscal 2025 Citizenship Report (web report with a 2025 SASB Disclosure section, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be read: on 2026-12-10 curl -L with a browser user-agent got a Cloudflare 'Just a moment' challenge page and WebFetch got HTTP 403 for it and for the news-room release; the challenge was not bypassed. Profile facts (legal name, NYSE ticker CAG, Chicago HQ, fiscal year end) come from the Form 10-K for the fiscal year ended May 25, 2025 on SEC EDGAR (cover and Item 2). The 10-K has no emissions, energy, water or waste figures.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "conagra-10k-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "conagra-10k-2025", "organisation": "Conagra Brands, Inc.", "title": "Annual Report on Form 10-K for the fiscal year ended May 25, 2025", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/23217/000155837025009180/tmb-20250525x10k.htm", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Inline XBRL filing from SEC EDGAR. The text extractor produces a single page marker (XHTML page 0) for the whole filing. Used for profile facts only." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "scope2Method": "market", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "scope2Method": "location", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Conagra's Fiscal 2025 Citizenship Report (web report, https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025) could not be obtained: conagrabrands.com returns a Cloudflare 'Just a moment' challenge (HTTP 403) to curl and HTTP 403 to WebFetch. The Form 10-K for FY2025 has only qualitative climate risk text and no emissions, energy, water or waste figures (searched: greenhouse, Scope 1)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "Conagra Fiscal 2025 Citizenship Report (web report, includes '2025 SASB Disclosure' section; https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025). On 2026-12-10 curl -L with a browser user-agent received a Cloudflare 'Just a moment...' challenge (HTTP 403) and WebFetch got HTTP 403 for the report page and the news-room release; no PDF or data book link could be found. Challenge pages are not bypassed. Needs a person to save the report or data tables into data/external/reports/conagra-brands/." },
+    { "year": 2025, "kind": "missing", "description": "The FY2025 Form 10-K has only qualitative climate and environmental regulation risk text and no emissions, energy, water or waste figures, so it cannot replace the citizenship report.", "source": "conagra-10k-2025", "page": "XHTML page 0" }
+  ],
+  "comparabilityNotes": []
+}

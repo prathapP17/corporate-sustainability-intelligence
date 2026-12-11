@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "bmw",
+    "name": "BMW Group",
+    "legalName": "Bayerische Motoren Werke Aktiengesellschaft",
+    "listings": [
+      { "exchange": "Frankfurt Stock Exchange", "ticker": "BMW" }
+    ],
+    "hq": {
+      "city": "Munich",
+      "country": "Germany",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year. The BMW Group Report 2025 covers 1 January to 31 December 2025."
+    },
+    "website": "https://www.bmwgroup.com",
+    "sustainabilityPage": "https://www.bmwgroup.com/en/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Sustainability Statement (ESRS, voluntary) in the Combined Management Report of the BMW Group Report 2025: CO2e footprint tables (PDF pp.91-92), energy (PDF p.100), water (PDF p.106), waste (PDF p.118), deliveries of electrified models (PDF p.41), targets (PDF pp.83-86, 105, 118). The full Group Report PDF (with the assurance report) could not be downloaded; the assurance provider and levels are taken from the Report of the Supervisory Board web page and the report's own 'reasonable assurance' footnotes.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "bmw-mr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft",
+      "scope": "Sustainability Statement (Combined Non-financial Statement), limited assurance; indicators footnoted 'reasonable assurance' were audited with reasonable assurance"
+    }
+  },
+  "sources": [
+    { "id": "bmw-mr-2025", "organisation": "Bayerische Motoren Werke AG", "title": "BMW Group Report 2025 – Combined Management Report incl. Sustainability Statement", "type": "integrated_report", "url": "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Management-Report-2025-en.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Chapter extract of the full Group Report: PDF p.1 = printed p.37, so PDF page = printed page − 36 (e.g. printed p.127 = PDF p.91). Citations use PDF pages. curl was refused (HTTP/2 stream reset); saved via the WebFetch fallback. Numbers use comma thousands separators; '–' marks a minus sign." },
+    { "id": "bmw-sb-report-2025", "organisation": "Bayerische Motoren Werke AG", "title": "BMW Group Report 2025 – Report of the Supervisory Board (web page)", "type": "webpage", "url": "https://www.bmwgroup.com/en/report/2025/to-our-stakeholders/report-supervisory-board/index.html", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "official_webpage", "notes": "Used only for the assurance provider and level (PwC: limited assurance on the Combined Non-financial Statement; reasonable assurance on individual indicators). No values taken from it." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "integrated_report", "source": "bmw-mr-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance on the Sustainability Statement; reasonable assurance on individual indicators footnoted in the report (e.g. Scope 1 and Scope 2 market-based totals, energy consumption and mix: PDF pp.91, 100). Provider and levels per the Report of the Supervisory Board web page; the assurance report itself is in the full Group Report PDF, which could not be downloaded." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 667275, "unit": "tCO2e", "page": "PDF p.91", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft" }, "reportedWording": "Total emissions | 667,275 | 672,542", "note": "BMW Group locations 576,437 + company vehicles 86,389 + company-owned airplanes 4,450. Footnote 6: reasonable assurance." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 672542, "unit": "tCO2e", "page": "PDF p.91", "reportedWording": "Total emissions | 667,275 | 672,542" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 144145, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.91", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft" }, "reportedWording": "Total emissions (market-based) | 144,145 | 164,421", "note": "Locations 128,633 + electricity for company BEVs 15,512. Footnote 6: reasonable assurance." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 164421, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.91", "reportedWording": "Total emissions (market-based) | 144,145 | 164,421" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1241512, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.91", "reportedWording": "Total emissions (location-based) | 1,241,512 | 1,304,971" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 1304971, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.91", "reportedWording": "Total emissions (location-based) | 1,241,512 | 1,304,971" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 127541482, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Total emissions | 127,541,482 | 134,984,563", "note": "Covers the eight reported categories (about 98% of Scope 3 per PDF p.93); categories 3, 5, 10 and 15 are not reported." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 134984563, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Total emissions | 127,541,482 | 134,984,563", "note": "Restated in the 2025 report (adjusted categories and first-time capital goods and retail partner network; difference 4,687,325 t CO2e, footnote 1)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 31709908, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Purchased goods and services | 31,709,908 | 33,482,268" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1624952, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Capital goods | 1,624,952 | 2,465,544", "note": "First-time reporting in 2025." },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "Reporting overview: 'No reporting' (minor share of Scope 3)." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 2451399, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Upstream transportation and distribution [Logistics] | 2,451,399 | 2,931,346", "note": "Includes downstream transportation (category 9), footnote 6." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "Reporting overview: 'No reporting' (minor share of Scope 3)." },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 63456, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Business travelling | 63,456 | 141,522" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 171959, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Employee commuting [Employees' commuter traffic] | 171,959 | 182,833" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "'Partial reporting': leased infrastructure is included in Scope 1 / Scope 2 of BMW Group locations; no separate figure." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "Included in category 4 'Upstream transportation and distribution [logistics]'; no separate figure." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "Reporting overview: 'No reporting' (minor share of Scope 3)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 89538674, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Use of sold products [Use phase] | 89,538,674 | 93,652,616", "note": "Lifetime well-to-wheel emissions of units sold; includes vehicles leased by Financial Services." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1425073, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "End-of-life treatment of sold products [Disposal] | 1,425,073 | 1,541,400" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "'Partial reporting': emissions of vehicles leased out by Financial Services are allocated in full to use of sold products; no separate figure." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 556061, "unit": "tCO2e", "page": "PDF p.92", "reportedWording": "Franchises [Global retail partner network] | 556,061 | 587,035", "note": "First-time reporting in 2025." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.94", "note": "Reporting overview: 'No reporting' (minor share of Scope 3)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 6177162, "unit": "MWh", "coverage": "BMW Group locations (production and non-manufacturing sites); partner plants and contract manufacturing excluded", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft" }, "reportedWording": "Total energy consumption | 6,177,162 | 6,205,004", "note": "Table footnote 1: audit level reasonable assurance. Coverage per glossary (PDF p.170)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 6205004, "unit": "MWh", "coverage": "BMW Group locations (production and non-manufacturing sites); partner plants and contract manufacturing excluded", "page": "PDF p.100", "reportedWording": "Total energy consumption | 6,177,162 | 6,205,004" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.98, 100", "note": "No percentage of electricity from renewable sources is printed. The energy table gives only the renewable share of total energy (49.4%) and combines electricity with heat, steam and cooling, so no electricity-only share can be derived. Text states all external electricity supplied to production has been renewable since 2020 (PDF p.98), without a group percentage." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 5699543, "unit": "m3", "page": "PDF p.106", "reportedWording": "Total water withdrawals | 5,699,543 | 5,848,597", "note": "All production sites (automobiles and motorcycles) and non-manufacturing sites; part extrapolated from headcount (glossary PDF p.185). Unit printed as m³." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 5848597, "unit": "m3", "page": "PDF p.106", "reportedWording": "Total water withdrawals | 5,699,543 | 5,848,597", "note": "Comparative value determined for the first time in the 2025 report (footnote 3)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1861542, "unit": "m3", "page": "PDF p.106", "reportedWording": "Total water consumption | 1,861,542 | 2,093,253" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2093253, "unit": "m3", "page": "PDF p.106", "reportedWording": "Total water consumption | 1,861,542 | 2,093,253", "note": "Restated with a new methodology (difference −3,720,490 m³, footnote 3)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 851830, "unit": "t", "coverage": "Waste from production of automobiles, motorcycles and components at BMW Group plants (excl. partner plants and contract manufacturing)", "page": "PDF p.118", "reportedWording": "Total waste | 851,830 | 873,350", "note": "Table 'Waste generated by production'; additional disclosure based on SASB. Coverage per glossary (PDF p.184)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 873350, "unit": "t", "coverage": "Waste from production of automobiles, motorcycles and components at BMW Group plants (excl. partner plants and contract manufacturing)", "page": "PDF p.118", "reportedWording": "Total waste | 851,830 | 873,350", "note": "Restated (+374 t, footnote 2)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 99.4, "unit": "%", "status": "derived", "coverage": "Production waste at BMW Group plants", "page": "PDF p.118", "note": "Derived: waste for recovery 846,603 t ÷ total waste 851,830 t = 99.4%. Recovery includes thermal (energy) recovery of 5.6%; material recovery alone is 93.8%. Waste for disposal 5,227 t (0.6%)." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "disclosed", "value": 442059, "unit": "units", "page": "PDF p.41", "assurance": { "level": "not_stated" }, "reportedWording": "BEV | 442,059 | 426,536", "note": "Deliveries to customers (automobiles, BMW/MINI/Rolls-Royce), not wholesale sales. 17.9% of deliveries." },
+    { "metric": "au_bev_sales", "year": 2024, "state": "disclosed", "value": 426536, "unit": "units", "page": "PDF p.41", "assurance": { "level": "not_stated" }, "reportedWording": "BEV | 442,059 | 426,536" },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "disclosed", "value": 642071, "unit": "units", "page": "PDF p.41", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 642,071 | 593,150", "note": "BMW defines electrified as BEV + PHEV only (BEV 442,059 + PHEV 200,012); hybrids without plug are not counted. Deliveries, 26.1% of total. Not comparable with peers that include HEVs." },
+    { "metric": "au_electrified_sales", "year": 2024, "state": "disclosed", "value": 593150, "unit": "units", "page": "PDF p.41", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 642,071 | 593,150" }
+  ],
+  "targets": [
+    { "id": "bmw-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 (market-based) CO2e emissions to 0.646 million t CO2e by 2030, a 46.2% reduction vs 2019 (1.202 million t CO2e).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 1202325, "unit": "tCO2e" }, "target": { "year": 2030, "value": 46.2, "unit": "% reduction" }, "latest": { "year": 2025, "value": 811420, "unit": "tCO2e" }, "validation": "self_declared", "source": "bmw-mr-2025", "page": "PDF p.86; latest PDF p.91", "note": "Report says SBTi validated BMW's earlier relative targets in 2020; validation of the current absolute targets is pending SBTi guideline revisions (PDF p.85)." },
+    { "id": "bmw-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce targeted Scope 3 emissions (Automotive segment: purchased goods and services excl. customer support, logistics, use phase) to 108.0 million t CO2e by 2030, a 27.5% reduction vs 2019 (148.9 million t CO2e).", "scopes": ["3"], "baseline": { "year": 2019, "value": 148900000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 27.5, "unit": "% reduction" }, "latest": { "year": 2025, "value": 118721516, "unit": "tCO2e" }, "validation": "self_declared", "source": "bmw-mr-2025", "page": "PDF p.86; latest PDF p.92", "note": "Well-below-2°C pathway per SBTi methodology; absolute targets not currently SBTi-validated (PDF p.85)." },
+    { "id": "bmw-net-zero-2050", "category": "emissions", "type": "net_zero", "description": "Net zero CO2e emissions across the entire value chain by 2050 at the latest.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "not_stated", "source": "bmw-mr-2025", "page": "PDF p.83" },
+    { "id": "bmw-water-2030", "category": "water", "type": "intensity", "description": "Reduce potable water withdrawn for automobile production by 25% by 2030 vs 2016 (per vehicle produced).", "baseline": { "year": 2016 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1.62, "unit": "m3 per vehicle" }, "validation": "self_declared", "source": "bmw-mr-2025", "page": "PDF p.105" },
+    { "id": "bmw-waste-2030", "category": "waste", "type": "intensity", "description": "Reduce waste for disposal per vehicle produced by 25% by 2030 vs 2016.", "baseline": { "year": 2016 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1.85, "unit": "kg per vehicle" }, "validation": "self_declared", "source": "bmw-mr-2025", "page": "PDF p.118" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Applied in full on a voluntary basis for the non-financial statement", "source": "bmw-mr-2025", "page": "PDF p.58" },
+    { "name": "GRI", "detail": "Some data points refer to GRI Standards 2021", "source": "bmw-mr-2025", "page": "PDF p.58" },
+    { "name": "SASB", "detail": "Sector-specific additional disclosures; SASB Index", "source": "bmw-mr-2025", "page": "PDF p.58" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No group percentage of renewable electricity is printed; the energy table combines electricity, heat, steam and cooling (renewable share of total energy 49.4%), so no electricity-only share can be derived.", "source": "bmw-mr-2025", "page": "PDF pp.98, 100" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "kind": "ambiguous", "description": "Category 4 'Logistics' includes downstream transportation (category 9); the two cannot be separated.", "source": "bmw-mr-2025", "page": "PDF pp.92, 94" },
+    { "kind": "blocked_source", "description": "The full BMW Group Report 2025 PDF (https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf), which holds the independent assurance report, could not be saved: curl was reset (HTTP/2 INTERNAL_ERROR) and WebFetch exceeded its 10 MB limit. Assurance provider/level taken from the Supervisory Board web page; a person should save the full PDF to confirm the assurance scope.", "source": "bmw-sb-report-2025" },
+    { "metric": "au_electrified_sales", "year": 2025, "kind": "boundary_mismatch", "description": "BMW counts only BEV + PHEV as electrified (no full or mild hybrids), and reports deliveries to customers rather than sales; not comparable with peers that include HEVs.", "source": "bmw-mr-2025", "page": "PDF p.41" }
+  ],
+  "comparabilityNotes": ["Consolidation approach for GHG is not stated as operational/financial control; the Sustainability Statement follows the financial-statements reporting entity (subsidiaries in full, joint operations proportionately, PDF p.58).", "Scope 3 covers eight categories; categories 3, 5, 10 and 15 are not reported (stated as below 3% of total). Prior-year Scope 3 was restated upward by 4.7 Mt CO2e.", "Waste covers production waste only; energy excludes partner plants and contract manufacturing; water covers production and non-manufacturing sites.", "Electrified vehicle figures are deliveries of BEV + PHEV only."]
+}

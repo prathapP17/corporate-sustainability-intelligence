@@ -1,0 +1,101 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "evonik",
+    "name": "Evonik",
+    "legalName": "Evonik Industries AG",
+    "listings": [
+      { "exchange": "Frankfurt Stock Exchange (Regulated Market, Prime Standard)", "ticker": "EVK" }
+    ],
+    "hq": {
+      "city": "Essen",
+      "country": "Germany",
+      "lat": 51.46,
+      "lon": 7.01
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Specialty Chemicals",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar-year reporting. The 2025 sustainability report covers January 1 to December 31, 2025 (PDF p.3)."
+    },
+    "website": "https://www.evonik.com",
+    "sustainabilityPage": "https://www.evonik.com/en/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS sustainability report (chapters 9-12 of the Evonik Financial and Sustainability Report 2025, published as a separate PDF): GHG table T32 PDF p.41, Scope 3 method PDF pp.43-44, electricity/steam T34 PDF p.46, energy T35 PDF p.47, water T37 PDF p.51, waste T41 PDF p.60, targets PDF pp.37, 42, 47, 51, 60, KPMG limited assurance report PDF pp.114-116. Listing from evonik.com/en/investor-relations/Share.html (accessed 2026-12-10). The 2026 report was not yet published at the time of research.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "evonik-sr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG AG Wirtschaftsprüfungsgesellschaft",
+      "scope": "Limited assurance (ISAE 3000 Revised) on the Consolidated Sustainability Statement (chapters 9-12 of the group management report) (PDF p.114)"
+    }
+  },
+  "sources": [
+    { "id": "evonik-sr-2025", "organisation": "Evonik Industries AG", "title": "Sustainability Report 2025 (chapters 9-12 of the Evonik Financial and Sustainability Report 2025; consolidated sustainability statement under ESRS)", "type": "sustainability_report", "url": "https://www.evonik.com/content/dam/evonik/documents/Evonik_Sustainability_Report_2025.pdf.coredownload.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Extract of the full Financial and Sustainability Report: printed page = PDF page + 74 (PDF p.41 = printed p.115); the assurance report is at printed pp.277-279 (PDF pp.114-116). Tables print the 2024 column before 2025. Comma thousands separators; GHG in million metric tons CO2eq." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "evonik-sr-2025", "assurance": { "level": "limited", "provider": "KPMG AG Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance (ISAE 3000 Revised) on the Consolidated Sustainability Statement, Düsseldorf, 27 February 2026 (PDF pp.114-116)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 2.99, "unit": "MtCO2e", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 1 emissions | 3.39 | 2.99", "note": "ESRS E1-6 table T32 'Evonik Carbon Footprint'. 57% of Scope 1 is under regulated emission trading schemes." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 3.39, "unit": "MtCO2e", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 1 emissions | 3.39 | 2.99", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1.36, "unit": "MtCO2e", "scope2Method": "market", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 2 emissions | 1.52 | 1.36", "note": "Sum of purchased electricity (market-based) 0.54 and purchased steam (market-based) 0.82; both components are labelled market-based." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1.52, "unit": "MtCO2e", "scope2Method": "market", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 2 emissions | 1.52 | 1.36", "note": "Prior-year figure as printed in the 2025 report; the report states prior-year figures were restated (Marl power-plant electricity had been double counted)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1.61, "unit": "MtCO2e", "scope2Method": "location", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 2 emissions, location-based (2025): 1.61 million metric tons of CO2eq", "note": "Footnote c to table T32." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 1.87, "unit": "MtCO2e", "scope2Method": "location", "page": "p.115 (PDF p.41)", "reportedWording": "(2024: 1.87 million metric tons of CO2eq)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 19.5, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 3 emissions | 21.6 | 19.5", "note": "Categories 1-9, 11 and 12; categories 10, 13, 14 and 15 not reported (footnote f). Partly calculated with the fast-close approach (footnote e). Scope 3 inventory covers companies under Evonik's operational control (PDF p.43)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 21.6, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Total Scope 3 emissions | 21.6 | 19.5", "note": "Prior-year figure retained as reported the previous year (fast-close method, footnote b)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 10.6, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 1: Purchased chemical raw materials, packaging materials, and indirect goods and services | 11.8 | 10.6" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 2: Capital goods | 0.3 | 0.3" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 1.6, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 3: Energy-related activities (not included in Scope 1 and 2) | 1.7 | 1.6" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 0.8, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 4: Upstream transportation and distribution | 0.9 | 0.8" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 5: Disposal and recycling of waste | 0.3 | 0.2" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 3.4, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 11: Use of sold products (direct emissions only) | 3.7 | 3.4", "note": "Direct use-phase emissions only." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 2.5, "unit": "MtCO2e", "consolidation": "operational_control", "page": "p.115 (PDF p.41)", "reportedWording": "Category 12: Disposal and recycling of products | 2.9 | 2.5" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 17780, "unit": "GWh", "page": "p.121 (PDF p.47)", "reportedWording": "Total gross energy consumption | 19,090 | 17,780", "note": "ESRS E1-5 table T35. Fossil 93%, nuclear 0.2%, renewable 7.3% of total. Net electricity/steam consumption after sales to third parties was 10,624 GWh (T34, PDF p.46)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 19090, "unit": "GWh", "page": "p.121 (PDF p.47)", "reportedWording": "Total gross energy consumption | 19,090 | 17,780", "note": "Prior-year figure restated in the 2025 report (Marl electricity double count removed)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "p.120-121 (PDF pp.46-47)", "note": "No share of renewable electricity in total electricity consumption is printed. The report gives 48% green electricity in externally purchased or acquired electricity (T36, PDF p.47) and a 7.3% renewable share of total energy (T35). Evonik self-generates much of its electricity from gas and also sells electricity, so no share of total electricity is derived. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 427, "unit": "million m3", "page": "p.125 (PDF p.51)", "reportedWording": "Total water withdrawal | 430 | 427", "note": "ESRS E3-4 table T37. Includes 206 million m3 sea water; total freshwater 221 million m3." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 430, "unit": "million m3", "page": "p.125 (PDF p.51)", "reportedWording": "Total water withdrawal | 430 | 427" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 9, "unit": "million m3", "page": "p.125 (PDF p.51)", "reportedWording": "Water consumption | 18 | 9", "note": "Difference between withdrawal and return of water, mainly evaporation losses; includes water in products (footnote b)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 18, "unit": "million m3", "page": "p.125 (PDF p.51)", "reportedWording": "Water consumption | 18 | 9", "note": "Prior-year figure restated: water in products newly allocated to water consumption (footnote b)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 318, "unit": "kt", "page": "p.134 (PDF p.60)", "reportedWording": "The waste volume in the reporting year totaled 318 thousand", "note": "Total waste volume (all streams, including building and demolition rubble). Production waste only (gate-to-gate, table T41) was 272 thousand metric tons, of which 160 recovered (71 non-hazardous + 89 hazardous)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 366, "unit": "kt", "page": "p.134 (PDF p.60)", "reportedWording": "metric tons (2024: 366 thousand metric tons)" }
+  ],
+  "targets": [
+    { "id": "evonik-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and Scope 2 emissions by 25 percent between 2021 and 2030.", "scopes": ["1", "2"], "baseline": { "year": 2021, "value": 6.3, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 4.73, "unit": "MtCO2e" }, "latest": { "year": 2025, "value": 4.35, "unit": "MtCO2e" }, "validation": "sbti_validated", "source": "evonik-sr-2025", "page": "p.111 (PDF p.37); progress T33 p.116 (PDF p.42)", "note": "The report states the targets submitted by Evonik were validated by the SBTi in 2023. 2025 is -31% versus base year." },
+    { "id": "evonik-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 emissions by 11 percent between 2021 and 2030 (all upstream categories plus downstream transportation and distribution, as defined in the SBTi target).", "scopes": ["3"], "baseline": { "year": 2021, "value": 15.8, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 14.1, "unit": "MtCO2e" }, "latest": { "year": 2025, "value": 13.1, "unit": "MtCO2e" }, "validation": "sbti_validated", "source": "evonik-sr-2025", "page": "p.111 (PDF p.37); progress T33 p.116 (PDF p.42)", "note": "Exact target 11.07 percent. Target boundary is narrower than the total Scope 3 inventory (19.5 Mt in 2025). 2025 is -17% versus base year." },
+    { "id": "evonik-2050-climate-neutrality", "category": "emissions", "type": "net_zero", "description": "Transition to climate neutrality by 2050 (transition plan under ESRS E1-1).", "target": { "year": 2050 }, "validation": "not_stated", "source": "evonik-sr-2025", "page": "p.114 (PDF p.40)", "note": "Described as long-term pathways to climate neutrality by 2050; no quantified scopes or interim values beyond the 2030 targets." },
+    { "id": "evonik-2030-green-electricity", "category": "energy", "type": "increase_to", "description": "Switch externally purchased or acquired electricity to 100 percent green electricity by 2030.", "target": { "year": 2030, "value": 100, "unit": "% of externally purchased electricity" }, "latest": { "year": 2025, "value": 48, "unit": "% of externally purchased electricity" }, "validation": "not_stated", "source": "evonik-sr-2025", "page": "p.121 (PDF p.47)" },
+    { "id": "evonik-2030-energy-savings", "category": "energy", "type": "absolute", "description": "Overall savings of 1,200 GWh of energy from implemented energy efficiency projects in the period to 2030 (base year 2021).", "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 1200, "unit": "GWh saved" }, "latest": { "year": 2025, "value": 866, "unit": "GWh saved" }, "validation": "not_stated", "source": "evonik-sr-2025", "page": "p.121 (PDF p.47)", "note": "2025 figure is preliminary." },
+    { "id": "evonik-2030-freshwater", "category": "water", "type": "intensity", "description": "Reduce specific freshwater withdrawal relative to production volume by 3 percent between 2021 and 2030.", "baseline": { "year": 2021, "value": 26.8, "unit": "m3/t production" }, "target": { "year": 2030, "value": 26, "unit": "m3/t production" }, "latest": { "year": 2025, "value": 36.7, "unit": "m3/t production" }, "validation": "not_stated", "source": "evonik-sr-2025", "page": "p.125 (PDF p.51)", "note": "2025 is +37% versus base year (off track)." },
+    { "id": "evonik-2030-production-waste", "category": "waste", "type": "intensity", "description": "Reduce specific production waste volume relative to production volume by 10 percent between 2021 and 2030.", "baseline": { "year": 2021, "value": 0.036, "unit": "t waste/t production" }, "target": { "year": 2030, "value": 0.032, "unit": "t waste/t production" }, "latest": { "year": 2025, "value": 0.045, "unit": "t waste/t production" }, "validation": "not_stated", "source": "evonik-sr-2025", "page": "p.134 (PDF p.60)", "note": "2025 is +25% versus base year (off track)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Second sustainability report in compliance with ESRS; corresponds to the combined non-financial statement.", "source": "evonik-sr-2025", "page": "PDF p.3" },
+    { "name": "GRI", "detail": "GRI index published on the website.", "source": "evonik-sr-2025", "page": "PDF p.4" },
+    { "name": "SASB", "detail": "SASB index published on the website.", "source": "evonik-sr-2025", "page": "PDF p.4" },
+    { "name": "TCFD", "detail": "Long-term risk analysis based on TCFD frameworks.", "source": "evonik-sr-2025", "page": "PDF p.23" },
+    { "name": "TNFD", "detail": "Long-term risk analysis based on TNFD; LEAP approach planned for water and biodiversity.", "source": "evonik-sr-2025", "page": "PDF p.23" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Only the green share of externally purchased or acquired electricity (48%, 2024: 45%) and the renewable share of total energy (7.3%) are printed. No renewable share of total electricity consumption; the electricity/steam table mixes self-generation, purchases and sales, so no share is derived.", "source": "evonik-sr-2025", "page": "PDF pp.46-47" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "kind": "ambiguous", "description": "Categories 6 (business travel), 7 (employee commuting), 8 (upstream leased assets) and 9 (downstream transportation to direct customers) are reported together as 0.1 million metric tons CO2eq, so they cannot be separated.", "source": "evonik-sr-2025", "page": "PDF p.41" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "No diversion rate is printed. Recovery/disposal split is given only for production waste (160 of 272 thousand metric tons recovered), not for the 318 thousand metric tons total.", "source": "evonik-sr-2025", "page": "PDF p.60" }
+  ],
+  "comparabilityNotes": ["GHG figures are in million metric tons CO2eq rounded to two (Scope 1/2) or one (Scope 3) decimal places.", "Scope 3 total covers categories 1-9, 11 and 12 and is partly based on fast-close extrapolation; category 11 covers direct use-phase emissions only. Biogenic removals are reported separately and not netted.", "Scope 1 and 2 consolidation approach is not stated explicitly; the sustainability reporting scope equals the IFRS consolidated group (PDF p.4). The Scope 3 inventory covers companies under operational control (PDF p.43).", "2024 Scope 2 and energy figures were restated in the 2025 report to remove double counting of Marl power-plant electricity.", "Total water withdrawal includes about 206 million m3 of sea water (2025)."]
+}

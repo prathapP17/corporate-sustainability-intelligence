@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "hyundai",
+    "name": "Hyundai Motor",
+    "legalName": "Hyundai Motor Company",
+    "listings": [
+      { "exchange": "KRX", "ticker": "005380" }
+    ],
+    "hq": {
+      "city": "Seoul",
+      "country": "South Korea",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2026 Sustainability Report covers 1 January to 31 December 2025 (PDF p.162), stored as 2025."
+    },
+    "website": "https://www.hyundai.com/worldwide/en",
+    "sustainabilityPage": "https://www.hyundai.com/worldwide/en/company/ir/esg/esg-strategy"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2026 Sustainability Report (FY2025, published June 2026): climate metrics PDF p.38, Facts & Figures environmental tables PDF pp.136-139, electrified sales PDF p.8, targets PDF pp.20 and 40-41, assurance statements PDF pp.155-160. Headquarters address from PDF p.162; the report states a Korea Exchange (KRX) listing (PDF p.5) but does not print the stock code, and the code 005380 was not shown on Hyundai's IR stock-information page either (needs a human check against an official page).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "hyundai-sr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "DNV Business Assurance Korea",
+      "scope": "Report-level AA1000AS Type 2 limited assurance; GRI 302-1/302-3, 305-1~4 assured and 303-5, 306-1~5 reviewed (PDF p.155)"
+    }
+  },
+  "sources": [
+    { "id": "hyundai-sr-2026", "organisation": "Hyundai Motor Company", "title": "2026 Sustainability Report (Road to Sustainability)", "type": "sustainability_report", "url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/investor-relations/esg/esg-strategy/hmc-2026-sustainability-report-en.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page (e.g. printed 038 = PDF p.38). Units printed as 'tCO2-eq', 'MWh' and 'Ton' (water and waste); numbers use comma thousands separators. Citations use PDF pages." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "hyundai-sr-2026", "assurance": { "level": "limited", "provider": "DNV Business Assurance Korea; LRQA", "scope": "DNV AA1000AS Type 2 limited assurance of the report (PDF p.155); DNV reasonable-level GHG-ETS verification of domestic Scope 1-2 (PDF p.157); LRQA limited assurance (ISAE 3000/3410) of overseas Scope 1-2, overseas energy and global Scope 3 (PDF pp.159-160)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 720642, "unit": "tCO2e", "page": "PDF p.38", "trendBreak": true, "assurance": { "level": "limited", "provider": "LRQA; DNV Business Assurance Korea", "scope": "LRQA limited (overseas sites); DNV reasonable GHG-ETS verification (domestic sites) (PDF pp.157-160)" }, "reportedWording": "Scope 1 | 729,974 | 720,642", "note": "Five additional overseas subsidiaries (including HMGICS) were added to the 2025 boundary (footnote 2)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 729974, "unit": "tCO2e", "page": "PDF p.38", "note": "Recalculated as the SBTi base year (2024); differs from the previous report (footnote 1)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1190442, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.38", "trendBreak": true, "assurance": { "level": "limited", "provider": "LRQA; DNV Business Assurance Korea", "scope": "LRQA limited (overseas sites); DNV reasonable GHG-ETS verification (domestic sites) (PDF pp.157-160)" }, "reportedWording": "Scope 2 (Market-based) | 1,468,432 | 1,190,442", "note": "Five additional overseas subsidiaries added to the 2025 boundary. For Korean sites the market-based figure uses the GHG-ETS factor because no residual mix factor is published (PDF p.157)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1468432, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.38", "note": "Recalculated 2024 base-year figure." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1858897, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.38", "trendBreak": true, "assurance": { "level": "limited", "provider": "LRQA; DNV Business Assurance Korea", "scope": "LRQA limited (overseas sites); DNV reasonable GHG-ETS verification (domestic sites) (PDF pp.157-160)" }, "reportedWording": "Scope 2 (Location-based) | 1,786,324 | 1,858,897", "note": "Five additional overseas subsidiaries added to the 2025 boundary." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 1786324, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.38", "note": "Recalculated 2024 base-year figure." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 199704253, "unit": "tCO2e", "page": "PDF p.38", "assurance": { "level": "limited", "provider": "LRQA", "scope": "Global Scope 3, ISAE 3000/3410 (PDF pp.159-160)" }, "reportedWording": "Scope 3 | 203,863,854 199,704,253", "note": "Category 11 is well-to-wheel. Category 9 not calculated from 2025; categories 2, 7 and 14 changed significantly due to method and data changes (footnote 3)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 203863854, "unit": "tCO2e", "page": "PDF p.38", "note": "Recalculated 2024 base-year figure; includes Category 9 (568,043 t), which is not calculated for 2025." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 30976380, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 1 | Purchased goods and services | 28,974,971 | 30,976,380" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 2013738, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 2 | Capital goods | 373,758 | 2,013,738" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 639111, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 3 | Fuel- and energy-related activities | 407,693 | 639,111" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 2345209, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 4 | Upstream transportation and distribution | 2,858,226 | 2,345,209" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 231554, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 5 | Waste generated in operations | 526,117 | 231,554" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 118532, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 6 | Business trip | 62,247 | 118,532" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 2316276, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 7 | Employee commuting | 133,115 | 2,316,276" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.38; PDF p.40", "note": "Shown as '-'; leased assets operated by Hyundai are already in Scope 1 and 2, so the category is excluded (PDF p.40)." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF p.38; PDF p.40", "note": "Shown as '-'; 'emissions for this category have not been calculated since 2025' due to data limitations (PDF p.40)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 9470, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 10 | Processing of sold products | 6,377 | 9,470" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 157799559, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 11 | Use of sold products (Well-to-Wheel) | 165,447,364 157,799,559" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1711368, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 12 | End-of-life treatment of sold products | 1,847,207 | 1,711,368" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 11546, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 13 | Leased assets | 15,551 | 11,546" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 25376, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 14 | Franchises | 106,794 | 25,376" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 1506134, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Category 15 | Investments | 2,536,391 | 1,506,134" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 7666194, "unit": "MWh", "page": "PDF p.136", "trendBreak": true, "reportedWording": "Total | MWh | 7,352,542 | 7,666,194", "note": "Climate-change section boundary (GHG boundary). Five additional overseas subsidiaries added in 2025 (footnote 2)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 7352542, "unit": "MWh", "page": "PDF p.136", "note": "Recalculated to the 2024 SBTi base-year boundary (footnote 1)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 35, "unit": "%", "page": "PDF p.20", "reportedWording": "Achieved a 35% renewable electricity transition rate across global", "note": "88% at overseas business sites. Consistent with the energy table (PDF p.136): renewable electricity 1,399,122 MWh ÷ (1,399,122 + 2,548,848 non-renewable) = 35.4%." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 20603304, "unit": "tonnes", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.138", "assurance": { "level": "not_stated", "scope": "GRI 303-3 is not among the disclosures named in the assurance statement (PDF p.155)" }, "reportedWording": "Total | Ton | 20,910,931 | 20,450,611 | 20,603,304" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 20450611, "unit": "tonnes", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.138", "assurance": { "level": "not_stated" }, "note": "Restated by some sites (footnote 3)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 10243259, "unit": "tonnes", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.138", "reportedWording": "Water consumption | Ton | 11,223,441 | 11,382,647 | 10,243,259", "note": "Withdrawal minus discharge (footnote 5)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 11382647, "unit": "tonnes", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.138" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 927556, "unit": "t", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.137", "reportedWording": "Total | Ton | 1,026,599 | 910,206 | 927,556", "note": "General 534,532 + hazardous 47,237 + construction 345,787 t." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 910206, "unit": "t", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.137" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 91.1, "unit": "%", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.137", "reportedWording": "Waste diversion rate | % | 93.6 | 91.7 | 91.1", "note": "Diversion includes recycling/reuse and other recovery, including incineration with energy recovery." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 91.7, "unit": "%", "coverage": "All domestic business sites and 14 overseas manufacturing subsidiaries", "page": "PDF p.137" },
+    { "metric": "au_bev_sales", "year": 2025, "state": "disclosed", "value": 275669, "unit": "units", "page": "PDF p.20", "reportedWording": "Number of EVs sold in 2025: 275,669", "note": "Battery EVs, wholesale basis (PDF p.8); FCEVs (7,126) are counted separately." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "disclosed", "value": 961812, "unit": "units", "page": "PDF p.8", "reportedWording": "275,669 | 679,017 | 7,126 ... 961,812", "note": "EV 275,669 + HEV/PHEV 679,017 + FCEV 7,126 units, wholesale basis. SASB index (PDF p.153) gives 962 thousand; EV 28.7% of electrified sales." }
+  ],
+  "targets": [
+    { "id": "hyundai-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions from business site operations by approximately 42% by 2030 vs 2024.", "scopes": ["1", "2"], "baseline": { "year": 2024, "value": 2198406, "unit": "tCO2e" }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1911084, "unit": "tCO2e" }, "validation": "sbti_validated", "source": "hyundai-sr-2026", "page": "PDF p.40; baseline/latest PDF p.38", "note": "Report says the target is aligned with 1.5°C and approved by the SBTi. Baseline and latest are the printed Scope 1 + 2 (market-based) sums." },
+    { "id": "hyundai-cat11-2035", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 Category 11 (use of sold products, well-to-wheel) emissions by 63% by 2035 vs 2024.", "scopes": ["3"], "baseline": { "year": 2024 }, "target": { "year": 2035, "value": 63, "unit": "% reduction" }, "validation": "sbti_validated", "source": "hyundai-sr-2026", "page": "PDF p.40", "note": "Report says 'this target has been validated by the SBTi'. It does not state whether the target is absolute or intensity-based; recorded as worded ('reduce ... emissions by 63%')." },
+    { "id": "hyundai-net-zero-2045", "category": "emissions", "type": "net_zero", "description": "Carbon neutrality across the entire vehicle value chain by 2045 (2045 Net Zero), offsetting residual emissions.", "scopes": ["1", "2", "3"], "target": { "year": 2045 }, "validation": "self_declared", "source": "hyundai-sr-2026", "page": "PDF p.40" },
+    { "id": "hyundai-re100-2045", "category": "energy", "type": "increase_to", "description": "Transition 100% of electricity used across all global business sites to renewable energy by 2045 (RE100); all overseas sites by 2027.", "target": { "year": 2045, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 35, "unit": "% renewable electricity" }, "validation": "self_declared", "source": "hyundai-sr-2026", "page": "PDF p.20" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "hyundai-sr-2026", "page": "PDF p.162" },
+    { "name": "TCFD", "source": "hyundai-sr-2026", "page": "PDF p.162" },
+    { "name": "SASB", "source": "hyundai-sr-2026", "page": "PDF p.162" }
+  ],
+  "dataGaps": [
+    { "kind": "boundary_mismatch", "description": "GHG and energy use the consolidated operational-control boundary (expanded by five overseas subsidiaries in 2025), while water and waste cover all domestic sites and 14 overseas manufacturing subsidiaries only (PDF p.136 footnote *).", "source": "hyundai-sr-2026", "page": "PDF p.136" },
+    { "metric": "au_electrified_sales", "year": 2024, "kind": "missing", "description": "Prior-year electrified and EV sales appear only as unlabelled chart values on PDF p.27; not recorded.", "source": "hyundai-sr-2026", "page": "PDF p.27" },
+    { "kind": "ambiguous", "description": "The report states a Korea Exchange listing but does not print the stock code; ticker 005380 needs confirming on an official page.", "source": "hyundai-sr-2026", "page": "PDF p.5" }
+  ],
+  "comparabilityNotes": ["2024 GHG and energy figures were recalculated to the 2024 SBTi base year and differ from the 2025 report; 2025 adds five overseas subsidiaries.", "Scope 3 Category 11 is calculated well-to-wheel (previously tank-to-wheel); Category 9 is no longer calculated from 2025.", "Water and waste cover domestic sites and 14 overseas manufacturing subsidiaries only; water is reported in tonnes."]
+}

@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "prysmian",
+    "name": "Prysmian",
+    "legalName": "Prysmian S.p.A.",
+    "listings": [
+      { "exchange": "Milan Stock Exchange (Borsa Italiana)", "ticker": "PRY" }
+    ],
+    "hq": {
+      "city": "Milan",
+      "country": "Italy",
+      "lat": 45.46,
+      "lon": 9.19
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Equipment (energy and telecom cables and systems)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The sustainability statement covers 'the year ended 31 December 2025' (assurance report, PDF p.325)."
+    },
+    "website": "https://www.prysmian.com",
+    "sustainabilityPage": "https://www.prysmian.com/en/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ESRS Consolidated Sustainability Statement in the Integrated Annual Report 2025: reporting scope PDF p.18, climate targets pp.76-77 and p.97, energy table p.98, GHG table p.100, water table p.121, waste table p.152, methodological note and reasonable-assurance indicator table pp.286-293, PwC limited assurance report p.325.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "prysmian-iar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers SpA",
+      "scope": "Consolidated sustainability statement 2025 (SSAE Italia limited assurance)"
+    }
+  },
+  "sources": [
+    { "id": "prysmian-iar-2025", "organisation": "Prysmian S.p.A.", "title": "Integrated Annual Report 2025 (including the Consolidated Sustainability Statement)", "type": "integrated_report", "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/PRYSMIAN_2025%20-INTEGRATED%20ANNUAL%20REPORT_0.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "620-page PDF; printed page numbers are about 10 lower than PDF pages (e.g. printed 90 = PDF p.100), so citations use PDF pages. Numbers use comma thousands separators; the waste table prints percentages with decimal commas ('43,42%'). The same file is also linked as .../documents/investors/PRYSMIAN_2025%20-INTEGRATED%20ANNUAL%20REPORT.pdf (identical size)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "integrated_report", "source": "prysmian-iar-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers SpA", "scope": "Limited assurance of the 2025 consolidated sustainability statement (SSAE Italia, PDF p.325). Reasonable assurance (ISAE 3000 Revised) on selected indicators: Scope 1, location- and market-based Scope 2, total Scope 3, recycled content in PE jackets and copper, sustainability-linked revenues and two workforce KPIs (PDF p.18, p.286)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 263302, "unit": "tCO2e", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA", "scope": "ISAE 3000 Revised (PDF p.286)" }, "reportedWording": "Absolute value (tCO₂e) | 263,302 | 227,215 | +16%", "trendBreak": true, "note": "Row under 'Scope 1 GHG Emissions'. 2025 includes Encore Wire for 12 months; 2024 only for 6 months (PDF p.99-101). Excludes Channell (acquired June 2025, PDF p.18)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 227215, "unit": "tCO2e", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA" }, "reportedWording": "Absolute value (tCO₂e) | 263,302 | 227,215", "note": "Prior-year column as reported in the 2024 report (Encore Wire included for 6 months only)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 360085, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA", "scope": "ISAE 3000 Revised (PDF p.286)" }, "reportedWording": "Scope 2 GHG emissions – market-based | Absolute value (tCO₂e) | 360,085 | 393,573 | -9%", "trendBreak": true, "note": "2025 includes Encore Wire for 12 months; 2024 only for 6 months." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 393573, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA" }, "reportedWording": "Absolute value (tCO₂e) | 360,085 | 393,573", "note": "Prior-year column (Encore Wire 6 months)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 442173, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA", "scope": "ISAE 3000 Revised (PDF p.286)" }, "reportedWording": "Scope 2 GHG emissions – location-based | Absolute value (tCO₂e) | 442,173 | 474,155 | -7%", "trendBreak": true, "note": "2025 includes Encore Wire for 12 months; 2024 only for 6 months." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 474155, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA" }, "reportedWording": "Absolute value (tCO₂e) | 442,173 | 474,155", "note": "Prior-year column (Encore Wire 6 months)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 100355816, "unit": "tCO2e", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA", "scope": "ISAE 3000 Revised (PDF p.286)" }, "reportedWording": "GHG Emissions Scope 3 | Absolute total value (tCO₂e) | 100,355,816 111,344,092 | -10%", "trendBreak": true, "note": "Category 11 (86% of the total) now excludes the well-to-tank emission factor (at SBTi request) and uses updated IEA STEPS grid factors; the 2024 figure was not restated (PDF p.101)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 111344092, "unit": "tCO2e", "page": "PDF p.100", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers SpA" }, "reportedWording": "Absolute total value (tCO₂e) | 100,355,816 111,344,092", "note": "Prior-year column as reported in 2024, under the earlier category 11 method (with well-to-tank factor)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 13009868, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "1. Purchased goods and services | 13,009,868 | 11,747,429" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 479853, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "2. Capital goods | 479,853 | 324,258" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 207031, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "3. Fuel- and energy-related activities (not included in Scope 1 or Scope 2) | 207,031" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 515515, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "4. Upstream transportation and distribution | 515,515 | 443,212" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 26616, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "5. Waste generated in operations | 26,616 | 19,692" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 30107, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "6. Business travel | 30,107 | 23,102" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 55434, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "7. Employee commuting | 55,434 | 52,508" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 1345, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "8. Upstream leased assets | 1,345 | 660" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 17282, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "9. Downstream transportation and distribution | 17,282 | 23,703" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.293", "note": "Excluded as not relevant: Prysmian sells finished products, not intermediate products for further processing (methodological note, PDF p.293)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 85983219, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "11. Use of sold products | 85,983,219 98,350,097 | -13%", "trendBreak": true, "note": "Method changed in 2025: well-to-tank emission factor removed and IEA STEPS outlook updated (PDF p.101)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 11638, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "12. End of life treatment of sold products | 11,638 | 46,847" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.293", "note": "Excluded: Prysmian does not lease assets to third parties (PDF p.293)." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.293", "note": "Excluded: Prysmian has no franchises (PDF p.293)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 17909, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "15. Investments | 17,909 | 112,960" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 2927743, "unit": "MWh", "page": "PDF p.98", "reportedWording": "37. Total energy consumption | 2,927,743 | 2,769,382", "trendBreak": true, "note": "2025 includes Encore Wire for 12 months; 2024 only for 6 months (PDF p.99)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 2769382, "unit": "MWh", "page": "PDF p.98", "reportedWording": "37. Total energy consumption | 2,927,743 | 2,769,382", "note": "Prior-year column as reported in 2024 (Encore Wire 6 months)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.98; p.290", "note": "No percentage of renewable electricity is printed. The energy table gives renewable sources as 20.52% of total energy, and combines purchased electricity with heat, steam and cooling (renewable 561,294 MWh), so an electricity-only share cannot be derived. The methodological note says EACs/GOs cover about 37.2% of purchased 'electricity/thermal energy' (PDF p.290), a basis that mixes heat and may include nuclear EECS certificates. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 6587710, "unit": "m3", "page": "PDF p.121", "reportedWording": "28. (a) Total water consumption | 6,587,710 | 6,705,486", "note": "Printed as 'Total water consumption'; Prysmian states that the total amount abstracted is deemed equivalent to the total amount consumed (footnote 38, PDF p.121), so the same figure is the withdrawal. Warren & Brown and Channell data are estimated off-system (PDF p.121)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 6705486, "unit": "m3", "page": "PDF p.121", "reportedWording": "28. (a) Total water consumption | 6,587,710 | 6,705,486", "note": "Prior-year column; consumption deemed equal to abstraction (footnote 38)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 6587710, "unit": "m3", "page": "PDF p.121", "reportedWording": "28. (a) Total water consumption | 6,587,710 | 6,705,486", "note": "Of which 1,440,976 m3 in areas at water risk; 4,200,061 m3 recycled and reused water." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 6705486, "unit": "m3", "page": "PDF p.121", "reportedWording": "28. (a) Total water consumption | 6,587,710 | 6,705,486", "note": "Prior-year column." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 262976677, "unit": "kg", "page": "PDF p.152", "reportedWording": "37. (a) Total waste | 262,976,677 | 241,347,065" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 241347065, "unit": "kg", "page": "PDF p.152", "reportedWording": "37. (a) Total waste | 262,976,677 | 241,347,065", "note": "Prior-year column." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 56.58, "unit": "%", "status": "derived", "page": "PDF p.152", "note": "Derived: waste diverted from disposal 148,785,040 kg / total waste 262,976,677 kg. Equals 100% minus the printed 'Percentage of non-recycled waste' 43.42%." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 71.06, "unit": "%", "status": "derived", "page": "PDF p.152", "note": "Derived: diverted from disposal 171,490,574 kg / total waste 241,347,065 kg (printed non-recycled share 28.94%)." }
+  ],
+  "targets": [
+    { "id": "prysmian-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 (market-based) GHG emissions by 60% by 2030 versus 2019 (2025 interim target 40%).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 1042799, "unit": "tCO2e" }, "target": { "year": 2030, "value": 60, "unit": "% reduction" }, "latest": { "year": 2025, "value": 40.2, "unit": "% reduction" }, "validation": "sbti_validated", "source": "prysmian-iar-2025", "page": "PDF p.76; p.97", "note": "Report describes 'SBTi-approved decarbonization targets' (PDF p.76). 2019 baseline restated in March 2025 to include Encore Wire for 12 months and remove the WTT factor (PDF p.97)." },
+    { "id": "prysmian-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 GHG emissions by 65% by 2030 versus 2019.", "scopes": ["3"], "baseline": { "year": 2019, "value": 249020674, "unit": "tCO2e" }, "target": { "year": 2030, "value": 65, "unit": "% reduction" }, "latest": { "year": 2025, "value": 59.7, "unit": "% reduction" }, "validation": "sbti_validated", "source": "prysmian-iar-2025", "page": "PDF p.76; p.97", "note": "Raised from the previous 28% reduction target (PDF p.97)." },
+    { "id": "prysmian-2035-long-term", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1, 2 and 3 emissions by 90% by 2035 versus 2019 and maintain the reduction through 2050.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019 }, "target": { "year": 2035, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "prysmian-iar-2025", "page": "PDF p.76-77; p.97" },
+    { "id": "prysmian-2035-net-zero", "category": "emissions", "type": "net_zero", "description": "Net Zero greenhouse gas emissions throughout the value chain by 2035 (brought forward from 2050).", "scopes": ["1", "2", "3"], "baseline": { "year": 2019 }, "target": { "year": 2035 }, "validation": "sbti_validated", "source": "prysmian-iar-2025", "page": "PDF p.76-77; p.97", "note": "Report says the pathway is based on intermediate and long-term targets validated by the SBTi (PDF p.76)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Consolidated Sustainability Statement prepared in accordance with the CSRD and ESRS.", "source": "prysmian-iar-2025", "page": "PDF p.286" },
+    { "name": "TCFD", "detail": "Climate-related opportunities classified using the TCFD framework.", "source": "prysmian-iar-2025", "page": "PDF p.84" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable electricity percentage is reported. Purchased renewable electricity is combined with heat, steam and cooling in the energy table, and the 37.2% EAC/GO coverage refers to 'electricity/thermal energy' and may include nuclear certificates.", "source": "prysmian-iar-2025", "page": "PDF p.98; p.290" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "ambiguous", "description": "Only 'Total water consumption' is printed; the withdrawal value is taken from it because the report states abstraction is deemed equal to consumption. A human may want to confirm this treatment.", "source": "prysmian-iar-2025", "page": "PDF p.121" },
+    { "kind": "boundary_mismatch", "description": "2025 figures include Encore Wire for 12 months, while the 2024 comparatives (as reported last year) include it for 6 months only; Channell (acquired June 2025) is excluded from all 2025 environmental data.", "source": "prysmian-iar-2025", "page": "PDF p.18; p.100" },
+    { "kind": "other", "description": "GHG consolidation approach (operational/financial control) is not stated; the statement covers companies consolidated line by line, and Scope 1 is described as sources 'owned or controlled by the Group'.", "source": "prysmian-iar-2025", "page": "PDF p.18; p.288" },
+    { "kind": "other", "description": "The ticker is not printed in the report or on the investor page; 'PRY' comes from Prysmian's own 2017 buy-back notice ('PRY.MI'). The report says only that Prysmian is listed on the Italian Stock Exchange and in the FTSE MIB (PDF p.22; notes)." }
+  ],
+  "comparabilityNotes": ["2025 includes Encore Wire for the full year versus 6 months in the 2024 comparatives; 2024 values are as previously reported, not restated.", "Scope 3 category 11 (use of sold products, about 86% of Scope 3) changed method in 2025 (well-to-tank factor removed, updated IEA STEPS grid outlook), so the 2025 Scope 3 is not comparable with the 2024 figure.", "Scope 1, Scope 2 (both methods) and total Scope 3 have reasonable assurance (ISAE 3000 Revised); other indicators have limited assurance.", "Channell (acquired June 2025) is excluded from 2025 environmental data."]
+}

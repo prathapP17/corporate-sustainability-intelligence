@@ -25,8 +25,8 @@
   },
   {
     "id": "energy_conglomerates",
-    "name": "Energy & conglomerates",
-    "description": "Oil refining & petrochemicals with diversified consumer and telecom businesses.",
+    "name": "Energy & chemicals",
+    "description": "Oil refining & marketing, petrochemicals and chemicals companies.",
     "sasbIndustries": ["Oil & Gas – Refining & Marketing (EM-RM)", "Chemicals (RT-CH)"]
   }
 ]

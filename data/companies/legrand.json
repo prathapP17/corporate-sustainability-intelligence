@@ -1,0 +1,105 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "legrand",
+    "name": "Legrand",
+    "legalName": "Legrand SA",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "LR" }
+    ],
+    "hq": {
+      "city": "Limoges",
+      "country": "France",
+      "lat": 45.83,
+      "lon": 1.26
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Equipment (electrical and digital building infrastructure, datacenter power and cooling)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The sustainability report covers 'the financial year ended 31 December 2025' (Statutory Auditors' report, PDF p.238)."
+    },
+    "website": "https://www.legrand.com/en",
+    "sustainabilityPage": "https://www.legrand.com/en/our-commitments/csr-performance"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2025 Universal Registration Document (English): ESRS sustainability report section 4.1 - climate targets PDF pp.130-131, energy table PDF p.137, renewable electricity PDF pp.138-139, GHG table PDF pp.144-145; section 4.2 'Other CSR information' environmental indicators table PDF p.244 (water, waste); statutory auditors' limited assurance report PDF pp.238-241; cross-reference tables PDF pp.256-257. Company name, Limoges registered office and Euronext Paris listing from PDF pp.18 and 426; the ticker 'LR' is not printed in the URD (Euronext Paris mnemonic).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "legrand-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers Audit and Forvis Mazars & Associés",
+      "scope": "Certification of the sustainability information in chapter 4.1 'Sustainability report' (ESRS) for 2025"
+    }
+  },
+  "sources": [
+    { "id": "legrand-urd-2025", "organisation": "Legrand", "title": "2025 Universal Registration Document (English translation), including the 2025 Sustainability report (ESRS)", "type": "annual_report", "url": "https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/autre/DUE/Legrand_URD_2025_ENGLISH_1782480263.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page = printed page + 2 (printed p.142 is PDF p.144). Comma thousands separators, full stop decimals. Some table rows in the text layer have the year columns joined without separators; column positions on PDF p.244 were checked from the PDF text coordinates (two-value rows sit under the 2024 and 2025 columns)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "legrand-urd-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers Audit and Forvis Mazars & Associés", "scope": "Limited assurance (certification of sustainability information, H2A guidelines) of chapter 4.1 'Sustainability report' and the EU Taxonomy disclosures (PDF pp.238-241). Section 4.2 'Other CSR information' (water and waste indicators) lies outside that chapter." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 45072, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross Scope 1 GHG emissions | 57,266 | 45,349 | 45,072", "note": "Columns: 2022 base year, 2024, 2025. Scope is financial consolidation excluding acquisitions of less than 2 years (unless material), which the report says is equivalent to the Group's operational control." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 45349, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross Scope 1 GHG emissions | 57,266 | 45,349 | 45,072", "note": "2024 column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 7759, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross market-based Scope 2 GHG emission | 63,881 | 19,632 | 7,759" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 19632, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross market-based Scope 2 GHG emission | 63,881 | 19,632 | 7,759" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 77142, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross location-based Scope 2 GHG emission | 95,803 | 86,199 | 77,142" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 86199, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross location-based Scope 2 GHG emission | 95,803 | 86,199 | 77,142" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 10501475, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.143 (PDF p.145)", "reportedWording": "Total gross Scope 3 GHG emissions | 8,500,796 9,318,460 10,501,475", "note": "Categories 8, 10, 13, 14 and 15 are stated as not applicable. Categories 1 and 11 together are 10,001,724 tCO2e (95%)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 9318460, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.143 (PDF p.145)", "reportedWording": "Total gross Scope 3 GHG emissions | 8,500,796 9,318,460 10,501,475", "note": "Restated in the 2025 report from 9,333,646 tCO2e (URD 2024) after methodological improvements to category 9 (footnote 1, PDF p.145)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2183183, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Gross Scope 3 GHG emissions | Category 1 Purchased | 2,396,434 2,132,682 2,183,183" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 135371, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 2 Capital Goods | 109,594 | 122,826 | 135,371" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 19260, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 3 Fuel- and | 25,708 | 21,859 | 19,260" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 119336, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 4 Upstream | 133,793 | 117,671 | 119,336" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 2800, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 5 Waste | 4,942 | 4,780 | 2,800" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 38846, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 6 Business travel | 40,238 | 40,418 | 38,846" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 35981, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 7 Employee | 40,979 | 35,705 | 35,981" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 93695, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 9 Downstream | 99,277 | 85,222 | 93,695", "note": "2022 and 2024 values restated for methodological improvements (PDF pp.145-146)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 7818541, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 11 Use of sold | 5,604,498 6,709,137 7,818,541", "note": "Calculated from a representative product base covering 12.4% of sales of products that consume and dissipate electricity (PDF p.146)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 54462, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.142 (PDF p.144)", "reportedWording": "Category 12: End-of-life | 45,333 | 48,161 | 54,462" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 471656, "unit": "MWh", "page": "p.135 (PDF p.137)", "reportedWording": "Total energy consumption | 437,100 | 486,419 | 471,656", "note": "Columns: 2023, 2024, 2025. Sites under 5,000 m2 are extrapolated (4.5% of total energy); includes vehicle fleet, partly extrapolated (12% of total)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 486419, "unit": "MWh", "page": "p.135 (PDF p.137)", "reportedWording": "Total energy consumption | 437,100 | 486,419 | 471,656" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 93.3, "unit": "%", "page": "p.136 (PDF p.138)", "reportedWording": "Share of renewable electricity - Achieved | 83.0% | 93.3%", "note": "Columns 2024, 2025. Covers all sites including extrapolated ones; 55.6% of renewable electricity comes from unbundled energy attribute certificates (PDF p.139)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 83, "unit": "%", "page": "p.136 (PDF p.138)", "reportedWording": "Share of renewable electricity - Achieved | 83.0% | 93.3%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 824, "unit": "thousand m3", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Water withdrawals (in thousands of m ) | 723 | 824", "note": "Row has 2024 and 2025 values only (column positions checked); 824 = consumption 710 + discharges 114. Section 4.2 is outside the certified Sustainability report; water (ESRS E3) was assessed not material." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 723, "unit": "thousand m3", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Water withdrawals (in thousands of m ) | 723 | 824" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 710, "unit": "thousand m3", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Water consumption (in thousands of m ) | 686 | 539 | 710", "note": "Text on PDF p.243 gives 710,000 m3 in 2025 against 539,000 m3 in 2024." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 539, "unit": "thousand m3", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Water consumption (in thousands of m ) | 686 | 539 | 710" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 60, "unit": "kt", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Waste produced (in thousands of tons) | 51 | 59 | 60", "note": "Hazardous and non-hazardous; rounded to thousand tons (5% hazardous). Section 4.2 is outside the certified Sustainability report." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 59, "unit": "kt", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "reportedWording": "Waste produced (in thousands of tons) | 51 | 59 | 60" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 90, "unit": "%", "status": "derived", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "note": "Derived: waste sent to recycling 83% + energy recovery 7% of produced waste (incineration or landfill 10%). Matches '% of waste sent to the recovery sector | 90%' for industrial sites (PDF p.93)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 84, "unit": "%", "status": "derived", "page": "p.242 (PDF p.244)", "assurance": { "level": "not_stated" }, "note": "Derived: waste sent to recycling 78% + energy recovery 6% of produced waste (incineration or landfill 16%)." }
+  ],
+  "targets": [
+    { "id": "legrand-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 & 2 GHG emissions by 42% by 2030 relative to 2022.", "scopes": ["1", "2"], "baseline": { "year": 2022, "value": 121147, "unit": "tCO2e" }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 56.4, "unit": "% reduction" }, "validation": "sbti_validated", "source": "legrand-urd-2025", "page": "PDF p.131; progress PDF p.144", "note": "Approved by the SBTi in 2024 (1.5°C for Scope 1 & 2). Market-based Scope 1 & 2 fell 56.4% from 2022 to 2025." },
+    { "id": "legrand-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 categories 1 (purchased goods and services) and 11 (use of sold products) by 25% by 2030 relative to 2022.", "scopes": ["3"], "baseline": { "year": 2022, "value": 8000932, "unit": "tCO2e" }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "validation": "sbti_validated", "source": "legrand-urd-2025", "page": "PDF p.131; progress PDF p.145", "note": "Approved by the SBTi in 2024 (well below 2°C for Scope 3). Categories 1 & 11 rose 25% between 2022 and 2025 (10,001,724 tCO2e)." },
+    { "id": "legrand-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Net Zero by 2050 across the value chain: 90% reduction in Scope 1 & 2 and in Scope 3 emissions between 2022 and 2050, neutralizing residual emissions.", "scopes": ["1", "2", "3"], "baseline": { "year": 2022 }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "legrand-urd-2025", "page": "PDF p.130", "note": "Report: 'This Net Zero commitment was validated by the SBTi in 2024'." },
+    { "id": "legrand-2030-re100", "category": "energy", "type": "increase_to", "description": "100% renewable electricity by 2030 (RE100), with interim targets of 85% (2025), 87% (2026) and 90% (2027).", "target": { "year": 2030, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 93.3, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "legrand-urd-2025", "page": "PDF p.138" },
+    { "id": "legrand-2027-energy", "category": "energy", "type": "absolute", "description": "Reduce site energy consumption by 10% between 2025 and 2027 relative to 2024 (baseline adjusted annually for acquisitions).", "baseline": { "year": 2024 }, "target": { "year": 2027, "value": 10, "unit": "% reduction" }, "latest": { "year": 2025, "value": 5.2, "unit": "% reduction" }, "validation": "not_stated", "source": "legrand-urd-2025", "page": "PDF p.136", "note": "Interim targets -3.5% (2025) and -7% (2025-2026). Achievement -5.2% in 2025 refers to on-site energy savings plans, excluding acquisitions of less than 2 years." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Chapter 4.1 'Sustainability report' prepared under ESRS and certified with limited assurance.", "source": "legrand-urd-2025", "page": "PDF p.238" },
+    { "name": "GRI", "detail": "Report states it was prepared in accordance with the GRI Standards; full table on the Group website.", "source": "legrand-urd-2025", "page": "PDF p.256" },
+    { "name": "TCFD", "detail": "TCFD recommendations cross-reference table.", "source": "legrand-urd-2025", "page": "PDF p.257" },
+    { "name": "SASB", "detail": "SASB cross-reference table; full table on the Group website.", "source": "legrand-urd-2025", "page": "PDF p.257" }
+  ],
+  "initiatives": [
+    { "name": "RE100", "detail": "Member since April 2024; 100% renewable electricity by 2030.", "source": "legrand-urd-2025", "page": "PDF p.138" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "other", "description": "Water and waste indicators come from section 4.2 'Other CSR information', outside the ESRS Sustainability report covered by the auditors' limited assurance; water (ESRS E3) is assessed as not material. No 2023 withdrawal is printed.", "source": "legrand-urd-2025", "page": "PDF p.244" },
+    { "metric": "waste_total", "year": 2025, "kind": "ambiguous", "description": "Total waste is printed only rounded to thousand tons (60 thousand tons); no exact tonnage is given.", "source": "legrand-urd-2025", "page": "PDF p.244" }
+  ],
+  "comparabilityNotes": ["GHG, energy and other environmental data exclude acquisitions of less than two years unless material, so the reporting scope changes every year.", "Market-based Scope 2 relies largely on unbundled energy attribute certificates (55.6% of renewable electricity in 2025, PDF p.139).", "Scope 3 2022 and 2024 figures were restated in the 2025 report (category 9 methodology); category 11 dominates Scope 3 and is estimated from a sample of products."]
+}

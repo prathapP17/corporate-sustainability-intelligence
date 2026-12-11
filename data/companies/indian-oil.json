@@ -1,0 +1,87 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "indian-oil",
+    "name": "Indian Oil",
+    "legalName": "Indian Oil Corporation Limited",
+    "listings": [
+      { "exchange": "NSE", "ticker": "IOC" },
+      { "exchange": "BSE", "ticker": "530965" }
+    ],
+    "hq": {
+      "city": "Mumbai",
+      "country": "India",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "region": "South Asia",
+    "industry": {
+      "gics": "Oil & Gas Refining & Marketing",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "end_year",
+      "note": "Indian fiscal year April–March. 'FY 2025-26' (Apr 2025–Mar 2026) is stored as 2026."
+    },
+    "website": "https://www.iocl.com",
+    "sustainabilityPage": "https://www.iocl.com/business-responsibility-report"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the BRSR FY 2025-26 (published within the Integrated Annual Report 2025-26), Principle 6 essential and leadership indicators, PDF pp.38-41 and p.46. The BRSR is on a standalone basis (PDF p.4, item 13); consolidated group environmental data was not researched. Scope 2 method is not named in the report.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "ioc-brsr-fy2026",
+    "boundary": "parent_only",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "reasonable",
+      "provider": "Bureau Veritas (India) Private Limited",
+      "scope": "BRSR (PDF p.4, items 14-15); Principle 6 indicators marked as independently assessed"
+    }
+  },
+  "sources": [
+    { "id": "ioc-brsr-fy2026", "organisation": "Indian Oil Corporation Limited", "title": "Business Responsibility and Sustainability Report 2025-26", "type": "regulatory_filing", "url": "https://iocl.com/uploads/IndianOil_BRSR-2025-26.pdf", "accessed": "2026-12-10", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "PDF pages equal the extracted page markers; printed page numbers are offset (printed 38 = PDF p.40). Indian number grouping (lakh/crore), e.g. 3,14,071 = 314,071." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "regulatory_filing", "source": "ioc-brsr-fy2026", "assurance": { "level": "reasonable", "provider": "Bureau Veritas (India) Private Limited", "scope": "BRSR; Scope 3 disclosure marked as not independently assessed (PDF p.46)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 20.43, "unit": "MtCO2e", "page": "PDF p.40, P6 Q7", "reportedWording": "Total: 20.43 | Total: 21.24" },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 21.24, "unit": "MtCO2e", "page": "PDF p.40, P6 Q7", "reportedWording": "Total: 20.43 | Total: 21.24", "note": "Prior-year column of the FY 2025-26 BRSR." },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "not_found", "page": "PDF p.40, P6 Q7", "note": "Scope 2 (1.63 MtCO2e) is calculated with the CEA grid emission factor but the report does not label it market- or location-based; not recorded under either method." },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "not_found", "page": "PDF p.40, P6 Q7", "note": "See ghg_scope2_market: method not stated for the 1.63 MtCO2e figure; no separate location-based figure found in the BRSR." },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 351.33, "unit": "MtCO2e", "page": "PDF p.46, P6 leadership Q2", "reportedWording": "Total Scope 3 emissions (Break-up of the GHG into CO , CH , | MtCO e | 351.33 | 353.88", "coverage": "7 categories only: Fuel and Energy Related Activities, Upstream Transportation and Distribution, Waste Generated in Operations, Business Travel, Downstream transportation and distribution, Use of Sold Products, End-of-Life Treatment of Sold Products.", "assurance": { "level": "none", "scope": "Report states no independent assessment for the Scope 3 disclosure (PDF p.46)." }, "note": "Partial-category total as reported; not a full 15-category inventory." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 353.88, "unit": "MtCO2e", "page": "PDF p.46, P6 leadership Q2", "reportedWording": "Total Scope 3 emissions (Break-up of the GHG into CO , CH , | MtCO e | 351.33 | 353.88", "coverage": "6 categories only; use of sold products excludes cryogenics and petrochemical sales.", "note": "Prior-year column covers fewer categories than FY 2025-26, so the two years are not like-for-like." },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 314071, "unit": "TJ", "page": "PDF p.38, P6 Q1", "reportedWording": "Total Energy Consumption (A+B+C+D+E+F) | 3,14,071 | 3,20,346" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 320346, "unit": "TJ", "page": "PDF p.38, P6 Q1", "reportedWording": "Total Energy Consumption (A+B+C+D+E+F) | 3,14,071 | 3,20,346" },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "disclosed", "value": 5.34, "unit": "%", "status": "derived", "page": "PDF p.38, P6 Q1", "note": "Derived: renewable electricity (A) 466 TJ ÷ (A 466 TJ + non-renewable electricity (D) 8,266 TJ) = 5.34%." },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 112080461, "unit": "kL", "page": "PDF p.39, P6 Q3", "reportedWording": "Total volume of Water Withdrawal (in kilolitres) (i + ii + iii + iv + v) | 11,20,80,461 | 11,81,11,731*" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 118111731, "unit": "kL", "page": "PDF p.39, P6 Q3", "reportedWording": "Total volume of Water Withdrawal (in kilolitres) (i + ii + iii + iv + v) | 11,20,80,461 | 11,81,11,731*", "note": "Marked with an asterisk in the report (restated/footnoted prior-year value)." },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 107327185, "unit": "kL", "page": "PDF p.39, P6 Q3", "reportedWording": "Total volume of Water Consumption (in kilolitres) * | 10,73,27,185 | 11,31,03,748" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 113103748, "unit": "kL", "page": "PDF p.39, P6 Q3", "reportedWording": "Total volume of Water Consumption (in kilolitres) * | 10,73,27,185 | 11,31,03,748" },
+    { "metric": "waste_total", "year": 2026, "state": "disclosed", "value": 426439, "unit": "t", "page": "PDF p.41, P6 Q9", "reportedWording": "Total (A+B + C + D + E + F + G+ H) | 4,26,439 | 4,64,362" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 464362, "unit": "t", "page": "PDF p.41, P6 Q9", "reportedWording": "Total (A+B + C + D + E + F + G+ H) | 4,26,439 | 4,64,362" },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "disclosed", "value": 75.4, "unit": "%", "status": "derived", "page": "PDF p.41, P6 Q9", "note": "Derived: waste recovered (recycled, re-used, other recovery) 3,21,582 t ÷ total waste generated 4,26,439 t = 75.4%." },
+    { "metric": "og_ghg_intensity_revenue_ppp", "year": 2026, "state": "disclosed", "value": 50.62, "unit": "tCO2e / USD mn PPP", "page": "PDF p.40, P6 Q7", "reportedWording": "of turnover adjusted for Purchasing Power Parity (PPP) | ... | tCO e / Mn USD | 50.62 | 55.05", "note": "Scope 1 + Scope 2 per Mn USD of revenue adjusted for PPP (IMF factor 20.34)." }
+  ],
+  "targets": [
+    { "id": "ioc-net-zero-operational-2046", "category": "emissions", "type": "net_zero", "description": "Achieve net-zero operational emissions by 2046.", "target": { "year": 2046 }, "validation": "not_stated", "source": "ioc-brsr-fy2026", "page": "PDF p.13", "note": "Operational emissions; no SBTi validation stated." }
+  ],
+  "frameworks": [
+    { "name": "BRSR", "detail": "SEBI BRSR with reasonable assurance by Bureau Veritas", "source": "ioc-brsr-fy2026", "page": "PDF p.4" },
+    { "name": "GRI", "source": "ioc-brsr-fy2026", "page": "PDF p.14" },
+    { "name": "SASB", "source": "ioc-brsr-fy2026", "page": "PDF p.14" },
+    { "name": "TCFD", "source": "ioc-brsr-fy2026", "page": "PDF p.14" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2026, "kind": "ambiguous", "description": "Scope 2 of 1.63 MtCO2e (prior year 1.29) uses the CEA grid emission factor but is not labelled market- or location-based, so it is not recorded under either method.", "source": "ioc-brsr-fy2026", "page": "PDF p.40" },
+    { "kind": "boundary_mismatch", "description": "BRSR is on a standalone basis (Indian Oil Corporation only, excluding subsidiaries and JVs). Group-level data was not researched. Do not compare with consolidated peers without a warning.", "source": "ioc-brsr-fy2026", "page": "PDF p.4, item 13" },
+    { "metric": "ghg_scope3_total", "year": 2026, "kind": "ambiguous", "description": "Scope 3 total covers only 7 categories (6 in FY 2024-25) and is not independently assessed; per-category values are not given.", "source": "ioc-brsr-fy2026", "page": "PDF p.46" }
+  ],
+  "comparabilityNotes": ["All values are standalone (parent only) on an operational-control inventory. Energy is reported in terajoules and emissions in million tonnes CO2e. Scope 3 covers a partial set of categories and differs between years."]
+}

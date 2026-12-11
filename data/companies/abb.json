@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "abb",
+    "name": "ABB",
+    "legalName": "ABB Ltd",
+    "listings": [
+      { "exchange": "SIX Swiss Exchange", "ticker": "ABBN" },
+      { "exchange": "Nasdaq Stockholm", "ticker": "ABB" }
+    ],
+    "hq": {
+      "city": "Zurich",
+      "country": "Switzerland",
+      "lat": 47.37,
+      "lon": 8.54
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Equipment",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Sustainability Statement 2025 covers the year ended December 31, 2025 (PDF p.13)."
+    },
+    "website": "https://www.abb.com",
+    "sustainabilityPage": "https://www.abb.com/global/en/company/sustainability/reports"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ABB Sustainability Statement 2025 (CSRD/ESRS): energy PDF p.68, GHG table PDF p.70, renewable electricity share PDF p.66, waste PDF p.85, water PDF p.89, targets PDF pp.64-65 and p.81, SASB index PDF p.168. Listings from ABB's share listing web page. The Statement gives no total water withdrawal; the Integrated Report 2025 and the Sustainability Disclosure Dashboard web page were also checked and give none.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "abb-ss-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG AB",
+      "scope": "Sustainability Statement 2025, FAR RevR 19 (PDF p.15); prior-period information not covered"
+    }
+  },
+  "sources": [
+    { "id": "abb-ss-2025", "organisation": "ABB Ltd", "title": "ABB Sustainability Statement 2025", "type": "annual_report", "url": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108472A2687&LanguageCode=en&DocumentPartId=&Action=Launch", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Part of ABB's Annual Reporting Suite 2025 (Management Report under CSRD). PDF page = printed page + 2. The assurance opinion pages (PDF pp.9-11) are images without a text layer. Note: the 'Sustainability Statement 2025' button on ABB's reports page (DocumentID 9AKK108470A7211) served the 2024 Statement when accessed; the 2025 Statement was taken from the link on ABB's low-carbon sustainability page." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "abb-ss-2025", "assurance": { "level": "limited", "provider": "KPMG AB", "scope": "Sustainability Statement 2025 (FAR RevR 19); prior-period information not covered (PDF p.15)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 119, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 1 emissions | 119 119", "note": "Use of fuels 69, coolants 4, SF6 5, own fleet 41. Biogenic CO2 (4,519 t) excluded (PDF p.71)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 119, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 1 emissions | 119 119", "assurance": { "level": "not_stated" }, "note": "Prior-year column of the 2025 table; the assurance conclusion does not extend to prior-period information." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 15, "unit": "ktCO2e", "scope2Method": "market", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 2 GHG emissions, market-based 15 19" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 19, "unit": "ktCO2e", "scope2Method": "market", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 2 GHG emissions, market-based 15 19", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 255, "unit": "ktCO2e", "scope2Method": "location", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 2 GHG emissions, location-based 255 286" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 286, "unit": "ktCO2e", "scope2Method": "location", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 2 GHG emissions, location-based 255 286", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 425310, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 3 GHG emissions | 425,310 392,299", "note": "97% of Scope 3 is category 11 (use of sold products), calculated with the energy-input method for many products (PDF pp.69, 73)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 392299, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Total scope 3 GHG emissions | 425,310 392,299", "assurance": { "level": "not_stated" }, "note": "Restated in the 2025 Statement (category 1 methodology refinement)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 9718, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Purchased goods and services | 9,718 9,521" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 64, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Capital goods | 64 85" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 51, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Fuel and energy-related Activities | (not included in scope 1 or 2) 51 55" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 576, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Upstream transportation and distribution | 576 617" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 13, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Waste generated in operations | 13 12" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 186, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Business traveling 186 169" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 193, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Employee commuting | 193 175" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "p.72 (PDF p.74)", "note": "Shown as '—'. Upstream leased assets are accounted for in Scope 1 and 2; inclusion in Scope 3 would double count." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 40, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Downstream transportation 40 43" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "p.72 (PDF p.74)", "note": "Shown as '—'. Report states category 10 emissions are collected with category 11 and have equaled 0." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 414229, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Use of sold products | 414,229 381,372" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 221, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "End-of-Life treatment of sold products 221 230" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 17, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "Downstream leased assets | 17 18" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.72 (PDF p.74)", "note": "Shown as '—'. ABB does not operate franchises." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2, "unit": "ktCO2e", "page": "p.68 (PDF p.70)", "reportedWording": "15 Investments 2 2" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1473, "unit": "GWh", "page": "p.66 (PDF p.68)", "reportedWording": "Total energy consumption (in GWh) 1,473 1,530", "note": "Fossil 559 GWh, renewable 914 GWh. The SASB index reports 5,303,823 GJ (PDF p.168)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1530, "unit": "GWh", "page": "p.66 (PDF p.68)", "reportedWording": "Total energy consumption (in GWh) 1,473 1,530", "assurance": { "level": "not_stated" }, "note": "2024 restated for estimation methodology for non-reporting sites and fleet fuel." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 98, "unit": "%", "page": "p.64 (PDF p.66)", "reportedWording": "Percentage of renewable electricity consumption of total | electricity consumption 98% 95%", "note": "Decarbonization lever table. Renewable electricity is largely covered by unbundled RECs (68.4% of 2024 electricity) and bundled contracts (28.9%) (PDF p.71)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 95, "unit": "%", "page": "p.64 (PDF p.66)", "reportedWording": "Percentage of renewable electricity consumption of total | electricity consumption 98% 95%", "assurance": { "level": "not_stated" } },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "pp.86-88 (PDF pp.88-90)", "note": "The water section (E3-4) reports only water consumption in areas at water risk; no total withdrawal is given in the Statement, the GRI index (303-3 not listed, PDF p.158), the Integrated Report 2025 or the Sustainability Disclosure Dashboard web page." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 309545, "unit": "m3", "coverage": "Areas at water risk, including areas of high water stress, only", "page": "p.87 (PDF p.89)", "reportedWording": "Total water consumption in areas at water risk, including areas | 309,545 283,123", "note": "Consumption = withdrawal less discharge; discharge mostly estimated (PDF p.90). Not a group total." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 283123, "unit": "m3", "coverage": "Areas at water risk, including areas of high water stress, only", "page": "p.87 (PDF p.89)", "reportedWording": "Total water consumption in areas at water risk, including areas | 309,545 283,123", "assurance": { "level": "not_stated" } },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 218, "unit": "kt", "page": "p.83 (PDF p.85)", "reportedWording": "Total amount of waste generated (in kt) | 218 189", "note": "Hazardous 6 kt, non-hazardous 212 kt. Increase driven by construction and demolition projects and refined methodology." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 189, "unit": "kt", "page": "p.83 (PDF p.85)", "reportedWording": "Total amount of waste generated (in kt) | 218 189", "assurance": { "level": "not_stated" }, "note": "2024 adjusted for estimation methodology for non-reporting sites." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 80.7, "unit": "%", "status": "derived", "page": "p.83 (PDF p.85)", "note": "Derived: hazardous waste diverted from disposal (3 kt) + non-hazardous waste diverted from disposal (173 kt) = 176 kt ÷ total waste generated 218 kt = 80.7%. Inputs are rounded to whole kt. The report also prints 'Percentage of non-recycled waste 19%'." }
+  ],
+  "targets": [
+    { "id": "abb-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 80% from 2019 to 2030 (1.5°C aligned).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 631, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 80, "unit": "% reduction" }, "latest": { "year": 2025, "value": 79, "unit": "% reduction" }, "validation": "sbti_validated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64); progress p.63 (PDF p.65)", "note": "Progress measured on market-based Scope 2; location-based reduction is 42% (PDF p.65)." },
+    { "id": "abb-s12-2050", "category": "emissions", "type": "net_zero", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 100% from 2019 to 2050, as part of reaching net zero by 2050.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2050, "value": 100, "unit": "% reduction" }, "validation": "sbti_validated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64)" },
+    { "id": "abb-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 GHG emissions by 25% from 2022 to 2030 (well below 2°C aligned).", "scopes": ["3"], "baseline": { "year": 2022, "value": 429854, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 1, "unit": "% reduction" }, "validation": "sbti_validated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64); progress p.63 (PDF p.65)" },
+    { "id": "abb-s3-2050", "category": "emissions", "type": "net_zero", "description": "Reduce absolute Scope 3 GHG emissions by 90% from 2022 to 2050 (1.5°C aligned), as part of reaching net zero by 2050.", "scopes": ["3"], "baseline": { "year": 2022 }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64)" },
+    { "id": "abb-re100-2030", "category": "energy", "type": "increase_to", "description": "Consume 100% of electricity from renewable sources by 2030 (RE100 commitment).", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 98, "unit": "%" }, "validation": "not_stated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64); status p.64 (PDF p.66)" },
+    { "id": "abb-energy-productivity-2030", "category": "energy", "type": "intensity", "description": "Improve energy productivity by 20% by 2030 relative to 2019 and implement an energy management system across global operations (Smart Energy Coalition, formerly EP100).", "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 20, "unit": "% improvement" }, "latest": { "year": 2025, "value": 61, "unit": "% improvement" }, "validation": "not_stated", "source": "abb-ss-2025", "page": "p.62 (PDF p.64); status p.64 (PDF p.66)" },
+    { "id": "abb-zero-landfill-2030", "category": "waste", "type": "absolute", "description": "Send zero waste to landfill while reducing waste generation by 2030 (construction and demolition waste excluded; incineration without energy recovery included).", "baseline": { "year": 2019, "value": 16.8, "unit": "kt" }, "target": { "year": 2030, "value": 0, "unit": "kt" }, "latest": { "year": 2025, "value": 10.3, "unit": "kt" }, "validation": "not_stated", "source": "abb-ss-2025", "page": "p.79 (PDF p.81)", "note": "10.3 kt equals 5.3% of total waste in 2025 (8.8% in 2019)." },
+    { "id": "abb-water-stewardship-2027", "category": "water", "type": "qualitative", "description": "Sites in extreme and high water-stress areas to complete a water stewardship self-assessment and action plan by end of 2026, with basic features implemented by end of 2027 (Alliance for Water Stewardship framework).", "target": { "year": 2027 }, "validation": "not_stated", "source": "abb-ss-2025", "page": "p.87 (PDF p.89)", "note": "Report states no ESRS-aligned water target has been set yet." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Prepared in accordance with CSRD/ESRS", "source": "abb-ss-2025", "page": "p.11 (PDF p.13)" },
+    { "name": "GRI", "detail": "Prepared with reference to the GRI Standards; GRI index", "source": "abb-ss-2025", "page": "p.13 (PDF p.15)" },
+    { "name": "ISSB", "detail": "Prepared with reference to IFRS Sustainability Disclosure Standards; ISSB index", "source": "abb-ss-2025", "page": "p.13 (PDF p.15)" },
+    { "name": "SASB", "detail": "In accordance with SASB; Electrical & Electronic Equipment index", "source": "abb-ss-2025", "page": "p.13 (PDF p.15); index p.166 (PDF p.168)" },
+    { "name": "TCFD", "detail": "TCFD risk and opportunity drivers used in the climate risk assessment", "source": "abb-ss-2025", "page": "p.57 (PDF p.59)" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "No total water withdrawal is reported; only water consumption in areas at water risk is given. The Integrated Report 2025 and the Sustainability Disclosure Dashboard web page were also checked.", "source": "abb-ss-2025", "page": "pp.86-88 (PDF pp.88-90)" },
+    { "metric": "water_consumption", "year": 2025, "kind": "boundary_mismatch", "description": "Water consumption is reported only for sites in areas at water risk (107 sites in high water stress areas), not for the whole group.", "source": "abb-ss-2025", "page": "p.87 (PDF p.89)" },
+    { "kind": "other", "description": "The consolidation approach for GHG emissions is not stated as operational, financial control or equity share; the Statement says its scope of consolidation matches the Financial Report and that Scope 3 emissions are attributed 'based on our operational and value chain control'.", "source": "abb-ss-2025", "page": "p.11 (PDF p.13); p.72 (PDF p.74)" }
+  ],
+  "comparabilityNotes": ["Group figures for 2025 include the Robotics division, which ABB is divesting in 2026; excluding Robotics, Scope 1+2 would be 125 kt and Scope 3 423,933 kt (PDF p.170).", "Scope 3 is dominated by category 11 (use of sold products, 97%), estimated with an energy-input method for many products, partly on order date rather than delivery, and with Q4 extrapolated from forecasts (PDF pp.73-74).", "Renewable electricity relies mostly on unbundled renewable energy certificates (68.4% of 2024 electricity consumption) (PDF p.71).", "Environmental data for October-December is estimated from the previous year's Q4 (PDF p.72). 2024 energy, waste and Scope 3 category 1 figures were restated in the 2025 Statement.", "Calendar-year reporting."]
+}

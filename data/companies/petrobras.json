@@ -1,0 +1,89 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "petrobras",
+    "name": "Petrobras",
+    "legalName": "Petróleo Brasileiro S.A. - Petrobras",
+    "listings": [
+      { "exchange": "B3", "ticker": "PETR4" },
+      { "exchange": "NYSE", "ticker": "PBR" }
+    ],
+    "hq": {
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.91,
+      "lon": -43.17
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Integrated Oil & Gas",
+      "sasb": "Oil & Gas - Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"],
+      "classificationNote": "Petrobras is an integrated oil and gas company (exploration and production, refining, midstream, gas and power). It reports against the SASB Exploration & Production, Midstream and Refining & Marketing standards (Executive Summary p.6). EM-RM is used here for peer comparison."
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 Sustainability Report covers 1 January 2025 to 31 December 2025 (Executive Summary p.6)."
+    },
+    "website": "https://petrobras.com.br",
+    "sustainabilityPage": "https://sustentabilidade.petrobras.com.br/en"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the 2025 ESG Datasheet (PDF pp.3, 4, 7, 11, 18, 19). Assurance and reporting scope from the 2025 Sustainability Report Executive Summary (p.6). The full 237-page 2025 report was not downloaded; the datasheet is its quantitative companion.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "petrobras-esg-ds-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG",
+      "scope": "Report states KPMG was responsible for the limited assurance service on the 2025 Sustainability Report; the indicator-level scope is not shown in the documents read."
+    }
+  },
+  "sources": [
+    { "id": "petrobras-esg-ds-2025", "organisation": "Petróleo Brasileiro S.A. - Petrobras", "title": "ESG Datasheet 2025 (complementary document to the 2025 Sustainability Report)", "type": "esg_data_book", "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/fe4aa865-1351-80d3-235b-36d4855424a3?origin=2", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page numbers used; printed footer page is PDF page minus 1. Emissions given in 'million tCO2e' (recorded as MtCO2e)." },
+    { "id": "petrobras-sr-exec-summary-2025", "organisation": "Petróleo Brasileiro S.A. - Petrobras", "title": "Sustainability Report 2025 - Executive Summary", "type": "sustainability_report", "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/c3303438-fac5-7459-4c33-2b5ed74dac02?origin=2", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for reporting scope, assurance and the Net Zero 2050 ambition." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "petrobras-esg-ds-2025", "assurance": { "level": "limited", "provider": "KPMG", "scope": "Limited assurance on the 2025 Sustainability Report (Executive Summary p.6)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 49.9, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Direct (scope 1) GHG emissions | million tCO e | ... | 46.8 | 49.9", "note": "Printed in million tCO2e; one decimal. Gases CO2, CH4, N2O, HFCs and SF6; 2025 values on AR5 GWPs (PDF p.3)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 46.8, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Direct (scope 1) GHG emissions | million tCO e | ... | 45.8 | 46.8 | 49.9", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "note": "The datasheet reports 'Indirect (scope 2) GHG emissions' (0.2 million tCO2e) without stating market- or location-based method; searched ESG Datasheet pp.3-9 and Executive Summary." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "note": "Scope 2 method not stated for the single printed figure (0.2 million tCO2e, PDF p.7); not recorded as location-based." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 474, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Other indirect (scope 3) GHG emissions | ... | 422 | 474", "note": "Printed in million tCO2e, integer precision." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 422, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Other indirect (scope 3) GHG emissions | ... | 441 | 422 | 474" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 452, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Category 11 | ... | 404 | 452" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 22, "unit": "MtCO2e", "page": "PDF p.7", "reportedWording": "Category 10 | ... | 18 | 22", "note": "Only categories 10 and 11 are itemised in the datasheet table." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 671316, "unit": "TJ", "page": "PDF p.11", "reportedWording": "Total energy consumption within the organization | TJ | ... | 613,869 | 671,316", "note": "Net of energy sold (46,882 TJ). Gross consumption before sales is 717,294 TJ ('Total consumption' line). Flared gas (70.6 thousand TJ) is excluded." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 613869, "unit": "TJ", "page": "PDF p.11", "reportedWording": "Total energy consumption within the organization | TJ | ... | 562,671 | 613,869" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "note": "No renewable share of electricity printed; datasheet pp.3-12 and Executive Summary searched. Renewable fuels (31 TJ) are reported but not electricity." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 3725419, "unit": "ML", "page": "PDF p.19", "reportedWording": "Total | megaliters | 3,725,419", "note": "Includes seawater (3,512,443 ML) and produced water (86,215 ML); freshwater withdrawal per SASB is 112,113 ML (PDF p.4). Boundary is partial (see data gaps).", "boundary": "not_stated" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "note": "No total water consumption line in the water tables, PDF pp.19-20." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 292.4, "unit": "kt", "page": "PDF p.18", "reportedWording": "Waste generated | thousand t | 92.0 | 200.4 | 292.4", "note": "Printed as thousand t (recorded as kt). Hazardous 92.0 + non-hazardous 200.4. Boundary: Petrobras parent, Transpetro, Petrobras Biocombustiveis and PECOCO.", "boundary": "not_stated" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "note": "Diverted waste 207.0 thousand t is printed (PDF p.18) but no diversion rate; the 78% RRR figure on PDF p.4 covers process solid waste only, so it is not used." }
+  ],
+  "targets": [
+    { "id": "petrobras-net-zero-2050", "category": "emissions", "type": "net_zero", "description": "Ambition Net Zero 2050.", "target": { "year": 2050 }, "validation": "not_stated", "source": "petrobras-sr-exec-summary-2025", "page": "PDF p.11", "note": "Scope boundaries not detailed on the page read." },
+    { "id": "petrobras-2030-operational-emissions", "category": "emissions", "type": "absolute", "description": "Operational absolute emissions (scope 1 and 2) of 55 million tCO2e in 2030.", "scopes": ["1", "2"], "target": { "year": 2030, "value": 55, "unit": "MtCO2e" }, "latest": { "year": 2025, "value": 50, "unit": "MtCO2e" }, "validation": "not_stated", "source": "petrobras-esg-ds-2025", "page": "PDF p.3" },
+    { "id": "petrobras-2030-freshwater", "category": "water", "type": "absolute", "description": "Freshwater withdrawal of 91,000 megalitres in 2030.", "target": { "year": 2030, "value": 91000, "unit": "ML" }, "latest": { "year": 2025, "value": 112113, "unit": "ML" }, "validation": "not_stated", "source": "petrobras-esg-ds-2025", "page": "PDF p.4" },
+    { "id": "petrobras-2030-process-waste", "category": "waste", "type": "absolute", "description": "Generation of solid waste from processes of 195 thousand t in 2030.", "target": { "year": 2030, "value": 195, "unit": "thousand t" }, "latest": { "year": 2025, "value": 292, "unit": "thousand t" }, "validation": "not_stated", "source": "petrobras-esg-ds-2025", "page": "PDF p.4" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "GRI Standards 2021 (incl. GRI 11 Oil and Gas Sector)", "source": "petrobras-sr-exec-summary-2025", "page": "PDF p.6" },
+    { "name": "SASB", "detail": "Oil and gas standards for Exploration & Production, Midstream and Refining & Marketing", "source": "petrobras-sr-exec-summary-2025", "page": "PDF p.6" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "missing", "description": "Scope 2 is a single figure (0.2 million tCO2e) with no stated method, so neither market- nor location-based is recorded.", "source": "petrobras-esg-ds-2025", "page": "PDF p.7" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "boundary_mismatch", "description": "Water data cover the parent, Brazilian subsidiaries, selected E&P fields and Bolivia/Colombia operations only, so the total is not the full group; it also includes seawater and produced water.", "source": "petrobras-esg-ds-2025", "page": "PDF p.19" },
+    { "metric": "waste_total", "year": 2025, "kind": "boundary_mismatch", "description": "Waste data cover Petrobras parent, Transpetro, Petrobras Biocombustiveis and PECOCO only.", "source": "petrobras-esg-ds-2025", "page": "PDF p.18" },
+    { "kind": "other", "description": "The full 2025 Sustainability Report (237 pages) was not downloaded; the indicator-level scope of KPMG's limited assurance was therefore not checked.", "source": "petrobras-sr-exec-summary-2025", "page": "PDF p.6" }
+  ],
+  "comparabilityNotes": ["Integrated oil and gas company classified under EM-RM; most emissions are upstream. Scope 3 is dominated by category 11 (use of sold products, 452 of 474 million tCO2e).", "Emissions are printed in million tCO2e at one decimal (Scope 1) or integer (Scope 3) precision. 2025 values use IPCC AR5 GWPs while the commitment indicators use AR4.", "Energy total is net of energy sold; gross consumption is 717,294 TJ. Water total includes seawater and produced water."]
+}

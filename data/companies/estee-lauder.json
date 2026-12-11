@@ -1,0 +1,109 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "estee-lauder",
+    "name": "Estée Lauder",
+    "legalName": "The Estée Lauder Companies Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "EL" }
+    ],
+    "hq": {
+      "city": "New York",
+      "country": "United States",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Personal Care Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "06-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 30 June. Fiscal 2026 = 1 July 2025 to 30 June 2026 (About this report, p.2). Palm oil metrics are reported by calendar year (p.76)."
+    },
+    "website": "https://www.elcompanies.com",
+    "sustainabilityPage": "https://www.elcompanies.com/en/our-impact/social-impact-and-sustainability-report"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Metrics tables (pp.71-75), the Management Assertion criteria (p.97) and the PwC limited-assurance report (p.87) of the Fiscal 2026 Social Impact & Sustainability Report. Targets from pp.8 and 45; SBTi statement p.40.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "estee-lauder-sis-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers LLP",
+      "scope": "Metrics marked with an asterisk in the FY2026 tables (AICPA AT-C 105 and 210 review engagement)"
+    }
+  },
+  "sources": [
+    { "id": "estee-lauder-sis-2026", "organisation": "The Estée Lauder Companies Inc.", "title": "Fiscal 2026 Social Impact & Sustainability Report", "type": "sustainability_report", "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf", "accessed": "2026-12-10", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers. GHG, energy and Scope 3 figures are printed in thousand units (thousand MWh, thousand metric tons CO2e)." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "sustainability_report", "source": "estee-lauder-sis-2026", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers LLP", "scope": "Limited assurance review of management's assertion on energy, GHG (scope 1, 2 and Scope 3 categories 2 and 3), water, packaging, palm oil, safety and other metrics; palm oil metrics are for CY2025 (p.87)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 33, "unit": "ktCO2e", "page": "PDF p.72", "reportedWording": "Scope 1 | 33.0* 36.9⁺ 36.6⁺", "note": "Printed as thousand metric tons CO2e. Excludes refrigerant emissions at freestanding store, salon, office and certain regional distribution and innovation locations (footnote 16)." },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 36.9, "unit": "ktCO2e", "page": "PDF p.72", "reportedWording": "Scope 1 | 33.0* 36.9⁺ 36.6⁺", "assurance": { "level": "not_stated" }, "note": "Prior-year column; assured by an earlier external third party." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 36.6, "unit": "ktCO2e", "page": "PDF p.72", "reportedWording": "Scope 1 | 33.0* 36.9⁺ 36.6⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "disclosed", "value": 1.4, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.72", "reportedWording": "Scope 2 Market-based, by source | 1.4* 1.5⁺ 1.9⁺", "note": "Electricity 0.0; thermal 1.4." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1.5, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.72", "reportedWording": "Scope 2 Market-based, by source | 1.4* 1.5⁺ 1.9⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1.9, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.72", "reportedWording": "Scope 2 Market-based, by source | 1.4* 1.5⁺ 1.9⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "disclosed", "value": 59.3, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.72", "reportedWording": "Scope 2 Location-based | 59.3* 62.3⁺ 63.1⁺" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 62.3, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.72", "reportedWording": "Scope 2 Location-based | 59.3* 62.3⁺ 63.1⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 1420.4, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Scope 3, by category | 1,420.4 1,466.0 1,648.1", "assurance": { "level": "not_stated" }, "note": "Printed total row of the by-category table; not marked as assured. Categories 8, 10 and 13 are blank." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 1466, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Scope 3, by category | 1,420.4 1,466.0 1,648.1", "assurance": { "level": "not_stated" }, "note": "Revised in the FY2026 report (footnote 21)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 1648.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Scope 3, by category | 1,420.4 1,466.0 1,648.1", "assurance": { "level": "not_stated" }, "note": "Revised in the FY2026 report (footnote 21)." },
+    { "metric": "ghg_scope3_c1", "year": 2026, "state": "disclosed", "value": 769, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 1: Purchased goods and services | 769.0 744.5 796.0", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c2", "year": 2026, "state": "disclosed", "value": 118.3, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 2: Capital goods | 118.3* 144.3⁺ 156.6⁺" },
+    { "metric": "ghg_scope3_c3", "year": 2026, "state": "disclosed", "value": 22.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 3: Fuel and energy-related activities | 22.1* 22.6⁺ 22.9⁺" },
+    { "metric": "ghg_scope3_c4", "year": 2026, "state": "disclosed", "value": 358, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 4: Upstream transportation and distribution 358.0 395.0 478.7", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c5", "year": 2026, "state": "disclosed", "value": 14.3, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 5: Waste generated in operations | 14.3 14.9 18.7", "assurance": { "level": "not_stated" }, "note": "Reported on a one-quarter lag (footnote 25)." },
+    { "metric": "ghg_scope3_c6", "year": 2026, "state": "disclosed", "value": 32.3, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 6: Business travel | 32.3 35.5 56.6", "assurance": { "level": "not_stated" }, "note": "Excludes bookings made outside the designated travel management agencies (footnote 26)." },
+    { "metric": "ghg_scope3_c7", "year": 2026, "state": "disclosed", "value": 27.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 7: Employee commuting 27.1 28.8 31.8", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c9", "year": 2026, "state": "disclosed", "value": 10.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 9: Downstream transportation and distribution 10.1 10.2 10.5", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c11", "year": 2026, "state": "disclosed", "value": 20.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 11: Use of sold products 20.1 21.3 21.2", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c12", "year": 2026, "state": "disclosed", "value": 44.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 12: End-of-life treatment of sold products 44.1 43.7 50.6", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c14", "year": 2026, "state": "disclosed", "value": 4.1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 14: Franchises | 4.1 4.5 3.8", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c15", "year": 2026, "state": "disclosed", "value": 1, "unit": "ktCO2e", "page": "PDF p.73", "reportedWording": "Category 15: Investments 1.0 0.8 0.8", "assurance": { "level": "not_stated" } },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 362, "unit": "GWh", "page": "PDF p.71", "reportedWording": "Total energy consumption within the organization 362.0* 388.8⁺ 382.0⁺", "note": "Printed as thousand MWh (= GWh). Fuel 176.7 + electricity 185.4." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 388.8, "unit": "GWh", "page": "PDF p.71", "reportedWording": "Total energy consumption within the organization 362.0* 388.8⁺ 382.0⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 382, "unit": "GWh", "page": "PDF p.71", "reportedWording": "Total energy consumption within the organization 362.0* 388.8⁺ 382.0⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.71", "reportedWording": "% Global electricity sourced from renewable electricity 100%* 100%⁺ 100%", "note": "Includes on-site solar, utility contracts, EACs and a VPPA (footnote 13)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.71", "reportedWording": "% Global electricity sourced from renewable electricity 100%* 100%⁺ 100%", "assurance": { "level": "not_stated" } },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 0.8, "unit": "million m3", "page": "PDF p.74", "reportedWording": "Withdrawal (Million cubic meters) | 0.8* 1.3⁺ 1.6⁺", "note": "Printed to one decimal. Covers 156 locations (15 manufacturing, 34 distribution, 7 innovation, 100 offices; footnote 29)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1.3, "unit": "million m3", "page": "PDF p.74", "reportedWording": "Withdrawal (Million cubic meters) | 0.8* 1.3⁺ 1.6⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1.6, "unit": "million m3", "page": "PDF p.74", "reportedWording": "Withdrawal (Million cubic meters) | 0.8* 1.3⁺ 1.6⁺", "assurance": { "level": "not_stated" } },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 0.2, "unit": "million m3", "page": "PDF p.74", "reportedWording": "Consumption (Million cubic meters) | 0.2* 0.1⁺ 0.2⁺" },
+    { "metric": "waste_total", "year": 2026, "state": "not_found", "page": "PDF p.75", "note": "No total waste is printed. The table gives hazardous waste (1.1 thousand t) and non-hazardous waste excluding reuse (17.9 thousand t) separately, for 40 locations only (footnote 33); not summed." },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "not_found", "page": "PDF p.75", "note": "No diversion rate printed in the waste table; only tonnages by management method." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2026, "state": "not_found", "page": "PDF p.77", "note": "Report prints '% Packaging that is recyclable' 67% for all product packaging, not a share of plastic packaging as the metric is defined; recorded as a gap." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2026, "state": "not_found", "page": "PDF p.77", "note": "No virgin plastic weight printed; only '% Non-virgin petroleum content in plastic packaging' 19% and total packaging weight 61.3 thousand t." }
+  ],
+  "targets": [
+    { "id": "elc-2030-scope12", "category": "emissions", "type": "absolute", "description": "By 2030, reduce absolute scope 1 and 2 GHG emissions by 50% from a fiscal 2018 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 61.5, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2026, "value": 44, "unit": "% reduction" }, "validation": "sbti_validated", "source": "estee-lauder-sis-2026", "page": "PDF p.40; progress pp.8, 45", "note": "Report states the science-based targets were validated by the SBTi in 2020 and revalidated in 2026 (p.40). Baseline recalculated in fiscal 2026; market-based." },
+    { "id": "elc-2030-scope3", "category": "emissions", "type": "absolute", "description": "By 2030, reduce absolute scope 3 GHG emissions by 30% from a fiscal 2018 baseline (categories 1, 2, 3, 4, 5, 11 and 12).", "scopes": ["3"], "baseline": { "year": 2018, "value": 1741.5, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2026, "value": 22.7, "unit": "% reduction" }, "validation": "sbti_validated", "source": "estee-lauder-sis-2026", "page": "PDF p.43; progress pp.8, 45", "note": "Updated in fiscal 2026 from a 60% per-revenue-unit target to a 30% absolute target; covers 96% of base year emissions (p.43)." },
+    { "id": "elc-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Continue to source 100% renewable electricity for direct operations each year.", "target": { "year": 2026, "value": 100, "unit": "%" }, "latest": { "year": 2026, "value": 100, "unit": "%" }, "validation": "not_stated", "source": "estee-lauder-sis-2026", "page": "PDF p.8" },
+    { "id": "elc-2030-water", "category": "water", "type": "absolute", "description": "By 2030, reduce absolute water withdrawal by at least 50% at direct manufacturing sites, focusing on high and extremely high water-stressed sites, from a fiscal 2019 baseline.", "baseline": { "year": 2019, "value": 1.6, "unit": "million m3" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2026, "value": 55, "unit": "% reduction" }, "validation": "not_stated", "source": "estee-lauder-sis-2026", "page": "PDF p.8; p.74", "note": "Manufacturing-site boundary only; baseline recalculated in fiscal 2026." },
+    { "id": "elc-2030-waste", "category": "waste", "type": "absolute", "description": "By 2030, reduce absolute waste by at least 15% from direct manufacturing and distribution sites, from a fiscal 2023 baseline.", "baseline": { "year": 2023 }, "target": { "year": 2030, "value": 15, "unit": "% reduction" }, "latest": { "year": 2026, "value": 33, "unit": "% reduction" }, "validation": "not_stated", "source": "estee-lauder-sis-2026", "page": "PDF p.8" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "estee-lauder-sis-2026", "page": "PDF p.2" },
+    { "name": "SASB", "source": "estee-lauder-sis-2026", "page": "PDF p.2" },
+    { "name": "TCFD", "source": "estee-lauder-sis-2026", "page": "PDF p.2" },
+    { "name": "TNFD", "source": "estee-lauder-sis-2026", "page": "PDF p.2" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2026, "kind": "ambiguous", "description": "Hazardous and non-hazardous waste are printed separately; non-hazardous excludes reuse and the data cover only 40 locations, so no total or diversion rate is recorded.", "source": "estee-lauder-sis-2026", "page": "PDF p.75" },
+    { "metric": "fb_recyclable_packaging_share", "year": 2026, "kind": "other", "description": "Recyclability (67%) is reported for all product packaging, not plastic packaging only.", "source": "estee-lauder-sis-2026", "page": "PDF p.77" }
+  ],
+  "comparabilityNotes": ["Scope 1, 2 and energy are for operational-control locations; water covers 156 locations and waste only 40 locations, so boundaries differ by metric.", "Scope 3 total is the printed total of the by-category table; only categories 2 and 3 carry the PwC assurance mark. Prior-year Scope 3 values were revised in the FY2026 report.", "Water, energy and Scope 1 and 2 targets use baselines that ELC recalculated in fiscal 2026.", "Fiscal year ends 30 June; palm oil data are calendar-year."]
+}

@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "schneider-electric",
+    "name": "Schneider Electric",
+    "legalName": "Schneider Electric SE",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "SU" }
+    ],
+    "hq": {
+      "city": "Rueil-Malmaison",
+      "country": "France",
+      "lat": 48.88,
+      "lon": 2.19
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Components & Equipment",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Universal Registration Document 2025 covers the year ended December 31, 2025 (GRI reporting period January 1 to December 31, 2025, PDF p.96)."
+    },
+    "website": "https://www.se.com",
+    "sustainabilityPage": "https://www.se.com/ww/en/about-us/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Universal Registration Document 2025 (English PDF, downloaded from download.schneider-electric.com; www.se.com pages returned HTTP 403 to curl, so the annual-reports page was read with WebFetch to find the link). ESRS E1 energy table (PDF p.151) and E1-6 GHG table (pp.152-153); renewable electricity, water and waste from the section 2.4.4.1 environmental indicator tables (pp.342-346), which cover entities under operational control integrated for more than two years (a scope that differs from the CSRD scope, p.342). Assurance reports pp.333-340. Printed page numbers equal PDF page numbers. Headquarters (35 rue Joseph Monier, Rueil-Malmaison) from the auditor's report (p.333); Euronext Paris listing and ISIN FR0000121972 (Euronext Paris, Compartment A) from p.599; the ticker is from the company's investor-relations share-information page, which shows it as 'SU.PA'.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "se-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers Audit and Forvis Mazars SA",
+      "scope": "Certification of the CSRD sustainability statements (section 2.2), limited assurance (PDF pp.333-335); PwC limited assurance on selected ESG information including water withdrawal, waste and Scope 1-3 KPIs (PDF pp.336-338)"
+    }
+  },
+  "sources": [
+    { "id": "se-urd-2025", "organisation": "Schneider Electric SE", "title": "Universal Registration Document 2025", "type": "annual_report", "url": "https://download.schneider-electric.com/files?p_Doc_Ref=2025-URD", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Filed with the AMF and published 2026-03-27 (annual reports page). Chapter 2 contains the CSRD sustainability statements (2.2) and the methodology, assurance and indicator tables (2.4). Printed page numbers equal PDF page numbers. Numbers use comma thousands separators." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "se-urd-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers Audit and Forvis Mazars SA", "scope": "Limited assurance certification of the CSRD sustainability statements and EU Taxonomy Article 8 information (PDF pp.333-335); PwC limited assurance on selected ESG information (pp.336-338) and reasonable assurance on SSE #1, SSE #3, measured energy, Scope 1 and market-based Scope 2 (pp.339-340)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 100309, "unit": "tCO2e", "page": "p.152", "reportedWording": "Gross Scope 1 GHG emissions (tCO2eq) 100,309 106,360", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers Audit", "scope": "KPI n°4, reasonable assurance report (PDF p.339)" } },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 106360, "unit": "tCO2e", "page": "p.152", "reportedWording": "Gross Scope 1 GHG emissions (tCO2eq) 100,309 106,360", "note": "Prior-year column of the 2025 report." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 23849, "unit": "tCO2e", "scope2Method": "market", "page": "p.152", "reportedWording": "Gross market-based Scope 2 GHG emissions (tCO2eq) 23,849 37,348", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers Audit", "scope": "KPI n°5, reasonable assurance report (PDF p.339)" } },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 37348, "unit": "tCO2e", "scope2Method": "market", "page": "p.152", "reportedWording": "Gross market-based Scope 2 GHG emissions (tCO2eq) 23,849 37,348" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 409343, "unit": "tCO2e", "scope2Method": "location", "page": "p.152", "reportedWording": "Gross location-based Scope 2 GHG emissions (tCO2eq) 409,343 433,505" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 433505, "unit": "tCO2e", "scope2Method": "location", "page": "p.152", "reportedWording": "Gross location-based Scope 2 GHG emissions (tCO2eq) 409,343 433,505" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 60581278, "unit": "tCO2e", "page": "p.152", "reportedWording": "Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 60,581,278 61,044,106", "note": "Location-based view of upstream Scope 3; the report also gives a market-based dual reporting of upstream categories in a separate section (p.153), not used here. Categories 8, 10, 13, 14 and 15 are printed as 0." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 61044106, "unit": "tCO2e", "page": "p.152", "reportedWording": "Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 60,581,278 61,044,106", "note": "Restated in the 2025 report: categories 11 (+5,676,390 tCO2e) and 12 (-281,471 tCO2e) restated for methodology and organisational scope (p.153)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 6358668, "unit": "tCO2e", "page": "p.152", "reportedWording": "1. Purchased goods and services 6,358,668" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 191616, "unit": "tCO2e", "page": "p.152", "reportedWording": "2. Capital goods 191,616" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 93228, "unit": "tCO2e", "page": "p.152", "reportedWording": "3. Fuel- and energy-related activities (not included in Scope 1 or Scope 2) 93,228" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 729064, "unit": "tCO2e", "page": "p.152", "reportedWording": "4. Upstream transportation and distribution 729,064" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 43367, "unit": "tCO2e", "page": "p.152", "reportedWording": "5. Waste generated in operations 43,367" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 162227, "unit": "tCO2e", "page": "p.152", "reportedWording": "6. Business traveling 162,227" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 177689, "unit": "tCO2e", "page": "p.152", "reportedWording": "7. Employee commuting 177,689" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "page": "p.152", "reportedWording": "8. Upstream leased assets 0 0", "note": "Printed as 0." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 581515, "unit": "tCO2e", "page": "p.152", "reportedWording": "9. Downstream transportation 581,515" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "page": "p.152", "reportedWording": "10. Processing of sold products 0 0", "note": "Printed as 0." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 47854575, "unit": "tCO2e", "page": "p.153", "reportedWording": "11. Use of sold products 47,854,575", "note": "Lifetime electricity use of products sold in the year, with forward-looking IEA grid-decarbonisation scenario factors (p.346 note 8)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 4389329, "unit": "tCO2e", "page": "p.153", "reportedWording": "12. End-of-life treatment of sold products 4,389,329", "note": "Mostly future release of SF6 contained in products sold in the year." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "page": "p.153", "reportedWording": "13. Downstream leased assets 0 0", "note": "Printed as 0." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "page": "p.153", "reportedWording": "14. Franchises 0 0", "note": "Printed as 0." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "page": "p.153", "reportedWording": "15. Investments 0 0", "note": "Printed as 0." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1429442, "unit": "MWh", "page": "p.151", "reportedWording": "TOTAL ENERGY CONSUMPTION (MWH) | (CALCULATED AS THE SUM OF LINES 6, 7, AND 11) 1,429,442 1,446,752", "note": "ESRS E1-5 table (LHV). The section 2.4 indicator table gives a different 'Estimated total energy consumption' of 1,187,120 MWh on the operational-control scope excluding fleet energy (p.344)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1446752, "unit": "MWh", "page": "p.151", "reportedWording": "(CALCULATED AS THE SUM OF LINES 6, 7, AND 11) 1,429,442 1,446,752" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 99, "unit": "%", "coverage": "Measured electricity on the environmental reporting scope (industrial sites >50 employees and tertiary sites >500 employees certified ISO 14001)", "consolidation": "operational_control", "page": "p.345", "reportedWording": "SSE #3 – Measured electricity sourced from | % 99% 96% 88% 85%", "note": "SSE #3 programme KPI; counts on-site renewables, PPAs, green tariffs and certificates (p.321). EACs are 52% of measured purchased renewable electricity (p.345).", "assurance": { "level": "reasonable", "provider": "PricewaterhouseCoopers Audit", "scope": "KPI n°2, reasonable assurance report (PDF p.339)" } },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 96, "unit": "%", "coverage": "Measured electricity on the environmental reporting scope", "consolidation": "operational_control", "page": "p.345", "reportedWording": "SSE #3 – Measured electricity sourced from | % 99% 96% 88% 85%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1944796, "unit": "m3", "consolidation": "operational_control", "coverage": "Estimated coverage 85% of water withdrawal; excludes 890,844 m3 withdrawn for cooling and returned without impact", "page": "p.344", "reportedWording": "303-3 Total water withdrawals (other than for cooling) m | 1,944,796 1,843,662", "note": "Section 2.4 indicator table: entities under operational control integrated for more than two years (p.342)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1843662, "unit": "m3", "consolidation": "operational_control", "coverage": "Estimated coverage 85% of water withdrawal; excludes cooling water returned without impact", "page": "p.344", "reportedWording": "303-3 Total water withdrawals (other than for cooling) m | 1,944,796 1,843,662" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "note": "No water consumption figure in the water indicator table (p.344) or the water section 2.3.1.2.8 (pp.282-283); only withdrawals are reported." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 138322, "unit": "t", "consolidation": "operational_control", "coverage": "Estimated coverage 88% of waste generation", "page": "p.343", "reportedWording": "306-3 Total waste generated metric tons 138,322 135,510", "note": "Non-hazardous 131,122 t and hazardous 7,200 t (p.343)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 135510, "unit": "t", "consolidation": "operational_control", "coverage": "Estimated coverage 88% of waste generation", "page": "p.343", "reportedWording": "306-3 Total waste generated metric tons 138,322 135,510" }
+  ],
+  "targets": [
+    { "id": "se-s12-2030", "category": "emissions", "type": "absolute", "description": "Reach 'Net-Zero ready' operations: reduce Scopes 1 and 2 emissions by 76% absolute from a 2021 baseline by 2030 (equivalent to -90% vs 2017) and neutralise residual emissions with carbon removal credits.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 76, "unit": "% reduction" }, "latest": { "year": 2025, "value": 57.5, "unit": "% reduction" }, "validation": "sbti_validated", "source": "se-urd-2025", "page": "p.127; latest p.345", "note": "Report states the 2030 Scope 1 and 2 targets are validated by the SBTi (1.5°C). Latest: market-based Scopes 1 and 2 'Absolute reduction vs base year (2021)' -57.5% (p.345)." },
+    { "id": "se-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce value chain (Scope 3) emissions by 25% absolute from a 2021 baseline by 2030, upstream and downstream.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 11.6, "unit": "% reduction" }, "validation": "sbti_validated", "source": "se-urd-2025", "page": "p.127; latest p.346", "note": "Validated by the SBTi as well-below 2°C aligned (p.127). The 2021 base year was recalculated in 2025 (p.346)." },
+    { "id": "se-netzero-2050", "category": "emissions", "type": "net_zero", "description": "Net-Zero across the entire value chain by 2050: reduce the 2021 footprint by an absolute 90% and neutralise residual emissions with high-quality carbon removals.", "scopes": ["1", "2", "3"], "baseline": { "year": 2021 }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "se-urd-2025", "page": "p.127", "note": "Report states the 2050 Net-Zero targets have been approved by the SBTi against its Corporate Net-Zero Standard." },
+    { "id": "se-re100-2030", "category": "energy", "type": "increase_to", "description": "RE100: source 100% of electricity from renewables by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 99, "unit": "%" }, "validation": "not_stated", "source": "se-urd-2025", "page": "p.148; p.127; latest p.345" },
+    { "id": "se-energy-efficiency-2030", "category": "energy", "type": "intensity", "description": "Improve energy efficiency by 10% by 2030 against a 2024 baseline, using EnPI-based normalised regression modelling.", "baseline": { "year": 2024 }, "target": { "year": 2030, "value": 10, "unit": "% improvement" }, "validation": "not_stated", "source": "se-urd-2025", "page": "p.151" },
+    { "id": "se-water-intensity-2030", "category": "water", "type": "intensity", "description": "Reduce water withdrawal intensity by 15% by 2030 compared to a 2025 baseline.", "baseline": { "year": 2025 }, "target": { "year": 2030, "value": 15, "unit": "% reduction" }, "validation": "not_stated", "source": "se-urd-2025", "page": "p.283" },
+    { "id": "se-waste-intensity-2030", "category": "waste", "type": "intensity", "description": "Reduce operational waste generation intensity by 15% by 2030 compared to a 2025 baseline; maintain Near Zero Waste to Landfill in industrial operations (at least 95% diversion from landfill).", "baseline": { "year": 2025 }, "target": { "year": 2030, "value": 15, "unit": "% reduction" }, "validation": "not_stated", "source": "se-urd-2025", "page": "p.173" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "CSRD sustainability statements (section 2.2), certified by the statutory auditors", "source": "se-urd-2025", "page": "p.333" },
+    { "name": "GRI", "detail": "Reported in accordance with the GRI Standards for January 1 to December 31, 2025", "source": "se-urd-2025", "page": "p.96" },
+    { "name": "SASB", "detail": "SASB correspondence table (Electrical & Electronic Equipment, RT-EE)", "source": "se-urd-2025", "page": "p.326" },
+    { "name": "TCFD", "detail": "TCFD correspondence table", "source": "se-urd-2025", "page": "p.328" }
+  ],
+  "dataGaps": [
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "Water consumption is not reported; only withdrawals (water indicator table and water section).", "source": "se-urd-2025", "page": "p.344; pp.282-283" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "No group-wide diversion rate for total waste is printed. The report gives 'Share of non-hazardous waste recovered or reduced' 96.7% (includes waste reduction) and 96.2% without waste reduction, for non-hazardous waste only; hazardous waste treatment routes are not split, so no total-waste rate was derived.", "source": "se-urd-2025", "page": "p.343" },
+    { "metric": "energy_total", "year": 2025, "kind": "boundary_mismatch", "description": "Two energy totals: ESRS E1-5 total 1,429,442 MWh (CSRD scope, p.151) and section 2.4 'Estimated total energy consumption' 1,187,120 MWh (operational-control scope integrated >2 years, fleet energy excluded, p.344). The ESRS figure is recorded.", "source": "se-urd-2025", "page": "p.151; p.344" }
+  ],
+  "comparabilityNotes": ["GHG and energy figures come from the CSRD sustainability statements (consolidated accounting perimeter); renewable electricity, water withdrawal and waste come from the section 2.4 indicator tables covering entities under operational control integrated for more than two years, with estimated coverage of 85% (water) and 88% (waste).", "The renewable electricity share (99%) is the SSE #3 programme KPI on measured electricity at the environmental reporting scope, and includes Energy Attribute Certificates (52% of measured purchased renewable electricity).", "Water withdrawal excludes cooling water withdrawn and returned without impact (890,844 m3 in 2025).", "Scope 3 category 11 uses lifetime emissions of products sold with forward-looking grid decarbonisation factors; 2024 categories 11 and 12 were restated in the 2025 report."]
+}

@@ -1,0 +1,97 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "sap",
+    "name": "SAP",
+    "legalName": "SAP SE",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "SAP" }
+    ],
+    "hq": {
+      "city": "Walldorf",
+      "country": "Germany",
+      "lat": 49.31,
+      "lon": 8.64
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Application Software",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Fiscal year = calendar year. Fiscal year 2025 = 1 January to 31 December 2025 (assurance report, PDF p.31)."
+    },
+    "website": "https://www.sap.com",
+    "sustainabilityPage": "https://www.sap.com/integrated-reports/2025/en/csrd.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "All values from the Group Sustainability Statement (ESRS) in the SAP Integrated Report 2025: GHG table PDF p.141, energy PDF pp.142-143, water PDF p.119, e-waste PDF pp.147-150, methodology PDF pp.130-134, assurance PDF pp.31-32 and p.103. The companion Integrated Report data workbook (xlsx) was inspected for PUE (none) but not used for values.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "sap-ir-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "BDO AG Wirtschaftsprüfungsgesellschaft",
+      "scope": "Limited assurance on the Group Sustainability Statement (CSRD/ESRS), FY2025 (PDF p.31)."
+    }
+  },
+  "sources": [
+    { "id": "sap-ir-2025", "organisation": "SAP SE", "title": "SAP Integrated Report 2025 (including the Group Sustainability Statement)", "type": "integrated_report", "url": "https://www.sap.com/docs/download/investors/2025/sap-2025-integrated-report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "327 pages; printed page numbers ('141/327') match PDF pages. GHG figures are in kilotons CO2e, comma thousands separators. curl to sap.com returned 403; the local copy was downloaded from SAP's IR document host (irpages2.eqs.com/download/companies/sap/Annual Reports/DE0007164600-JA-2025-EQ-E-00.pdf) and is byte-identical (same SHA-256 and size) to the sap.com file as fetched in the built-in browser." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "integrated_report", "source": "sap-ir-2025", "assurance": { "level": "limited", "provider": "BDO AG Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance on the Group Sustainability Statement; reasonable assurance (ISAE 3000 Revised) on selected KPIs: Scope 1, Scope 2 (location- and market-based), Scope 3 upstream (location- and market-based), Scope 3 downstream, gross GHG emissions (location-based), carbon credits, renewable energy, total energy consumption, e-waste (PDF pp.31, 103)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 92, "unit": "ktCO2e", "page": "PDF p.141", "assurance": { "level": "reasonable", "provider": "BDO AG Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance KPI (PDF pp.31, 103)." }, "reportedWording": "Scope 1 GHG Emissions | 92 109 –16% 112", "trendBreak": true, "note": "Excludes Taulia and Volume Integration (footnote 2). Colocation-related emissions were reclassified from Scopes 1 and 2 to Scope 3 category 8 in 2025 (PDF p.139)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 109, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "Scope 1 GHG Emissions | 92 109", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 90, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.141", "assurance": { "level": "reasonable", "provider": "BDO AG Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance KPI (PDF pp.31, 103)." }, "reportedWording": "Scope 2 GHG Emissions (location-based) | 90 120 –25% 129", "trendBreak": true, "note": "Colocation data-center electricity was reclassified from Scope 2 to Scope 3 category 8 in 2025 (PDF pp.133, 139); the report does not say whether the 2024 comparative was restated." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 120, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.141", "reportedWording": "Scope 2 GHG Emissions (location-based) | 90 120" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.141", "assurance": { "level": "reasonable", "provider": "BDO AG Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance KPI (PDF pp.31, 103)." }, "reportedWording": "Scope 2 GHG Emissions (market-based) | 1 1 50% 1", "trendBreak": true, "note": "Rounded to whole kilotons (the printed change of 50% shows the underlying values differ). Electricity covered by unbundled EACs (PDF pp.143-144)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.141", "reportedWording": "Scope 2 GHG Emissions (market-based) | 1 1" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 6239, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "Total gross indirect Scope 3 GHG Emissions Upstream | 6,239 | and Downstream (market-based)", "trendBreak": true, "note": "Market-based total. Location-based total is 6,264 kt. Components (Scope 3 upstream and downstream) are reasonable-assurance KPIs; the total line itself is not listed. Categories reported: 1, 2, 3, 5, 6, 7, 8, 11. Categories 3 and 5 were split out of category 1 and colocation electricity moved into category 8 from 2025 (PDF pp.132-133)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 6758, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "6,264 6,758 –7% 6,819 | and Downstream (location-based)", "note": "Printed only on the location-based line; no market-based total is given for 2024. The 2024 column has no category 3, 5 or 8 values, so it is not on the same category basis as 2025." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 902, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "1 – Purchased goods and services | 902 962 –6% 907", "note": "Excludes Taulia, Emarsys and Volume Integration (footnote 3)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 188, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "2 – Capital goods | 188 204 –8% 178" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 36, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "3 – Fuel- and energy-related activities (market-based) 36", "note": "Market-based, consistent with the market-based Scope 3 total. Location-based: 53 kt. Reported separately from 2025 (previously in category 1)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "5 – E-waste generated in operations 0", "note": "Rounded to whole kilotons. Covers e-waste only." },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 134, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "6 – Business travel | 134 108 24% 83" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 45, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "7 – Employee commuting 45 18 150% 18", "note": "Based on a new commuting survey in Q4 2025 (PDF p.133)." },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 24, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "8 – Upstream leased assets (market-based) 24", "note": "Market-based; colocation data centers, reclassified from Scope 2 in 2025. Location-based: 32 kt." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 4910, "unit": "ktCO2e", "page": "PDF p.141", "reportedWording": "11 – Use of sold products 4,910 5,465 –10% 5,633", "note": "Customers' on-premise SAP solutions with active maintenance agreements (PDF p.134)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 610700, "unit": "MWh", "page": "PDF p.142", "assurance": { "level": "reasonable", "provider": "BDO AG Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance KPI (PDF pp.31, 103)." }, "reportedWording": "Total Energy Consumption | 610,700 757,900", "trendBreak": true, "note": "Rounded to 100 MWh; excludes Taulia and Volume Integration. The 2025 line items no longer include colocation electricity (reclassified to Scope 3 in 2025)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 757900, "unit": "MWh", "page": "PDF p.142", "reportedWording": "Total Energy Consumption | 610,700 757,900", "note": "The printed 2024 renewable column (310,000 MWh) exceeds the sum of the 2024 renewable line items shown (about 222,300 MWh incl. self-generation), so the 2024 total appears to include energy not broken out in the 2025 table; see data gaps." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "status": "derived", "page": "PDF pp.142-143", "note": "Derived: all purchased electricity lines (office buildings 108,900; own data centers 97,100; e-mobility 24,400 MWh) are in the renewable column with 0 MWh from fossil or nuclear sources (PDF p.142). Renewable status rests on unbundled EACs (100% of contractual instruments, PDF p.144). Colocation electricity is excluded (Scope 3 category 8). The report states all offices and own data centers run on 100% renewable electricity (PDF p.139)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 746, "unit": "thousand m3", "page": "PDF p.119", "coverage": "Offices and own data centers", "reportedWording": "In 2025, water withdrawn in our offices and our own data centers was 746 thousand cubic meters", "note": "Narrative figure in the materiality section; water is assessed as not material under ESRS and no water data table is given." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 682, "unit": "thousand m3", "page": "PDF p.119", "coverage": "Offices and own data centers", "reportedWording": "2024: 682 thousand cubic meters" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_disclosed", "page": "PDF p.202", "note": "ESRS datapoint index marks 'E3-4 Total water consumption' as 'Not material'; no consumption figure in the report." },
+    { "metric": "waste_total", "year": 2025, "state": "not_disclosed", "page": "PDF p.147", "note": "SAP states general waste management 'is not material for reporting and is therefore excluded'. Only e-waste (WEEE) is reported: 797 t in 2025 (793 t in 2024), of which 764 t diverted from disposal (PDF p.150)." },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "not_found", "page": "PDF pp.133-134", "note": "No PUE value for SAP's data centers. 'PUE' appears only in methodology text (PUE factors used to estimate colocation electricity and customer on-premise emissions, PDF pp.133-134). Searched the full report text and the Integrated Report 2025 data workbook (sap-2025-integrated-report-data.xlsx) on sap.com: no PUE." }
+  ],
+  "targets": [
+    { "id": "sap-net-zero-2030", "category": "emissions", "type": "net_zero", "description": "Reduce gross GHG emissions (market-based) across the value chain (Scopes 1, 2 and 3) by at least 90% by 2030 versus 2023 and reach net zero, neutralising residual emissions with at most 10% carbon removals.", "scopes": ["1", "2", "3"], "baseline": { "year": 2023, "value": 6932, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 6332, "unit": "ktCO2e" }, "validation": "sbti_validated", "source": "sap-ir-2025", "page": "PDF p.135; values PDF p.141", "note": "Report says the target 'has been validated and approved by the Science Based Targets initiative (SBTi)' (PDF p.135). Baseline and latest are gross GHG emissions (market-based) from the GHG table (PDF p.141); the target table quotes the baseline as 6.9 million tons." },
+    { "id": "sap-zero-ewaste-2030", "category": "waste", "type": "increase_to", "description": "Zero e-waste in own operations by 2030: continue diverting more than 90% of e-waste generated by SAP-operated data centers and facilities from incineration and landfill.", "target": { "year": 2030, "value": 90, "unit": "% e-waste diverted" }, "validation": "self_declared", "source": "sap-ir-2025", "page": "PDF p.148", "note": "Voluntary relative target applied annually, without a base year. Covers e-waste only." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Group Sustainability Statement prepared under ESRS (CSRD)", "source": "sap-ir-2025", "page": "PDF p.2" },
+    { "name": "TCFD", "detail": "TCFD recommended disclosures embedded on the Integrated Report homepage; TCFD risk categories used in climate scenario analysis", "source": "sap-ir-2025", "page": "PDF p.2; PDF p.117" }
+  ],
+  "initiatives": [
+    { "name": "RE100", "detail": "Offices and own data centers on 100% renewable electricity since 2014, in line with the RE100 commitment", "source": "sap-ir-2025", "page": "PDF p.139" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "General (non-electronic) waste is excluded as not material; only e-waste (797 t) is reported, so no total waste or group waste diversion rate is available.", "source": "sap-ir-2025", "page": "PDF pp.147, 150" },
+    { "metric": "sw_datacenter_pue", "year": 2025, "kind": "missing", "description": "No data-center PUE disclosed, although PUE factors are used internally for emissions estimates.", "source": "sap-ir-2025", "page": "PDF pp.133-134" },
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "boundary_mismatch", "description": "2024 Scope 3 total (6,758 kt) is printed only on the location-based line and lacks categories 3, 5 and 8, which were introduced or reclassified in 2025; 2025 and 2024 Scope 3 totals are not on the same basis.", "source": "sap-ir-2025", "page": "PDF pp.132-133, 141" },
+    { "metric": "energy_total", "year": 2024, "kind": "ambiguous", "description": "The 2024 renewable energy column (310,000 MWh) is larger than the sum of its printed 2024 line items; the gap (about 88,000 MWh) is not explained and is likely colocation electricity reclassified in 2025. Whether 2024 comparatives were restated for the reclassification is not stated.", "source": "sap-ir-2025", "page": "PDF pp.139, 142" },
+    { "kind": "other", "description": "Only the NYSE ADR listing (NYSE: SAP) was confirmed on SAP's investor pages; the report states the ordinary shares are listed on the Frankfurt Stock Exchange (PDF p.39) but gives no ticker, so no Frankfurt ticker is recorded.", "source": "sap-ir-2025", "page": "PDF p.39" }
+  ],
+  "comparabilityNotes": ["GHG figures are in kilotons and rounded; Scope 2 market-based is 1 kt in both years because electricity is covered by unbundled EACs.", "In 2025 SAP reclassified colocation data-center emissions from Scopes 1 and 2 to Scope 3 category 8 and split categories 3 and 5 out of category 1; 2025 Scope 1, Scope 2, Scope 3 and energy figures are flagged as trend breaks.", "Scope 3 total recorded for 2025 is the market-based figure (6,239 kt); the location-based total is 6,264 kt.", "Water withdrawal covers offices and own data centers only and comes from narrative text; waste covers e-waste only and no total is recorded."]
+}

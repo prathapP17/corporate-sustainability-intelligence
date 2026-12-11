@@ -1,0 +1,87 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "repsol",
+    "name": "Repsol",
+    "legalName": "Repsol, S.A.",
+    "listings": [
+      { "exchange": "BME (Madrid)", "ticker": "REP" }
+    ],
+    "hq": {
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Integrated oil and gas, refining, chemicals and low-carbon energy",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"],
+      "classificationNote": "Repsol is an integrated energy company (upstream exploration and production, refining, chemicals, low-carbon generation and retail). EM-RM is used as the closest SASB industry; upstream (EM-EP) and midstream activities are also material."
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 Consolidated Management Report (integrating the CSRD/ESRS sustainability statement) covers the year ended 31 December 2025."
+    },
+    "website": "https://www.repsol.com",
+    "sustainabilityPage": "https://www.repsol.com/en/sustainability/index.cshtml"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2025 Consolidated Management Report (integrated, with ESRS sustainability statement): E1-5 energy PDF p.119, E1-6 emissions PDF p.120, E3-4 water PDF p.136, targets PDF p.115. Waste (ESRS E5-5) is marked non-material; no total waste or renewable-electricity share found. Printed page = PDF page minus 3.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "repsol-imr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "repsol-imr-2025", "organisation": "Repsol, S.A.", "title": "2025 Consolidated Management Report (integrated financial and sustainability information)", "type": "annual_report", "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/informes-anuales/2025/consolidated-management-report-2025.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Citations use PDF pages; printed page numbers are PDF minus 3. Decimal point notation; emissions in MtCO2e to one decimal." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "repsol-imr-2025", "assurance": { "level": "not_stated" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 14.2, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "Gross Scope 1 GHG emissions (MtCO2e) 14.2 14.6 -3% 22.0 13.5 13.7 -1%", "note": "ESRS perimeter (100% of operated assets plus equity share of non-operated JOAs). Operational perimeter (operated assets only) is 13.5 MtCO2e." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 14.6, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "Gross Scope 1 GHG emissions (MtCO2e) 14.2 14.6 -3% 22.0 13.5 13.7 -1%", "note": "2024 recalculated to the ESRS perimeter in the 2025 report." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 0.4, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.120", "reportedWording": "Market-based gross Scope 2 GHG ... 0.4 0.3 27% 0.4 0.4 0.3 21%", "note": "ESRS perimeter, printed to one decimal." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.120", "reportedWording": "Market-based gross Scope 2 GHG ... 0.4 0.3 27% 0.4 0.4 0.3 21%" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.120", "reportedWording": "Location-based gross Scope 2 GHG ... 0.3 0.3 -4% 0.4 0.3 0.3 -11%", "note": "ESRS perimeter, printed to one decimal." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.120", "reportedWording": "Location-based gross Scope 2 GHG ... 0.3 0.3 -4% 0.4 0.3 0.3 -11%" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 189.3, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "Total Scope 3 GHG emissions 189.3 195.9 -3% 189.3 195.9 -3%", "note": "Includes non-material categories (6.1 MtCO2e) calculated in 2024 and refreshed every 3 years." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 195.9, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "Total Scope 3 GHG emissions 189.3 195.9 -3% 189.3 195.9 -3%" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 12.4, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "12.4 11.1 12% 12.4 11.1 12%" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 170.8, "unit": "MtCO2e", "page": "PDF p.120", "reportedWording": "170.8 178.7 -4% 170.8 178.7 -4%" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 53.7, "unit": "million MWh", "page": "PDF p.119", "reportedWording": "Total energy consumption ... 53.7 52.6", "note": "Table header 'MWh x 10^6'. Total energy consumption from activities; excludes non-operated JOA energy (2.7)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 52.6, "unit": "million MWh", "page": "PDF p.119", "reportedWording": "Total energy consumption ... 53.7 52.6" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.119", "note": "E1-5 gives renewable energy share of total energy (1.3%) and purchased renewable electricity/heat/steam (0.6 million MWh) but no renewable share of electricity; no total electricity consumption printed (PDF pp.119, 136)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF p.136", "note": "E3-4 reports total water consumption, reuse and recycling; only freshwater withdrawal from conventional sources for two target scopes (Iberian refining and chemicals 39.7 Hm3; Marcellus 0.27 Hm3), not a group total (PDF pp.52, 135-136)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 24580914, "unit": "m3", "page": "PDF p.136", "reportedWording": "Total water consumption (m ) 24,580,914 29,243,755", "note": "Report states consumption is partly estimated from production for some assets." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 29243755, "unit": "m3", "page": "PDF p.136", "reportedWording": "Total water consumption (m ) 24,580,914 29,243,755" },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "page": "PDF p.252", "note": "ESRS E5-5 waste datapoints are marked 'Non-material' (PDF p.252); no total waste figure found in the E5 section (PDF pp.154-157)." }
+  ],
+  "targets": [
+    { "id": "repsol-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions (operated assets) 55% by 2030 compared with 2016.", "scopes": ["1", "2"], "baseline": { "year": 2016 }, "target": { "year": 2030, "value": 55, "unit": "% reduction" }, "latest": { "year": 2025, "value": 45.2, "unit": "% reduction" }, "validation": "not_stated", "source": "repsol-imr-2025", "page": "PDF p.115" },
+    { "id": "repsol-2030-scope123", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1, 2 and 3 (category 11) emissions 20% by 2030 compared with 2018.", "scopes": ["1", "2", "3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 20, "unit": "% reduction" }, "latest": { "year": 2025, "value": 17.4, "unit": "% reduction" }, "validation": "not_stated", "source": "repsol-imr-2025", "page": "PDF p.115" },
+    { "id": "repsol-net-zero-2050", "category": "emissions", "type": "net_zero", "description": "Net zero emissions by 2050.", "target": { "year": 2050 }, "validation": "not_stated", "source": "repsol-imr-2025", "page": "PDF p.112" },
+    { "id": "repsol-freshwater-iberia-2050", "category": "water", "type": "absolute", "description": "Net zero freshwater withdrawal from conventional sources at Refining and Chemicals facilities on the Iberian Peninsula by 2050 (-30% by 2035 vs 2022).", "baseline": { "year": 2022 }, "target": { "year": 2035, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 10.4, "unit": "% reduction" }, "validation": "not_stated", "source": "repsol-imr-2025", "page": "PDF p.136" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statement prepared under CSRD and ESRS", "source": "repsol-imr-2025", "page": "PDF p.2" },
+    { "name": "TNFD", "detail": "Used as a reference for nature-related analysis", "source": "repsol-imr-2025", "page": "PDF p.50" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "Waste datapoints (ESRS E5-5) are listed as non-material; no waste total in the report.", "source": "repsol-imr-2025", "page": "PDF p.252" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "No group total water withdrawal printed; only water consumption and site-scope freshwater withdrawal.", "source": "repsol-imr-2025", "page": "PDF p.136" },
+    { "metric": "ghg_scope1", "year": 2025, "kind": "ambiguous", "description": "Two perimeters are published: ESRS (14.2 MtCO2e, incl. non-operated JOA share) and operational (13.5). ESRS perimeter recorded. Assurance: PwC limited assurance covers the Law 11/2018 non-financial information table; which indicators are covered is not mapped here.", "source": "repsol-imr-2025", "page": "PDF p.120" }
+  ],
+  "comparabilityNotes": ["Emissions are printed in MtCO2e to one decimal, so Scope 2 values (0.3-0.4) carry large rounding uncertainty.", "Group emissions use the ESRS perimeter (operated assets 100% plus equity share of non-operated JOAs); targets use the operational perimeter.", "Repsol is integrated (upstream, refining, chemicals, power, retail); compare with refiners with care."]
+}

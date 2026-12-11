@@ -1,0 +1,96 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "amd",
+    "name": "AMD",
+    "legalName": "Advanced Micro Devices, Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "AMD" }
+    ],
+    "hq": {
+      "city": "Santa Clara",
+      "country": "United States",
+      "lat": 37.35,
+      "lon": -121.96
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Semiconductors (fabless)",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "12-27",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends on the last Saturday of December. FY2025 = 29 Dec 2024 to 27 Dec 2025 (PDF p.97). Where fiscal-year data are not readily available, calendar-year data are used as a proxy."
+    },
+    "website": "https://www.amd.com",
+    "sustainabilityPage": "https://www.amd.com/en/corporate/corporate-responsibility.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Environmental Performance Indicators in the CR Data Tables (PDF p.100) of the AMD 2025-26 Corporate Responsibility Report; methodology and assurance from PDF pp.97-98 and endnotes; goals from pp.10, 30, 33 and endnote xxii.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "amd-cr-2025-26",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "not named in the report text",
+      "scope": "Select 2025 data incl. Scope 1 and 2 GHG emissions (ISAE 3000 Revised)"
+    }
+  },
+  "sources": [
+    { "id": "amd-cr-2025-26", "organisation": "Advanced Micro Devices, Inc.", "title": "2025-26 Corporate Responsibility Report (fiscal year 2025)", "type": "sustainability_report", "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers. The CR Data Tables are a two-column layout; text extraction scrambles the rows, so values were matched against each other (see notes on water and waste)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "amd-cr-2025-26", "assurance": { "level": "limited", "scope": "ISAE 3000 Revised limited assurance for select 2025 data: Scope 1 and 2 GHG emissions and goal progress, Scope 3 business travel (Category 6), and CR goals except the 2030 supply chain carbon intensity goal. 2024 base-year Scope 3 Category 1 data also had limited assurance (PDF p.97)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 13586, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "Scope 1 Emissions | 10,008 | 12,419 | 13,586", "note": "Printed unit mtCO2e (metric tons CO2e)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 12419, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "Scope 1 Emissions | 10,008 | 12,419 | 13,586" },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 10008, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "Scope 1 Emissions | 10,008 | 12,419 | 13,586" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 29386, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.100", "reportedWording": "Scope 2 Market-based Emissions | 36,597 | 31,771 | 29,386" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 31771, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.100", "reportedWording": "Scope 2 Market-based Emissions | 36,597 | 31,771 | 29,386" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 36597, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.100", "reportedWording": "Scope 2 Market-based Emissions | 36,597 | 31,771 | 29,386" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 106678, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.100", "reportedWording": "Scope 2 Location-based Emissions | 80,839 | 91,579 | 106,678" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 91579, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.100", "reportedWording": "Scope 2 Location-based Emissions | 80,839 | 91,579 | 106,678" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 24078447, "unit": "tCO2e", "page": "PDF p.100", "assurance": { "level": "limited", "provider": "not named in the report text", "scope": "Only Scope 3 Category 6 (business travel) and 2024 base-year Category 1 are assured; the total is an estimate." }, "reportedWording": "Estimated Scope 3 Emissions | 23,126,774 | 24,622,646 | 24,078,447", "note": "Printed as 'Estimated Scope 3 Emissions'. Upstream 3,567,034 (includes supply chain) + downstream 20,511,412 (includes product use). Part of the supply chain data uses spend-based estimates and 2024 supplier data with 2025 spend, so 2025 figures are preliminary (PDF p.98). Values in italics are adjusted versus earlier reports." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 24622646, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "Estimated Scope 3 Emissions | 23,126,774 | 24,622,646 | 24,078,447" },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 23126774, "unit": "tCO2e", "page": "PDF p.100", "reportedWording": "Estimated Scope 3 Emissions | 23,126,774 | 24,622,646 | 24,078,447" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 299, "unit": "GWh", "page": "PDF p.100", "reportedWording": "Total Absolute Energy Use | 233 | 264 | 299", "note": "Printed total. Direct energy 29 GWh + electricity 262 GWh sums to 291, not 299; the report does not explain the difference. Report says global energy use rose 13% from 2024 to 2025 (PDF p.33)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 264, "unit": "GWh", "page": "PDF p.100", "reportedWording": "Total Absolute Energy Use | 233 | 264 | 299" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 233, "unit": "GWh", "page": "PDF p.100", "reportedWording": "Total Absolute Energy Use | 233 | 264 | 299" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 58, "unit": "%", "page": "PDF p.100", "reportedWording": "% of Total Electricity Use from Renewable Sources | 46% | 50% ... 58%", "note": "Renewable electricity 153 GWh of 262 GWh total electricity; also stated on PDF p.33 ('equaling 58% of our total global electricity use')." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 50, "unit": "%", "page": "PDF p.100", "reportedWording": "% of Total Electricity Use from Renewable Sources | 46% | 50%" },
+    { "metric": "renewable_electricity_share", "year": 2023, "state": "disclosed", "value": 46, "unit": "%", "page": "PDF p.100", "reportedWording": "% of Total Electricity Use from Renewable Sources | 46% | 50%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 266, "unit": "ML", "page": "PDF p.100", "reportedWording": "Water Withdrawal (million liters) | 266", "note": "Printed unit million liters. In the scrambled table the 2025 column is taken as 266 because water discharge 234 + consumption 32 = 266; the other two printed values (225, 267) cannot be assigned to 2023/2024 with certainty, so prior years are not recorded. 2025 consumption and discharge are modelled estimates (consumptive factor 12%, PDF p.98)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 32, "unit": "ML", "page": "PDF p.100", "reportedWording": "Total Water Consumption (million liters) | n/a | n/a | 32", "note": "Estimated using a 12% consumptive factor (PDF p.98); 2023 and 2024 n/a." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 1545, "unit": "t", "page": "PDF p.100", "reportedWording": "Renewable Electricity Use | 94 | 118 | 153 | 1,348 | 1,564 | 1,545", "note": "Row 'Total Waste Generated (non-hazardous and hazardous) (metric tons)'. The extraction merges this row with the renewable electricity row; the series 1,348 / 1,564 / 1,545 is read as 2023 / 2024 / 2025 and cross-checked against the printed waste per revenue (0.06 / 0.06 / 0.04 per US$ million: 1,545 / 34,639 = 0.045)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 1564, "unit": "t", "page": "PDF p.100", "reportedWording": "Renewable Electricity Use | 94 | 118 | 153 | 1,348 | 1,564 | 1,545", "note": "Cross-check: 1,564 / 25,785 = 0.06 per US$ million." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 1348, "unit": "t", "page": "PDF p.100", "reportedWording": "Renewable Electricity Use | 94 | 118 | 153 | 1,348 | 1,564 | 1,545", "note": "Cross-check: 1,348 / 22,680 = 0.06 per US$ million." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF p.100", "note": "Searched the CR Data Tables (PDF p.100) and environmental section; no overall diversion rate found in the data tables." },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "not_disclosed", "page": "PDF p.116", "note": "SASB index states AMD does not separately report emissions from perfluorinated compounds due to low usage." }
+  ],
+  "targets": [
+    { "id": "amd-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions from AMD operations by 50% (market-based) from 2020 to 2030; 30% achieved in 2025.", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 61754, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 30, "unit": "% reduction" }, "validation": "self_declared", "source": "amd-cr-2025-26", "page": "PDF p.33; endnotes PDF p.34 (xxi, xxii)", "note": "Report calls it a science-based target aligned with a 1.5 degC scenario but states it is not formally validated by SBTi. Baseline 2020 revised for the Xilinx and Pensando acquisitions (PDF p.97)." },
+    { "id": "amd-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Increase renewable electricity sourcing through 2030 to 100%.", "target": { "year": 2030, "value": 100, "unit": "% of electricity" }, "latest": { "year": 2025, "value": 58, "unit": "% of electricity" }, "validation": "not_stated", "source": "amd-cr-2025-26", "page": "PDF p.33", "note": "Revised 2020 baseline 28% (PDF p.33)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Report prepared in accordance with the GRI Standards; GRI content index", "source": "amd-cr-2025-26", "page": "PDF p.97" },
+    { "name": "TCFD", "detail": "Climate-related disclosures aligned with the final TCFD recommendations; TCFD index", "source": "amd-cr-2025-26", "page": "PDF p.97" },
+    { "name": "SASB", "detail": "SASB Semiconductor standard index", "source": "amd-cr-2025-26", "page": "PDF p.115" },
+    { "name": "CDP", "detail": "Reports annually to CDP on climate change and water", "source": "amd-cr-2025-26", "page": "PDF p.97" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2024, "kind": "ambiguous", "description": "The water withdrawal row prints 266, 225 and 267 across the three year columns in a scrambled layout; only 2025 (266) can be confirmed from discharge plus consumption. 2023 and 2024 values are not assigned.", "source": "amd-cr-2025-26", "page": "PDF p.100" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Scope 3 category breakdown (cat. 1-15) is not tabulated in the data tables; only upstream and downstream subtotals and an estimated total are printed. Supply chain figures are preliminary and partly spend-based.", "source": "amd-cr-2025-26", "page": "PDF p.98, p.100" },
+    { "metric": "energy_total", "year": 2025, "kind": "ambiguous", "description": "Printed total energy (299 GWh) is 8 GWh higher than direct energy (29) plus electricity (262).", "source": "amd-cr-2025-26", "page": "PDF p.100" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "No overall waste diversion rate found in the data tables.", "source": "amd-cr-2025-26", "page": "PDF p.100" }
+  ],
+  "comparabilityNotes": ["AMD is fabless: operational Scope 1 and 2, energy, water and waste cover AMD's own offices, labs and sites under operational control; manufacturing by foundries and assembly suppliers is in Scope 3 (Category 1).", "The 2020 base year for Scope 1 and 2 was revised after the 2022 Xilinx and Pensando acquisitions; italic values in the data tables are adjusted versus earlier reports.", "Water consumption and discharge for 2025 are modelled from a 12% consumptive factor, not metered.", "Fiscal year ends the last Saturday of December; calendar-year data are used as a proxy where fiscal-year data are unavailable."]
+}

@@ -1,0 +1,97 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "lyondellbasell",
+    "name": "LyondellBasell",
+    "legalName": "LyondellBasell Industries N.V.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "LYB" }
+    ],
+    "hq": {
+      "city": "Houston",
+      "country": "United States",
+      "lat": 29.76,
+      "lon": -95.37
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Commodity Chemicals",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"],
+      "classificationNote": "LYB also had a Refining segment (Houston refinery). It ceased crude oil refining operations there in Q1 2025 and reports refining as a discontinued operation (report PDF p.9, p.44, p.132). Kept as RT-CH only; 2024 and earlier figures include the refinery, 2025 includes it only for part of Q1."
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Sustainability Report 2025 covers January 1 to December 31, 2025 (PDF p.3)."
+    },
+    "website": "https://www.lyondellbasell.com",
+    "sustainabilityPage": "https://www.lyondellbasell.com/en/sustainability/reporting/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Sustainability Report 2025 (covering 2025): GHG and energy overview (printed p.43, PDF p.45), goals (PDF p.20), management assertion (PDF pp.121-124) and Additional data tables (printed pp.131-135, PDF pp.133-137). The 2025 performance-data workbook and ESG reporting indices from lyondellbasell.com were downloaded for cross-checking; values are cited to the PDF report. Listing and HQ city confirmed from SEC EDGAR company data (NYSE: LYB; business address Houston, TX); the report refers to its 'Houston headquarters' (PDF p.64).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "lyb-sr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "scope": "Review engagement (AICPA AT-C 105 and AT-C 210) of management's assertion on GHG emissions (scope 1, 2 and scope 3 categories 1, 11, 12, 15) and energy consumption and mix metrics, employee demographics and health and safety metrics for 2025 (PDF pp.120-124). Provider name not present in the PDF text layer."
+    }
+  },
+  "sources": [
+    { "id": "lyb-sr-2025", "organisation": "LyondellBasell Industries N.V.", "title": "Sustainability Report 2025: Vision to Value: Maintaining Our Focus (covering calendar year 2025)", "type": "sustainability_report", "url": "https://s204.q4cdn.com/455115734/files/doc_financials/2025/ar/LYB_Sustainability_Report_2025.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Hosted on LYB's investor-relations CDN (q4cdn), linked from investors pages. PDF page = printed page + 2. GHG figures in million metric tons CO2e, energy in million MWh, water in million m3, waste in thousand metric tons." },
+    { "id": "lyb-esg-indices-2025", "organisation": "LyondellBasell Industries N.V.", "title": "ESG reporting indices 2025 (GRI and SASB indices)", "type": "other", "url": "https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/report-docs/2025-lyb-esg-reporting-indices.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "GRI index (with reference to GRI Standards) and SASB Chemicals index; references pages of the Sustainability Report." },
+    { "id": "lyb-perf-data-2025", "organisation": "LyondellBasell Industries N.V.", "title": "2025 Sustainability Report performance data (Excel)", "type": "esg_data_book", "url": "https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/report-docs/2025-lyb-performance-data.xlsx", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Same figures as the report tables; used only for cross-checking (no values cited to it)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "lyb-sr-2025", "assurance": { "level": "limited", "scope": "Review (limited assurance) under AICPA AT-C 210 of GHG emissions and energy consumption and mix, employee demographics and health and safety metrics, report dated April 13, 2026 (PDF p.120). Provider name not legible in the PDF text layer." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 12.9, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "reportedWording": "Gross scope 1 GHG emissions | 15.6 | 15.4 | 15.0 | 12.9", "note": "Million metric tons CO2e. 16% of scope 1 comes from sources under the EU ETS (PDF p.45)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 15, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "Gross scope 1 GHG emissions | 15.6 | 15.4 | 15.0 | 12.9", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 6, "unit": "MtCO2e", "scope2Method": "market", "page": "p.43 (PDF p.45)", "reportedWording": "Gross market-based scope 2 GHG emissions | 7.6 | 7.0 | 7.1 | 6.0" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 7.1, "unit": "MtCO2e", "scope2Method": "market", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "Gross market-based scope 2 GHG emissions | 7.6 | 7.0 | 7.1 | 6.0" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 6, "unit": "MtCO2e", "scope2Method": "location", "page": "p.43 (PDF p.45)", "reportedWording": "Gross location-based scope 2 GHG emissions | 7.1 | 7.1 | 7.2 | 6.0" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 7.2, "unit": "MtCO2e", "scope2Method": "location", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "Gross location-based scope 2 GHG emissions | 7.1 | 7.1 | 7.2 | 6.0" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 75.6, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "Full scope 3 GHG emissions inventory | 105.9 | 119.0 | 118.5 | 75.6", "note": "Full inventory of all calculated categories (1-7, 9, 11, 12 and 15). Only the 'significant' categories 1, 11, 12 and 15 (70.7 MtCO2e) are in the assured management assertion (PDF p.122)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 118.5, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "Full scope 3 GHG emissions inventory | 105.9 | 119.0 | 118.5 | 75.6", "note": "As restated in the 2025 report (categories 1, 12 and 15 revised for updated emission-factor sources, footnote 3)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 29.1, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "reportedWording": "Category 1: Purchased goods and services | 33.7 | 36.2 | 36.6 | 29.1" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 18.6, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "reportedWording": "Category 11: Use of sold products | 48.1 | 52.3 | 53.3 | 18.6", "note": "Fall from 53.3 in 2024 is mainly due to the end of refined petroleum product sales after the Houston refinery closure (PDF p.44)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 19.7, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "reportedWording": "Category 12: End-of-life treatment of sold products | 16.1 | 22.0 | 20.2 | 19.7" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 3.3, "unit": "MtCO2e", "page": "p.43 (PDF p.45)", "reportedWording": "Category 15: Equity investments | 2.8 | 3.3 | 3.5 | 3.3" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 93.1, "unit": "TWh", "page": "p.131 (PDF p.133)", "reportedWording": "Energy consumption and mix | (million megawatt-hours) | 2024 | 2025 | Total energy consumption | 105.7 | 93.1", "note": "Printed as million megawatt-hours (= TWh)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 105.7, "unit": "TWh", "page": "p.131 (PDF p.133)", "assurance": { "level": "not_stated" }, "reportedWording": "Total energy consumption | 105.7 | 93.1", "note": "2024 renewable and fossil components were revised in the 2025 report (footnote 1)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 7.3, "unit": "%", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "% of renewable electricity over total electricity | 0% | 4.8% | 5.1% | 7.3%" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 5.1, "unit": "%", "page": "p.43 (PDF p.45)", "assurance": { "level": "not_stated" }, "reportedWording": "% of renewable electricity over total electricity | 0% | 4.8% | 5.1% | 7.3%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 239, "unit": "million m3", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "Water withdrawals | (million m ) | 2022 | 2023 | 2024 | 2025 | Total | 273 | 279 | 248 | 239" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 248, "unit": "million m3", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 273 | 279 | 248 | 239" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 107, "unit": "million m3", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "Water consumption | of which are evaporative losses | 86 | 91 | 88 | 81 | Total | 113 | 117 | 110 | 107", "note": "Evaporative losses (81) are part of this total." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 110, "unit": "million m3", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "Total | 113 | 117 | 110 | 107" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 1013, "unit": "kt", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "(thousand metric tons) | Total hazardous and non-hazardous waste | 1,344 | 1,224 | 1,252 | 1,013", "note": "Waste generated, including waste diverted from and directed to disposal. Hazardous 816 kt, most of it onsite deepwell injection ('Other, onsite', PDF p.137)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 1252, "unit": "kt", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "reportedWording": "Total hazardous and non-hazardous waste | 1,344 | 1,224 | 1,252 | 1,013" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 11, "unit": "%", "status": "derived", "page": "p.134 (PDF p.136)", "assurance": { "level": "not_stated" }, "note": "Derived: total waste diverted from disposal (111 kt) / total waste generated (1,013 kt) = 10.96%. No rate is printed." }
+  ],
+  "targets": [
+    { "id": "lyb-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Net zero greenhouse gas emissions from operations (scope 1 and 2) by 2050.", "scopes": ["1", "2"], "target": { "year": 2050 }, "validation": "not_stated", "source": "lyb-sr-2025", "page": "p.18 (PDF p.20)" },
+    { "id": "lyb-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 1 and 2 GHG emissions from operations by 32% by 2030 relative to 2020 (market-based).", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 23.2, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 32, "unit": "% reduction" }, "latest": { "year": 2025, "value": 18.9, "unit": "MtCO2e" }, "validation": "not_stated", "source": "lyb-sr-2025", "page": "p.18 (PDF p.20)" },
+    { "id": "lyb-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 3 GHG emissions by 30% by 2030 relative to 2020; target boundary now covers categories 1, 11, 12 and 15.", "scopes": ["3"], "baseline": { "year": 2020, "value": 100.8, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 70.7, "unit": "MtCO2e" }, "validation": "not_stated", "source": "lyb-sr-2025", "page": "p.18 (PDF p.20)", "note": "Boundary changed from categories 2, 3, 4, 11, 15 to 1, 11, 12, 15 'in line with evolving target setting guidance'; baseline restated. The goals page gives the baseline as 100.8 MMt, the data table on PDF p.45 as 100.7. Report mentions SBTi guidance but does not state SBTi validation." },
+    { "id": "lyb-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Procure a minimum of 50% of electricity from renewable sources by 2030, based on 2020 procured levels (8.3 million MWh).", "target": { "year": 2030, "value": 50, "unit": "% of 2020 procured electricity" }, "validation": "not_stated", "source": "lyb-sr-2025", "page": "p.18 (PDF p.20); p.44 (PDF p.46)", "note": "2025 renewable procurement 0.6 million MWh; PPAs in place cover 100% of the volume needed." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported 'with reference to' the GRI Standards; separate GRI content index.", "source": "lyb-sr-2025", "page": "p.1 (PDF p.3)" },
+    { "name": "SASB", "detail": "SASB Chemicals index in the 2025 ESG reporting indices.", "source": "lyb-sr-2025", "page": "p.1 (PDF p.3)" },
+    { "name": "TCFD", "detail": "Climate risk assessment 'guided by the principles of the Task Force on Climate-related Financial Disclosures'.", "source": "lyb-sr-2025", "page": "p.45 (PDF p.47)" },
+    { "name": "CDP", "detail": "CDP Climate Change score improved from A- to A in 2025; LYB also responds to CDP Water and Forests (PDF p.97, p.100).", "source": "lyb-sr-2025", "page": "p.42 (PDF p.44)" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "kind": "other", "description": "The limited-assurance (AICPA review) report is dated April 13, 2026, Houston, but the assurance provider's name is not in the PDF text layer (likely an image signature). A person should read PDF p.120 to record the provider.", "source": "lyb-sr-2025", "page": "PDF p.120" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "ambiguous", "description": "Two scope 3 totals are printed: the full inventory (75.6 MtCO2e, categories 1-7, 9, 11, 12, 15) and 'significant' scope 3 (70.7 MtCO2e, categories 1, 11, 12, 15) used for the target and in the assured assertion. The full inventory is recorded. Categories 2-7 and 9 are not printed individually.", "source": "lyb-sr-2025", "page": "PDF p.45, p.122" }
+  ],
+  "comparabilityNotes": ["LYB ceased crude oil refining at its Houston refinery in Q1 2025 and shut down a joint venture in Maasvlakte (Netherlands); the large 2025 falls in scope 1, scope 3 category 11 and energy mostly reflect this, not efficiency.", "Scope 3 figures for 2020-2024 were restated in the 2025 report (updated emission-factor sources; target boundary changed to categories 1, 11, 12, 15).", "Renewable electricity share is renewable over total electricity; the 50% target is measured against 2020 procured electricity, not current consumption.", "Waste totals are dominated by hazardous waste managed through onsite deepwell injection."]
+}

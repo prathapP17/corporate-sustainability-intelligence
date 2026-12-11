@@ -1,0 +1,113 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "panasonic",
+    "name": "Panasonic Holdings",
+    "legalName": "Panasonic Holdings Corporation",
+    "listings": [
+      { "exchange": "TSE", "ticker": "6752" }
+    ],
+    "hq": {
+      "city": "Kadoma, Osaka",
+      "country": "Japan",
+      "lat": 34.74,
+      "lon": 135.59
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Consumer Electronics and Electrical Components",
+      "sasb": "Hardware (TC-HW)",
+      "sasbCodes": ["TC-HW"],
+      "classificationNote": "Panasonic is a diversified maker of home appliances, consumer electronics, electrical components, industrial devices, automotive systems, EV batteries and HVAC/cold-chain equipment. Classified under SASB Hardware (TC-HW) as the closest industry; battery, HVAC and appliance activities are not separately covered by TC-HW metrics."
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "end_year",
+      "note": "Panasonic labels its April–March year by the year it ends: the Sustainability Data Book 2025 reports 'Fiscal 2025 (April 1, 2024, to March 31, 2025)', stored as 2025. This differs from Toyota (start_year); both cover twelve months ending in March."
+    },
+    "website": "https://holdings.panasonic/global/",
+    "sustainabilityPage": "https://holdings.panasonic/global/corporate/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from Panasonic Group's Sustainability Data Book 2025 (fiscal 2025, April 2024 to March 2025): GHG, energy, RE100 progress, water and waste on the Environmental Data summary pp.88-89 (PDF pages), detail pp.37-38, 55-56, 64, 75; LRQA assurance statement pp.154-155. The newer 2026 edition could not be downloaded (HTTP 403), so the latest year here is fiscal 2025; the integrated report and annual securities report were not downloaded. HQ and listing are not stated in this document.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "panasonic-sdb-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Not among the indicators listed in the LRQA assurance statement (PDF p.154)"
+    }
+  },
+  "sources": [
+    { "id": "panasonic-sdb-2025", "organisation": "Panasonic Holdings Corporation", "title": "Panasonic Group's Sustainability Data Book 2025", "type": "sustainability_report", "url": "https://panasonic.cn/wp-content/uploads/2025/12/sdb2025e.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Copy hosted on Panasonic's China site (panasonic.cn); the holdings.panasonic site refused automated download. Fiscal 2025 = 1 April 2024 to 31 March 2025. Printed page = PDF page − 1; citations use PDF pages. Emissions in kt, energy in TWh, water in million m3, waste in kt. Group scope: Panasonic Holdings and consolidated subsidiaries (some recent acquisitions excluded); Panasonic Automotive Systems data to 30 Nov 2024 (PDF p.2)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "panasonic-sdb-2025", "assurance": { "level": "limited", "provider": "LRQA Limited", "scope": "CO2 and GHG emissions, Scope 1, Scope 2, Scope 3 category 11, energy consumption, renewable energy consumption, total waste, water withdrawal, chemical substance release/transfer, net-zero factories, avoided emissions; ISAE 3000 / ISO 14064-3, fiscal 2025 (PDF pp.154-155)" } }
+  ],
+  "metrics": [
+    { "state": "disclosed", "metric": "ghg_scope1", "year": 2025, "value": 272, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "Scope 1 | 406 kt | 316 kt | 272 kt", "assurance": { "level": "limited", "provider": "LRQA Limited" } },
+    { "state": "disclosed", "metric": "ghg_scope1", "year": 2024, "value": 316, "unit": "ktCO2e", "page": "PDF p.88" },
+    { "state": "disclosed", "metric": "ghg_scope1", "year": 2023, "value": 406, "unit": "ktCO2e", "page": "PDF p.88" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "page": "PDF p.88", "note": "The report gives one Scope 2 figure (1,099 kt, 'Scope 2 Energy sources') without labelling it market- or location-based; it uses country grid factors (IEA) and shows certificate/credit offsets separately as 'Carbon offset by credit' (PDF p.56). Not recorded as either method." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF p.88", "note": "Scope 2 of 1,099 kt is not labelled location-based; no location-based figure is printed. See data gaps." },
+    { "state": "disclosed", "metric": "ghg_scope3_total", "year": 2025, "value": 144246, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "Scope 3 | 127,371 kt | 124,995 kt | 144,246 kt", "assurance": { "level": "none" }, "note": "Reported Scope 3 total (15 categories); only category 11 is assured. Increase driven by wider product coverage in category 11 (PDF p.38). Scope 1-3 grand total is 145,616 kt." },
+    { "state": "disclosed", "metric": "ghg_scope3_total", "year": 2024, "value": 124995, "unit": "ktCO2e", "page": "PDF p.88" },
+    { "state": "disclosed", "metric": "ghg_scope3_c1", "year": 2025, "value": 20324, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "1. Purchased goods and services | 21,543 kt | 21,954 kt | 20,324 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c2", "year": 2025, "value": 2030, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "2. Capital goods | 880 kt | 1,546 kt | 2,030 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c3", "year": 2025, "value": 251, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "3. Fuel- and energy-related activities | 212 kt | 243 kt | 251 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c4", "year": 2025, "value": 720, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "4. Upstream transportation and distribution | 887 kt | 741 kt | 720 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c5", "year": 2025, "value": 1, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "5. Waste generated in operations | 0.1 kt | 1 kt | 1 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c6", "year": 2025, "value": 30, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "6. Business travel | 32 kt | 31 kt | 30 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c7", "year": 2025, "value": 106, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "7. Employee commuting | 111 kt | 107 kt | 106 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c9", "year": 2025, "value": 147, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "9. Downstream transportation and distribution | 61 kt | 146 kt | 147 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c10", "year": 2025, "value": 170, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "10. Processing of sold products | 153 kt | 234 kt | 170 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c11", "year": 2025, "value": 111151, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "11. Use of sold products | 95,029 kt | 91,027 kt | 111,151 kt", "assurance": { "level": "limited", "provider": "LRQA Limited" } },
+    { "state": "disclosed", "metric": "ghg_scope3_c12", "year": 2025, "value": 7999, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "12. End-of-life treatment of sold products | 7,537 kt | 7,860 kt | 7,999 kt" },
+    { "state": "disclosed", "metric": "ghg_scope3_c15", "year": 2025, "value": 1322, "unit": "ktCO2e", "page": "PDF p.88", "reportedWording": "15. Investments | 928 kt | 1,108 kt | 1,322 kt" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.88", "reportedWording": "8. Upstream leased assets | ― | ― | ―", "note": "Shown as '―' in the Scope 3 table." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.88", "reportedWording": "13. Downstream leased assets | ― | ― | ―", "note": "Shown as '―' in the Scope 3 table." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.88", "reportedWording": "14. Franchises | ― | ― | ―", "note": "Shown as '―' in the Scope 3 table." },
+    { "state": "disclosed", "metric": "energy_total", "year": 2025, "value": 4.5, "unit": "TWh", "page": "PDF p.88", "reportedWording": "Energy | 4.7 TWh | 4.5 TWh | 4.5 TWh", "assurance": { "level": "limited", "provider": "LRQA Limited" }, "coverage": "218 manufacturing and 74 non-manufacturing sites", "note": "Energy used in business activities; electricity in kWh plus fuel converted at calorific value to 3.6 MJ/kWh (PDF p.56). Printed to one decimal." },
+    { "state": "disclosed", "metric": "energy_total", "year": 2024, "value": 4.5, "unit": "TWh", "page": "PDF p.88" },
+    { "state": "disclosed", "metric": "energy_total", "year": 2023, "value": 4.7, "unit": "TWh", "page": "PDF p.88" },
+    { "state": "disclosed", "metric": "renewable_electricity_share", "year": 2025, "value": 32.5, "unit": "%", "page": "PDF p.88", "reportedWording": "RE100 Progress rate | 15.6 % | 24.3 % | 32.5 %", "assurance": { "level": "not_stated" }, "note": "Printed as 'RE100 Progress rate' (share of electricity at sites sourced from renewables, toward the 100% by 2050 goal; PDF p.55). Includes certificates such as non-fossil certificates (PDF p.37). The same page prints renewable electricity of 0.95 TWh within purchased electricity of 3.07 TWh (about 30.9%) and a separate 0.11 TWh from own-site installations; the definition of the RE100 rate versus these should be confirmed by a person." },
+    { "state": "disclosed", "metric": "renewable_electricity_share", "year": 2024, "value": 24.3, "unit": "%", "page": "PDF p.88" },
+    { "state": "disclosed", "metric": "water_withdrawal", "year": 2025, "value": 13.49, "unit": "million m3", "page": "PDF p.89", "reportedWording": "Water Withdrawal | 15.27 million m 13.87 million m 13.49 million m", "assurance": { "level": "limited", "provider": "LRQA Limited" }, "coverage": "Manufacturing sites (218)", "note": "Printed 'million m' with superscript 3 on the next line. Excludes water circulating for a single purpose, e.g. cooling towers (PDF p.75)." },
+    { "state": "disclosed", "metric": "water_withdrawal", "year": 2024, "value": 13.87, "unit": "million m3", "page": "PDF p.89" },
+    { "state": "disclosed", "metric": "water_withdrawal", "year": 2023, "value": 15.27, "unit": "million m3", "page": "PDF p.89" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF p.75", "note": "Regional table (PDF p.75) lists consumption in units of 10 thousand m3 (total 304), which is not an accepted unit label; not converted. The 'Water consumption' line on PDF p.89 is an environmental-conservation benefit (reduction), not consumption." },
+    { "state": "disclosed", "metric": "waste_total", "year": 2025, "value": 278, "unit": "kt", "page": "PDF p.89", "reportedWording": "Total wastes including revenue-generating waste | 282 kt | 258 kt | 278 kt", "assurance": { "level": "limited", "provider": "LRQA Limited" }, "coverage": "Manufacturing sites (218)", "note": "Includes revenue-generating (sold) waste; landfill 1.9 kt (PDF pp.64, 89)." },
+    { "state": "disclosed", "metric": "waste_total", "year": 2024, "value": 258, "unit": "kt", "page": "PDF p.89" },
+    { "state": "disclosed", "metric": "waste_total", "year": 2023, "value": 282, "unit": "kt", "page": "PDF p.89" },
+    { "state": "disclosed", "metric": "waste_diversion_rate", "year": 2025, "value": 99.2, "unit": "%", "page": "PDF p.89", "reportedWording": "Factory waste recycling ratio | 99.1 % | 99.3 % | 99.2 %", "note": "Company definition: recycled / (recycled + landfill) (PDF p.64). The report says it is reviewing this definition and will drop the KPI from fiscal 2026 targets (PDF p.17)." },
+    { "state": "disclosed", "metric": "waste_diversion_rate", "year": 2024, "value": 99.3, "unit": "%", "page": "PDF p.89" },
+    { "metric": "hw_recycled_material_share", "year": 2025, "state": "not_found", "page": "PDF p.89", "note": "Only the mass of recycled resin used (15.2 kt) is printed, not a share of product materials; searched PDF pp.16-17, 89." },
+    { "state": "disclosed", "metric": "hw_ewaste_collected", "year": 2025, "value": 145, "unit": "kt", "page": "PDF p.89", "reportedWording": "Collected products | 162 kt | 151 kt | 145 kt", "coverage": "Japan only (home appliances and PCs)", "note": "Footnoted 'Figures for Japan' (PDF p.37); recycled products 110 kt." },
+    { "state": "disclosed", "metric": "hw_ewaste_collected", "year": 2024, "value": 151, "unit": "kt", "page": "PDF p.89" }
+  ],
+  "targets": [
+    { "id": "panasonic-sbt15-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions from business activities by 90% by 2030 compared with FY2020 (SBT 1.5°C accredited).", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 45, "unit": "% progress rate" }, "validation": "sbti_validated", "source": "panasonic-sdb-2025", "page": "PDF p.40", "note": "Report says the target was 'accredited as SBT 1.5°C' in May 2023. Baseline shown as 'FY2020' with a base-year amount labelled '2019: 2,311 kt'; the 45% is the printed progress rate." },
+    { "id": "panasonic-sbt15-scope3-cat11-2030", "category": "emissions", "type": "absolute", "description": "Reduce emissions from use of sold products (Scope 3) by 30% by 2030 compared with FY2020 (SBT 1.5°C accredited).", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "validation": "sbti_validated", "source": "panasonic-sdb-2025", "page": "PDF p.40", "note": "Base-year amount '2019: 95,040 kt'. Progress rate not calculated because coverage of products expanded." },
+    { "id": "panasonic-sbt-netzero-2050", "category": "emissions", "type": "net_zero", "description": "Reduce Scope 1, 2 and 3 emissions from business activities by 90% by 2050 compared with FY2020 (SBT net-zero accredited).", "scopes": ["1", "2", "3"], "baseline": { "year": 2020 }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "panasonic-sdb-2025", "page": "PDF p.41", "note": "Base-year amount '2019: 127,039 kt'." },
+    { "id": "panasonic-net-zero-factories-2030", "category": "emissions", "type": "net_zero", "description": "Make total CO2 emissions (Scope 1 and Scope 2) from the Group's factories net zero by 2030.", "scopes": ["1", "2"], "target": { "year": 2030 }, "validation": "self_declared", "source": "panasonic-sdb-2025", "page": "PDF p.40", "note": "45 factories had achieved net zero in fiscal 2025 (PDF p.21)." },
+    { "id": "panasonic-re100-2050", "category": "energy", "type": "increase_to", "description": "Switch all electricity used at sites worldwide to 100% renewable sources by 2050 (RE100 member).", "target": { "year": 2050, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 32.5, "unit": "% RE100 progress rate" }, "validation": "not_stated", "source": "panasonic-sdb-2025", "page": "PDF p.55" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Prepared with reference to the GRI Standards", "source": "panasonic-sdb-2025", "page": "PDF p.157" },
+    { "name": "TCFD", "detail": "Endorsed the TCFD recommendations in May 2019", "source": "panasonic-sdb-2025", "page": "PDF p.40" },
+    { "name": "TNFD", "detail": "Disclosure based on the TNFD recommendations", "source": "panasonic-sdb-2025", "page": "PDF p.46" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "ambiguous", "description": "Scope 2 (1,099 kt) is not labelled market- or location-based. It is calculated from IEA country grid factors, with certificate/credit offsets shown on a separate line ('Carbon offset by credit', -79 kt), so it resembles a location-based figure, but the report does not say so. Neither method is recorded.", "source": "panasonic-sdb-2025", "page": "PDF pp.56, 88" },
+    { "kind": "blocked_source", "year": 2026, "description": "The newer Sustainability Data Book 2026 (fiscal 2026, to 31 March 2026; https://holdings.panasonic/global/corporate/sustainability/pdf/sdb2026e-eco.pdf and sdb2026e-editorial_policy.pdf) is public but returned HTTP 403 (Akamai Access Denied) to curl and WebFetch, so it could not be saved. The 2025 edition from Panasonic's China site was used instead. A person could save the 2026 PDFs and refresh this file." },
+    { "kind": "other", "description": "The report does not state the headquarters address; the profile (Kadoma, Osaka) is from general knowledge of the registered head office and should be confirmed on the investor site.", "source": "panasonic-sdb-2025" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Only an 'RE100 Progress rate' (32.5%) is printed as a share; the renewable share of purchased electricity must be derived from MWh-level lines (0.95 of 3.07 TWh), giving a different figure. See metric note.", "source": "panasonic-sdb-2025", "page": "PDF p.88" },
+    { "metric": "water_consumption", "year": 2025, "kind": "other", "description": "Water consumption by region is printed in 10 thousand m3, which is not an accepted unit label, so it is not recorded.", "source": "panasonic-sdb-2025", "page": "PDF p.75" }
+  ],
+  "comparabilityNotes": ["Fiscal 2025 = April 2024 to March 2025 (end_year label), twelve months earlier than a start_year-labelled 'FY2025' from Toyota or similar.", "Scope 2 method is not stated, so no market or location figure is recorded; certificate/credit offsets are shown separately and are not netted here.", "Scope 1 CO2 from energy covers manufacturing and non-manufacturing sites, while other Scope 1 gases, waste and water cover the 218 manufacturing sites (PDF pp.2, 154); Hussmann and some non-manufacturing sites are excluded from certain items.", "Panasonic Automotive Systems was deconsolidated in December 2024 (PDF pp.2, 75); Scope 3 category 11 grew mainly through broader product coverage, not real-terms growth (PDF p.38).", "Waste total includes revenue-generating (sold) waste."]
+}

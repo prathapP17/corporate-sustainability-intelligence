@@ -7,6 +7,8 @@
  * rows together, which matters for ESG data tables.
  */
 import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+import path from "node:path";
 
 export interface PdfPage {
   /** 1-based physical page index in the PDF file ("PDF p.N"). */
@@ -33,10 +35,16 @@ export async function extractPdfPages(filePath: string): Promise<PdfPage[]> {
   // The legacy build runs in plain Node without DOM globals.
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   const data = new Uint8Array(await readFile(filePath));
+  // Character maps are needed for CID-keyed fonts (Japanese, Korean, Chinese PDFs);
+  // without them pdf.js returns empty text for those pages.
+  const pkgDir = path.dirname(createRequire(import.meta.url).resolve("pdfjs-dist/package.json"));
   const task = pdfjs.getDocument({
     data,
     useSystemFonts: false,
     verbosity: 0,
+    cMapUrl: path.join(pkgDir, "cmaps") + path.sep,
+    cMapPacked: true,
+    standardFontDataUrl: path.join(pkgDir, "standard_fonts") + path.sep,
   });
   const doc = await task.promise;
 
@@ -58,34 +66,45 @@ export async function extractPdfPages(filePath: string): Promise<PdfPage[]> {
   return pages;
 }
 
-/** Groups text items into lines by y coordinate (2pt tolerance). */
+/**
+ * Groups text items into lines (2pt tolerance) and orders each line in
+ * reading direction. Items are handled in their own orientation, so tables
+ * printed sideways (rotated 90°, common in BRSR and HKEX filings) come out as
+ * rows instead of merged strings. For each orientation, u is the position
+ * along the reading direction and v the line coordinate (lines run in
+ * descending v).
+ */
 export function itemsToLines(items: TextItemLike[]): string {
-  const rows: { y: number; parts: { x: number; s: string; w: number }[] }[] = [];
+  type Orient = "h" | "ccw" | "cw";
+  const rows: { o: Orient; v: number; parts: { u: number; s: string; w: number }[] }[] = [];
   for (const it of items) {
     if (!("str" in it) || it.str === "") continue;
-    const x = it.transform[4];
-    const y = it.transform[5];
-    let row = rows.find((r) => Math.abs(r.y - y) < 2);
+    const [a, b, , , x, y] = it.transform;
+    const o: Orient = Math.abs(b) > Math.abs(a) ? (b > 0 ? "ccw" : "cw") : "h";
+    const u = o === "h" ? x : o === "ccw" ? y : -y;
+    const v = o === "h" ? y : o === "ccw" ? -x : x;
+    let row = rows.find((r) => r.o === o && Math.abs(r.v - v) < 2);
     if (!row) {
-      row = { y, parts: [] };
+      row = { o, v, parts: [] };
       rows.push(row);
     }
-    row.parts.push({ x, s: it.str, w: it.width ?? 0 });
+    row.parts.push({ u, s: it.str, w: it.width ?? 0 });
   }
-  rows.sort((a, b) => b.y - a.y);
+  const rank: Record<Orient, number> = { h: 0, ccw: 1, cw: 2 };
+  rows.sort((a, b) => rank[a.o] - rank[b.o] || b.v - a.v);
   return rows
     .map((r) => {
-      r.parts.sort((a, b) => a.x - b.x);
+      r.parts.sort((a, b) => a.u - b.u);
       let line = "";
       let prevEnd: number | null = null;
       for (const p of r.parts) {
-        // Insert a column separator for wide horizontal gaps (table cells).
+        // Insert a column separator for wide gaps along the line (table cells).
         if (prevEnd !== null) {
-          const gap = p.x - prevEnd;
+          const gap = p.u - prevEnd;
           line += gap > 12 ? " | " : gap > 1 ? " " : "";
         }
         line += p.s;
-        prevEnd = p.x + p.w;
+        prevEnd = p.u + p.w;
       }
       return line.replace(/\s+/g, " ").trim();
     })

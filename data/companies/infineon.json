@@ -1,0 +1,104 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "infineon",
+    "name": "Infineon",
+    "legalName": "Infineon Technologies AG",
+    "listings": [
+      { "exchange": "Frankfurt Stock Exchange", "ticker": "IFX" },
+      { "exchange": "OTCQX International Premier", "ticker": "IFNNY" }
+    ],
+    "hq": {
+      "city": "Neubiberg",
+      "country": "Germany",
+      "lat": 48.08,
+      "lon": 11.66
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Semiconductors",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "09-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 30 September. FY2025 = 1 October 2024 to 30 September 2025 (Sustainability at Infineon 2025, p.5 / PDF p.6). Environmental data are reported on the same fiscal-year basis."
+    },
+    "website": "https://www.infineon.com"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS sustainability statement 'Sustainability at Infineon 2025' (supplement to the Annual Report 2025): energy table PDF p.42, E1-6 GHG table PDF p.43, water PDF p.50, waste PDF pp.55-56, renewable electricity PDF p.30, targets PDF pp.40-41 and 104-105, Deloitte assurance report PDF pp.107-110. Listing from Annual Report 2025 PDF p.4. FY2026 reports were not yet published on infineon.com on 2026-11-25 (annual reports page lists 2025 as latest).",
+  "lastReviewed": "2026-11-25",
+  "defaults": {
+    "source": "infineon-sai-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft",
+      "scope": "Limited assurance (ISAE 3000 Revised) on the Combined Non-Financial Report FY2025"
+    }
+  },
+  "sources": [
+    { "id": "infineon-sai-2025", "organisation": "Infineon Technologies AG", "title": "Sustainability at Infineon 2025 – Supplementing the Annual Report 2025 (separate combined non-financial report, FY2025)", "type": "sustainability_report", "url": "https://www.infineon.com/assets/row/public/documents/corporate/company/sustainability/sustainability-at-infineon.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page minus 1 (pageOffset 1). Numbers use comma thousands separators. Prepared partly under ESRS (E1, E3, E5) and partly with reference to GRI. Generic URL without year; file last modified 28 Nov 2025." },
+    { "id": "infineon-ar-2025", "organisation": "Infineon Technologies AG", "title": "Annual Report 2025", "type": "annual_report", "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2025/2025-annual-report-v01-00-en.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for listings only (PDF p.4). Printed page = PDF page minus 1. Contains no environmental data tables; the sustainability statement is published separately." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "infineon-sai-2025", "assurance": { "level": "limited", "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance (ISAE 3000 Revised) on the Combined Non-Financial Report; reasonable assurance on the disclosures 'share of women in management positions', 'technical PFC reduction and energy efficiency measures combined with savings in CO2 equivalents' and 'CO2 emissions (scope 1 + 2)' (PDF p.107). Scope 3 base-year 2019 figures not audited (PDF p.43)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 179114, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "assurance": { "level": "reasonable", "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance on the disclosure 'CO2 emissions (scope 1 + 2)' (PDF p.107)" }, "reportedWording": "Gross scope 1 GHG emissions (t CO2e) | ... | 179,114", "note": "ESRS E1-6 table. The 2024 column is 'n.a.'. CO2 from N2O used as process gas is not included (footnote PDF p.44). PFCs and similar process gases are about 76% of Scope 1 (PDF p.37)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 10349, "unit": "tCO2e", "scope2Method": "market", "page": "p.42 (PDF p.43)", "assurance": { "level": "reasonable", "provider": "Deloitte GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Reasonable assurance on the disclosure 'CO2 emissions (scope 1 + 2)' (PDF p.107)" }, "reportedWording": "Gross market-based Scope 2 GHG emissions (t CO2e) | ... | 10,349" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 994253, "unit": "tCO2e", "scope2Method": "location", "page": "p.42 (PDF p.43)", "reportedWording": "Gross location-based Scope 2 GHG emissions (t CO2e) | ... | 994,253" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 2549477, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "Indirect gross total (Scope 3) GHG emissions (t CO2e) | ... | 2,549,477", "note": "Material Scope 3 categories only: 1-7 and 13. Categories 9-12 excluded (intermediate products), 8 contained in Scope 1, 2 and 3.3, 14 not relevant, 15 not material (<3,000 tCO2e) (PDF pp.43-45)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2062118, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "1. Purchased goods and services | ... | 2,062,118", "note": "Spend-based with supplier-specific factors from the CDP Supplier Program (PDF p.44)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 193015, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "2. Capital goods | ... | 193,015" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 70025, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "Fuel- and energy-related activities not included in scope 1 or scope 2 | ... | 70,025" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 126656, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "4. Upstream transportation and distribution | ... | 126,656" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 4549, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "5. Waste generated in operations | ... | 4,549" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 38125, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "6. Business travel | ... | 38,125" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 45474, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "7. Employee commuting | ... | 45,474" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Contained in scope 1, 2, and 3.3'." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Excluded'; end use of intermediate products unknown (PDF p.45)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Excluded' (PDF p.45)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Excluded' due to lack of knowledge of end applications (PDF p.45)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Excluded' (PDF p.45)." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 9515, "unit": "tCO2e", "page": "p.42 (PDF p.43)", "reportedWording": "13 Downstream leased assets | ... | 9,515" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Not relevant'." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "p.42 (PDF p.43)", "note": "Reported as 'Not material'; estimated below 3,000 tCO2e (PDF p.45)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 2593560, "unit": "MWh", "page": "p.41 (PDF p.42)", "reportedWording": "(12) Total energy consumption (calculated as the sum of lines 6, 7 and 11) | 2,593,560", "note": "Fossil 283,431 MWh; nuclear 0; renewable 2,310,130 MWh (89% of total energy)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "p.29 (PDF p.30)", "reportedWording": "Share of renewable sources in total electricity consumption of 100 percent", "note": "Chart 06 (PDF p.42) splits green electricity into hydropower 66%, wind 28%, solar 5%, biomass 1%. The energy table still shows 57,795 MWh of purchased electricity, heat, steam and cooling from fossil sources; the split between electricity and heat is not stated." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "pp.46-49 (PDF pp.47-50)", "note": "E3-4 table gives consumption, recycled water and storage only; total water withdrawal is not printed. Only 'withdrawals in areas affected by water risks represent 1.7 percent' is given (PDF p.50). ESRS index (PDF pp.114-115) and Annual Report 2025 also searched." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 5050379, "unit": "m3", "page": "p.49 (PDF p.50)", "reportedWording": "Total water consumption in m³ | 5,050,379", "note": "Calculated by Infineon as withdrawal minus discharge. Of this, 333,321 m³ in areas affected by water risks." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 64427, "unit": "t", "page": "p.54 (PDF p.55)", "reportedWording": "Total amount of waste generated | 64,427", "note": "Less than 0.1 t radioactive waste reported separately (PDF p.56)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 75.8, "unit": "%", "status": "derived", "page": "pp.54-55 (PDF pp.55-56)", "note": "Derived: waste for recovery (hazardous 32,236 t + non-hazardous 16,598 t = 48,834 t) / total waste generated 64,427 t. Infineon prints 'Percentage share of non-recycled waste | 24 %' (non-recycled 15,593 t). Incineration with energy recovery (4,615 t) is counted as disposal, not diversion." },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "not_found", "page": "p.36 (PDF p.37)", "note": "No absolute PFC emissions figure. The report says PFCs, SF6 and NF3 accounted for 'around 76 percent' of Scope 1 and that abatement avoided about 694,920 tCO2e; no value recorded." }
+  ],
+  "targets": [
+    { "id": "infineon-sbti-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 72.5% by the end of FY2030 versus 2019 (market-based Scope 2).", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 72.5, "unit": "% reduction" }, "validation": "sbti_validated", "source": "infineon-sai-2025", "page": "p.39 (PDF p.40)", "note": "Targets 'validated in the 2025 fiscal year' by the SBTi; 1.5°C ambition. Base year 2019: Scope 1 328,963.48 t, Scope 2 828,735.54 t." },
+    { "id": "infineon-scope3-supplier-sbt-2029", "category": "emissions", "type": "increase_to", "description": "By the end of FY2029, suppliers with SBTi-validated targets account for at least 72.5% of emissions from purchased goods and services, capital goods and upstream transportation and distribution.", "scopes": ["3"], "target": { "year": 2029, "value": 72.5, "unit": "% of relevant supplier emissions" }, "validation": "sbti_validated", "source": "infineon-sai-2025", "page": "p.37, p.40 (PDF pp.38, 41)" },
+    { "id": "infineon-co2-neutral-2030", "category": "emissions", "type": "qualitative", "description": "Carbon neutrality for Scope 1 and 2 by the end of FY2030; technically unavoidable emissions to be compensated with offsetting certificates.", "scopes": ["1", "2"], "target": { "year": 2030 }, "validation": "not_stated", "source": "infineon-sai-2025", "page": "p.2, p.39 (PDF pp.3, 40)" },
+    { "id": "infineon-scope12-interim-2025", "category": "emissions", "type": "absolute", "description": "Interim target: reduce Scope 1 and 2 emissions by 70% by the end of FY2025 versus calendar year 2019.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2025, "value": 70, "unit": "% reduction" }, "latest": { "year": 2025, "value": 83.6, "unit": "% reduction" }, "validation": "not_stated", "source": "infineon-sai-2025", "page": "p.103 (PDF p.104)", "note": "Achieved; base year includes Cypress data. Sale of the Austin site contributed 28,533 tCO2e of the reduction." },
+    { "id": "infineon-energy-savings-2025", "category": "energy", "type": "qualitative", "description": "Implement energy-efficiency measures in FY2025 with total potential annual savings of 20 GWh.", "target": { "year": 2025, "value": 20, "unit": "GWh per year" }, "latest": { "year": 2025, "value": 57, "unit": "GWh per year" }, "validation": "not_stated", "source": "infineon-sai-2025", "page": "p.103 (PDF p.104)", "note": "Reported as 'over 57 gigawatt hours per annum'." },
+    { "id": "infineon-water-recycling-2025", "category": "water", "type": "qualitative", "description": "Implement measures in FY2025 with an annual water recycling potential of 15 million m³.", "target": { "year": 2025, "value": 15, "unit": "million m3 per year" }, "latest": { "year": 2025, "value": 16, "unit": "million m3 per year" }, "validation": "not_stated", "source": "infineon-sai-2025", "page": "p.104 (PDF p.105)", "note": "Reported as 'more than 16 million cubic meters'. No ESRS water target set (PDF p.49)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Parts of ESRS applied (E1, E3, E5, S1, S2, G1) for the combined non-financial statement under HGB", "source": "infineon-sai-2025", "page": "p.5 (PDF p.6)" },
+    { "name": "GRI", "detail": "Chapters not under ESRS prepared with reference to GRI; GRI index included", "source": "infineon-sai-2025", "page": "p.5 (PDF p.6)" }
+  ],
+  "initiatives": [
+    { "name": "RE100", "detail": "Joined in FY2021", "source": "infineon-sai-2025", "page": "p.37 (PDF p.38)" },
+    { "name": "Science Based Targets initiative", "detail": "Scope 1+2 and Scope 3 targets validated in FY2025", "source": "infineon-sai-2025", "page": "p.39 (PDF p.40)" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Total water withdrawal is not printed in the FY2025 ESRS E3-4 table, which gives consumption, recycled water and storage only.", "source": "infineon-sai-2025", "page": "p.49 (PDF p.50)" },
+    { "year": 2024, "kind": "missing", "description": "The FY2025 E1-6 table shows 'n.a.' for the 2024 column, and energy, water and waste tables give FY2025 only, so no prior-year values from this report. The FY2024 report (Sustainability at Infineon 2024) was not used.", "source": "infineon-sai-2025", "page": "p.41-42 (PDF pp.42-43)" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "100% renewable electricity is stated, but the energy table lists 57,795 MWh of purchased electricity, heat, steam and cooling from fossil sources without splitting electricity from heat.", "source": "infineon-sai-2025", "page": "p.41 (PDF p.42)" },
+    { "metric": "sc_pfc_emissions", "year": 2025, "kind": "missing", "description": "No absolute PFC/F-gas emissions figure; only 'around 76 percent' of Scope 1.", "source": "infineon-sai-2025", "page": "p.36 (PDF p.37)" }
+  ],
+  "comparabilityNotes": ["Scope 3 total covers only categories 1-7 and 13; downstream categories 9-12 (incl. use of sold products) are excluded.", "Scope 1 excludes CO2 from N2O used as a process gas, a stated deviation from ESRS E1-6 (PDF p.44).", "The Austin (Texas) fab sold to SkyWater is included only for the first two quarters of FY2025; Marvell's automotive Ethernet business (acquired August 2025) is included (PDF p.6).", "The consolidation approach for GHG (operational/financial control) is not stated; the reporting boundary follows the financial consolidated group."]
+}

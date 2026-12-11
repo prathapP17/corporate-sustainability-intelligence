@@ -1,0 +1,59 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "sabic",
+    "name": "SABIC",
+    "legalName": "Saudi Basic Industries Corporation",
+    "listings": [
+      { "exchange": "Saudi Exchange (Tadawul)", "ticker": "2010" }
+    ],
+    "hq": {
+      "city": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.71,
+      "lon": 46.68
+    },
+    "region": "Middle East & Africa",
+    "industry": {
+      "gics": "Commodity & Diversified Chemicals (petrochemicals, polymers, agri-nutrients)",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar financial year. The 'Integrated Annual Report 2025' covers calendar 2025 (its 'SABIC on the Capital Markets' section reports 'At the end of 2025' with 2025 and 2024 columns)."
+    },
+    "website": "https://www.sabic.com",
+    "sustainabilityPage": "https://www.sabic.com/en/reports/integrated-report-2025/sustainability-performance"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. SABIC publishes its sustainability data in the Integrated Annual Report 2025 (https://www.sabic.com/en/Images/SABIC-Integrated-Annual-Report-2025-EN_tcm1010-49452.pdf), linked from https://www.sabic.com/en/reports/integrated-report-2025 (no separate ESG data book or spreadsheet is linked there). On 2026-12-03 and 2026-12-10 curl -L with a browser user-agent (also with a cookie jar) got HTTP 406 'Request Blocked' from the site's AppTrana WAF for the PDF, the executive summary PDF, the Arabic PDF and the web pages, and WebFetch got HTTP 406 or a redirect loop. A Saudi Exchange copy was searched for but not found (saudiexchange.sa returned HTTP 403 to curl). The built-in browser opens the sabic.com pages and shows the PDF link but cannot save the PDF. Profile facts: legal name and Riyadh HQ from sabic.com (investors page: 'SABIC, headquartered in Riyadh'); Saudi Exchange listing from the online report ('SABIC on the Capital Markets'). The ticker 2010 was not read on an official page in this session and needs a human check.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "scope2Method": "market", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "scope2Method": "location", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: SABIC's Integrated Annual Report 2025 (its only report with the sustainability performance data; no separate ESG data book is linked from the report hub) could not be saved locally. curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) and WebFetch got HTTP 406 / a redirect loop on 2026-12-03 and 2026-12-10. No other official copy was found." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "SABIC Integrated Annual Report 2025 (https://www.sabic.com/en/Images/SABIC-Integrated-Annual-Report-2025-EN_tcm1010-49452.pdf), linked from https://www.sabic.com/en/reports/integrated-report-2025. On 2026-12-03 and 2026-12-10 curl -L with a browser user-agent got HTTP 406 'Request Blocked' (AppTrana WAF) for every sabic.com URL tried, and WebFetch got HTTP 406 or 'too many redirects'. The page and the PDF link open in the built-in browser, which cannot save the PDF. No other official copy (Saudi Exchange) was found. Needs a manual download into data/external/reports/sabic/ as sabic-iar-2025.pdf." }
+  ],
+  "comparabilityNotes": []
+}

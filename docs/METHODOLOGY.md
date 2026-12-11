@@ -61,9 +61,11 @@ returns; a number calculated from a set (a median) comes from the same decision.
 **Peer medians** need `MIN_PEERS_FOR_MEDIAN` = 3 values that pass `benchmarkSet`; with fewer, values are shown
 individually with the reason and the missing coverage. If the comparable values split evenly between two consolidation
 approaches, no median is calculated. Fiscal years that end in different months of the same calendar year are allowed,
-with a caution shown next to the median. With the current 10 companies no SASB industry has three researched
-companies with a confirmed primary industry, so **no peer median is shown anywhere**; this is the correct outcome, not
-a fault.
+with a caution shown next to the median. With the current 117 companies (see [RESEARCH-PROTOCOL.md](RESEARCH-PROTOCOL.md)) each of the 10 SASB industries has
+10 to 14 companies, but a median still needs three values that share a reporting-period end year, a *stated*
+consolidation approach and a unit. On 2026-12-11, 36 of the 80 industry × core-metric combinations had a median
+(`npx tsx scripts/peer-coverage.ts` prints the table). Where a median is missing the page says why; this is the correct
+outcome, not a fault. Companies that do not state a consolidation approach are the main reason.
 
 ## Scores (`src/lib/scoring/`)
 

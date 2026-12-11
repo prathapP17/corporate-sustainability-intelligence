@@ -1,0 +1,94 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "procter-gamble",
+    "name": "Procter & Gamble",
+    "legalName": "The Procter & Gamble Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "PG" }
+    ],
+    "hq": {
+      "city": "Cincinnati",
+      "country": "United States",
+      "lat": 39.1,
+      "lon": -84.51
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "06-30",
+      "labelConvention": "end_year",
+      "note": "FY25 = 1 July 2024 to 30 June 2025 (Data & Metrics Report p.1). Packaging data uses 1 April 2024 to 31 March 2025 (p.7)."
+    },
+    "website": "https://us.pg.com",
+    "sustainabilityPage": "https://us.pg.com/citizenship/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "All values from the FY2025 Data & Metrics Report (pp.5-13). The FY2025 Citizenship Summary was downloaded but gives no additional environmental data tables. P&G does not report Scope 3 total, water consumption or an exact renewable electricity percentage.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "pg-data-metrics",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "provider": "Lloyd's Register Quality Assurance (LRQA)",
+      "scope": "Scope 1, 2 and portions of Scope 3 inventory (p.10); assurance level not stated"
+    }
+  },
+  "sources": [
+    { "id": "pg-data-metrics", "organisation": "The Procter & Gamble Company", "title": "FY25 Data & Metrics Report", "type": "sustainability_report", "url": "https://assets.ctfassets.net/oggad6svuzkv/4KWKAuS9rN99LuE4IXehI1/f72ca7e6f0ba73cf02e4ac9bc77c2cfe/P_G_Data___Metrics_Report_2026_Accessible_FA5.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page numbers equal printed page numbers. File name says 2026 but the cover says Fiscal Year 2025. Footprint tables report thousands (x 1,000)." },
+    { "id": "pg-citizenship-summary", "organisation": "The Procter & Gamble Company", "title": "FY25 Citizenship Summary", "type": "sustainability_report", "url": "https://assets.ctfassets.net/oggad6svuzkv/7IuctPI5F6Jb6yfz4l2CaU/dc473dc1b70ab5b9df90e9ff388a8fec/NEW_P_G_Citizenship_Report_Summary_FY2025_Accessible_FA7.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Narrative companion to the Data & Metrics Report; not used for values." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "pg-data-metrics", "assurance": { "level": "not_stated", "provider": "Lloyd's Register Quality Assurance (LRQA)", "scope": "Scope 1, 2 and portions of Scope 3 (p.10)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 1966, "unit": "ktCO2e", "page": "PDF p.10", "reportedWording": "Scope 1 – Direct 1,966 1,988 2,121", "note": "Printed as metric tons x 1,000. Excludes separately reported biogenic emissions (53)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 1988, "unit": "ktCO2e", "page": "PDF p.10", "reportedWording": "Scope 1 – Direct 1,966 1,988 2,121", "note": "Prior-year column." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 113, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.10", "reportedWording": "Scope 2 – Indirect | 113 138 129", "note": "Footnotes 15-16: market-based. Printed as metric tons x 1,000." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 138, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.10", "reportedWording": "Scope 2 – Indirect | 113 138 129", "note": "Prior-year column." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 2107, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.10", "reportedWording": "Location-based Scope 2 emissions in FY25 were 2,107 metric tons (x 1,000)", "note": "Footnote 16; printed unit is metric tons x 1,000." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_found", "page": "PDF p.13", "note": "No Scope 3 total is printed; categories 2, 3, 5, 7-10, 13-15 are not quantified individually (see data gaps). Categories were not summed." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 13700000, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Purchased Goods and Services | 13,700,000", "note": "Estimate covering purchased raw and packaging materials, intermediates, storeroom materials and finished products only (footnote 21); derived from LCA data." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 3400000, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Upstream Transportation & Distribution | 3,400,000", "note": "Footnote 22: includes transportation of inbound raw materials and outbound finished product." },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 92386, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Business Travel | 92,386", "note": "Flight emissions only, excluding some missing airline travel miles (footnote 24)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 152500000, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "Use of Sold Products | 152,500,000", "note": "Estimate derived from LCA data (footnote 23)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 8300000, "unit": "tCO2e", "page": "PDF p.13", "reportedWording": "End of Life Treatment of Sold Products | 8,300,000", "note": "Estimate derived from LCA data (footnote 23)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 59245, "unit": "thousand GJ", "page": "PDF p.10", "reportedWording": "59,245 59,410 60,943", "note": "Row 'Energy Consumption (gigajoules x 1,000)'." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 59410, "unit": "thousand GJ", "page": "PDF p.10", "reportedWording": "59,245 59,410 60,943", "note": "Prior-year column." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.5", "note": "Goal table says '>99% renewable electricity globally' (FY25, FY24, FY23) but no exact percentage; a bound is not recorded as a value. No electricity MWh in the data tables pp.10-12." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 66733, "unit": "thousand m3", "page": "PDF p.12", "reportedWording": "66,733 68,641 69,725", "note": "Water entering P&G facilities (footnote 20); printed as cubic meters x 1,000." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 68641, "unit": "thousand m3", "page": "PDF p.12", "reportedWording": "66,733 68,641 69,725", "note": "Prior-year column." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF p.12", "note": "Only water withdrawn is printed in the data tables pp.10-12." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 653, "unit": "kt", "page": "PDF p.11", "reportedWording": "653 652 677", "note": "Row 'Solid Waste Generated (metric tons x 1,000)', manufacturing waste only." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 652, "unit": "kt", "page": "PDF p.11", "reportedWording": "653 652 677", "note": "Prior-year column." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 99.7, "unit": "%", "page": "PDF p.11", "reportedWording": "% Recycled/ Reused Waste 99.7% 99.7% 99.5%", "note": "Share of manufacturing solid waste recycled or reused." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 80, "unit": "%", "page": "PDF p.7", "reportedWording": "80% of our consumer", "note": "Share of consumer packaging designed to be recyclable or reusable (P&G definition requires at-scale collection in at least one geography). Data period 1 Apr 2024 - 31 Mar 2025." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.7", "note": "Only a per-unit reduction (24% vs 2018) is given; plastic packaging total is 681,000 t and recycled resin 126,000 t (p.12), but virgin tonnage is not printed." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF p.9", "note": "Reports 100% RSPO-certified palm oil and 100% third-party certified wood pulp, not a deforestation-free share of primary supply chain volumes." }
+  ],
+  "targets": [
+    { "id": "pg-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 GHG emissions by 65% by 2030 from a 2010 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2010 }, "target": { "year": 2030, "value": 65, "unit": "% reduction" }, "latest": { "year": 2025, "value": 61, "unit": "% reduction" }, "validation": "sbti_validated", "source": "pg-data-metrics", "page": "PDF p.5", "note": "Report states the formal SBTi validated target is a 63% reduction by 2030 vs 2015 (1.5 degrees C aligned), effectively equivalent." },
+    { "id": "pg-net-zero-2040", "category": "emissions", "type": "net_zero", "description": "Ambition to achieve net zero GHG emissions across operations and supply chain, from raw material to retailer, by 2040.", "target": { "year": 2040 }, "validation": "not_stated", "source": "pg-data-metrics", "page": "PDF p.5" },
+    { "id": "pg-supply-chain-2030", "category": "emissions", "type": "intensity", "description": "Reduce supply chain emissions by 40% per unit by 2030 from a 2020 baseline.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 40, "unit": "% reduction per unit" }, "latest": { "year": 2025, "value": 8, "unit": "% reduction per unit" }, "validation": "not_stated", "source": "pg-data-metrics", "page": "PDF p.6", "note": "FY25 progress is 8% within three priority categories representing 85% of supply chain; baseline restated (footnote 4)." },
+    { "id": "pg-renewable-electricity-2030", "category": "energy", "type": "increase_to", "description": "Purchase 100% renewable electricity globally.", "target": { "year": 2030, "value": 100, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "pg-data-metrics", "page": "PDF p.5", "note": "FY25 progress stated as '>99%'. Report says SBTi validated its renewable electricity target." },
+    { "id": "pg-water-efficiency-2030", "category": "water", "type": "intensity", "description": "Increase water efficiency at P&G facilities by 35% per unit of production from a 2010 baseline.", "baseline": { "year": 2010 }, "target": { "year": 2030, "value": 35, "unit": "% efficiency increase per unit" }, "latest": { "year": 2025, "value": 29, "unit": "% efficiency increase per unit" }, "validation": "not_stated", "source": "pg-data-metrics", "page": "PDF p.8" }
+  ],
+  "frameworks": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "No Scope 3 total. Only five categories are quantified; categories 2, 3, 5, 7, 8, 9, 10 are stated to collectively be about 2% of Scope 3, and category 9 has insufficient data.", "source": "pg-data-metrics", "page": "PDF p.13" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Only '>99%' is printed, no exact percentage.", "source": "pg-data-metrics", "page": "PDF p.5" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "Water consumption is not printed in the data tables.", "source": "pg-data-metrics", "page": "PDF p.12" },
+    { "kind": "ambiguous", "description": "Assurance level (limited or reasonable) is not stated; only that LRQA assures Scope 1, 2 and portions of Scope 3. No assurance statement was found in the downloaded documents.", "source": "pg-data-metrics", "page": "PDF p.10" },
+    { "kind": "other", "description": "A zero manufacturing waste to landfill goal is mentioned without a target year in the report, so it is not recorded as a target (the schema requires a target year).", "source": "pg-data-metrics" }
+  ],
+  "comparabilityNotes": ["Footprint tables cover 133 facilities (manufacturing sites, major offices/technical centers and largest distribution sites) under operational control; contract manufacturers are excluded (p.10).", "Scope 3 use-of-sold-products (152.5 Mt) dominates and is an LCA-based estimate; Scope 3 is partial and has no total.", "Waste is manufacturing solid waste only. Packaging metrics use a 1 April to 31 March period.", "Fiscal year ends 30 June; FY2025 is 1 July 2024 to 30 June 2025."]
+}

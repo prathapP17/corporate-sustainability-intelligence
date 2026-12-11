@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "mercedes-benz",
+    "name": "Mercedes-Benz Group",
+    "legalName": "Mercedes-Benz Group AG",
+    "listings": [
+      { "exchange": "Frankfurt Stock Exchange", "ticker": "MBG" }
+    ],
+    "hq": {
+      "city": "Stuttgart",
+      "country": "Germany",
+      "lat": 48.78,
+      "lon": 9.18
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year: the Group Sustainability Statement covers 1 January to 31 December 2025 (assurance report, PDF p.400)."
+    },
+    "website": "https://group.mercedes-benz.com",
+    "sustainabilityPage": "https://group.mercedes-benz.com/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Annual Report 2025 (combined management report incl. the CSRD/ESRS Group Sustainability Statement): energy PDF pp.139-140, GHG PDF pp.141-147, water PDF pp.153-155, waste PDF pp.161-165, unit sales PDF pp.48-49. The Sustainability Statement has limited assurance by PricewaterhouseCoopers GmbH (PDF pp.400-403). Listing from the company's investor share page (group.mercedes-benz.com/investors/share/).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "mbg-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft",
+      "scope": "Group Sustainability Statement 2025 (limited assurance; reasonable assurance only on items marked *)"
+    }
+  },
+  "sources": [
+    { "id": "mbg-ar-2025", "organisation": "Mercedes-Benz Group AG", "title": "Annual Report 2025 incl. Combined Management Report and Group Sustainability Statement", "type": "annual_report", "url": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2025-incl-combined-management-report-mbg-ag.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "409 pages; printed page = PDF page. GHG figures in the ESRS table are printed in million t CO2e with one decimal (Scope 1 and 2 are therefore heavily rounded); energy in GWh; water in 1,000 m3; waste in 1,000 t." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "mbg-ar-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft", "scope": "Limited assurance on the Group Sustainability Statement (CSRD/ESRS), reasonable assurance on disclosures marked * (e.g. employee count, fleet CO2 values), financial year 2025 (PDF pp.400-403)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 0.5, "unit": "MtCO2e", "page": "PDF p.145", "reportedWording": "Greenhouse gas emissions – Scope 1 (in million t CO2e) 0.5 0.6", "note": "Printed to one decimal in million t CO2e." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 0.6, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 0.9, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.145", "reportedWording": "Greenhouse gas emissions – Scope 2 – location-based 0.9 1.0" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 1, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.145" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 0.1, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.145", "reportedWording": "Greenhouse gas emissions – Scope 2 – market-based 0.1 0.1", "note": "Printed to one decimal in million t CO2e. Company-specific table (PDF p.147) gives Scope 1 and 2 market-based combined as 600 thousand t CO2e (2024: 684)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 0.1, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 118.8, "unit": "MtCO2e", "page": "PDF p.145", "reportedWording": "Greenhouse gas emissions – Scope 3 118.8 133.5", "note": "Includes unit sales of equity-method investments BBAC and FBAC (footnote 3). Categories 8, 9 and 13 classified as not significant." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 133.5, "unit": "MtCO2e", "page": "PDF p.145", "note": "As printed in the 2025 report; 2024 categories 1 and 2 were recalculated with the new methodology (footnote 4)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 25.9, "unit": "MtCO2e", "page": "PDF p.145", "note": "2024 recalculated (+6.7 Mt) after a methodology change (footnote 4)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1.3, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 0.4, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1.8, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.04, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.145", "note": "Marked 'n. s.' (not significant); see significance assessment PDF p.141." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF p.145", "note": "Marked 'n. s.' (not significant); see significance assessment PDF p.141." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 0.1, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 86.5, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.145", "note": "Marked 'n. s.' (not significant); see significance assessment PDF p.141." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 1.1, "unit": "MtCO2e", "page": "PDF p.145", "note": "Reduction from 2.5 Mt in 2024 is due to a change in calculation methodology (footnote 5)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "page": "PDF p.145" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 5566, "unit": "GWh", "page": "PDF p.140", "reportedWording": "Total energy consumption 5,566 5,916" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 5916, "unit": "GWh", "page": "PDF p.140" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.139-141", "note": "No share of renewable electricity printed. The energy table gives renewable purchased 'electricity, heat, steam, and cooling' combined (2,502 GWh) and a renewable share of total energy (46.6%), neither of which is an electricity share; p.141 says more than 90% of green electricity was procured through physical contracts." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF pp.153-155", "note": "No gross water withdrawal printed. The company reports 'water supply in own operations' of 7,170 thousand m3 (p.155), defined as water withdrawal minus transfer to third parties (pp.153-154), so it is not total withdrawal." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 2159, "unit": "thousand m3", "page": "PDF p.155", "reportedWording": "Water consumption | 2,159 2,091", "note": "ESRS calculation (withdrawal minus discharge). Increase due to construction work, pipe breaks and a supplier's measurement change (footnote 1)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2091, "unit": "thousand m3", "page": "PDF p.155" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 902.4, "unit": "kt", "page": "PDF p.165", "reportedWording": "Total amount of waste | 902.4 719.4", "note": "Increase from 2024 due to one-off construction and demolition waste outside production (footnote 1). Production waste alone: 484.8 kt (2024: 518.0)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 719.4, "unit": "kt", "page": "PDF p.165" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 95.9, "unit": "%", "status": "derived", "page": "PDF p.165", "note": "Derived: total waste diverted from disposal 865.7 kt ÷ total waste 902.4 kt = 95.9%. ESRS 'diverted from disposal' covers preparation for reuse, recycling and other recovery; incineration is counted under disposal." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "disclosed", "value": 397188, "unit": "units", "status": "derived", "assurance": { "level": "not_stated" }, "page": "PDF pp.48-49", "note": "Derived: Mercedes-Benz Cars xEVs 368,700 (PHEV + BEV, p.48) + Mercedes-Benz Vans xEVs 28,488 (all BEV, p.49). No Group total printed. Cars figure includes equity-method BBAC unit sales; Vans figure includes FBAC and licensee Prestige Auto." },
+    { "metric": "au_electrified_sales", "year": 2024, "state": "disclosed", "value": 387126, "unit": "units", "status": "derived", "assurance": { "level": "not_stated" }, "page": "PDF pp.48-49", "note": "Derived: Cars xEVs 367,610 + Vans xEVs 19,516." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "disclosed", "value": 197311, "unit": "units", "status": "derived", "assurance": { "level": "not_stated" }, "page": "PDF pp.48-49", "note": "Derived: Mercedes-Benz Cars BEVs 168,823 (p.48) + Mercedes-Benz Vans electrified vehicles 28,488, stated as exclusively all-electric (p.49, footnote 3)." },
+    { "metric": "au_bev_sales", "year": 2024, "state": "disclosed", "value": 204575, "unit": "units", "status": "derived", "assurance": { "level": "not_stated" }, "page": "PDF pp.48-49", "note": "Derived: Cars BEVs 185,059 + Vans electrified (all-electric) 19,516." }
+  ],
+  "targets": [
+    { "id": "mbg-s12-production-2030", "category": "emissions", "type": "absolute", "description": "Reduce CO2 emissions in production (Scope 1 and 2, market-based) by 80% by 2030 compared to 2018.", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 80, "unit": "% reduction" }, "latest": { "year": 2025, "value": 400, "unit": "thousand t CO2 (in production)" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.129; latest PDF p.147", "note": "The earlier 50% target was validated by the SBTi in 2019 as 1.5°C-aligned and achieved in 2022; the raised 80% target is not stated as validated, and the company currently considers the prerequisites for renewed SBTi validation unmet (PDF p.127). 2018 baseline: Scope 1 650,000 t CO2, Scope 2 1,040,000 t CO2 (footnote 4)." },
+    { "id": "mbg-ambition-2039", "category": "emissions", "type": "net_zero", "description": "'Ambition 2039': a net carbon-neutral new vehicle fleet along the entire value chain and over the entire life cycle.", "scopes": ["1", "2", "3"], "target": { "year": 2039 }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.128", "note": "'Net carbon-neutral' allows compensation of unavoided emissions through certified offsetting projects (footnote 3)." },
+    { "id": "mbg-logistics-2039", "category": "emissions", "type": "absolute", "description": "Mercedes-Benz Cars and Vans: reduce CO2 emissions in logistics by 60% by 2039 compared to 2021.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2039, "value": 60, "unit": "% reduction" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.128" },
+    { "id": "mbg-renewable-energy-2030", "category": "energy", "type": "increase_to", "description": "Increase the share of renewable energies in production to 70% at Mercedes-Benz Cars and 80% at Mercedes-Benz Vans by 2030 (milestone towards 100% by 2039).", "target": { "year": 2030, "value": 70, "unit": "% of energy consumption (Cars)" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.129" },
+    { "id": "mbg-energy-per-vehicle-2030", "category": "energy", "type": "intensity", "description": "Reduce specific energy consumption in production per vehicle by 36% (Cars) and 16% (Vans) by 2030 compared to 2023.", "baseline": { "year": 2023, "value": 2.97, "unit": "MWh/vehicle (Cars)" }, "target": { "year": 2030, "value": 36, "unit": "% reduction (Cars)" }, "latest": { "year": 2025, "value": 2.7, "unit": "MWh/vehicle (Cars)" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.129; latest PDF p.140" },
+    { "id": "mbg-water-per-vehicle-2030", "category": "water", "type": "intensity", "description": "Reduce water supply per vehicle by 50% (Cars) and 19% (Vans) by 2030 compared to 2023; applies to all own production sites.", "baseline": { "year": 2023, "value": 4.03, "unit": "m3/vehicle (Cars)" }, "target": { "year": 2030, "value": 50, "unit": "% reduction (Cars)" }, "latest": { "year": 2025, "value": 3.81, "unit": "m3/vehicle (Cars)" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.153; latest PDF p.155" },
+    { "id": "mbg-waste-per-vehicle-2030", "category": "waste", "type": "intensity", "description": "Reduce total waste per vehicle in production by 19% (Cars) and 16% (Vans), and waste for disposal per vehicle by 54% (Cars) and 71% (Vans), by 2030 compared to 2023.", "baseline": { "year": 2023 }, "target": { "year": 2030, "value": 19, "unit": "% reduction in total waste per vehicle (Cars)" }, "validation": "self_declared", "source": "mbg-ar-2025", "page": "PDF p.161" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Group Sustainability Statement prepared under the CSRD and ESRS", "source": "mbg-ar-2025", "page": "PDF p.106" },
+    { "name": "TCFD", "detail": "Climate risk and opportunity dimensions based on the TCFD classification", "source": "mbg-ar-2025", "page": "PDF p.115" },
+    { "name": "CDP", "detail": "Participated in the CDP Climate rating (score A-)", "source": "mbg-ar-2025", "page": "PDF p.64" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Gross water withdrawal is not printed; only 'water supply' (withdrawal minus transfer to third parties, 7,170 thousand m3) and ESRS water consumption are given.", "source": "mbg-ar-2025", "page": "PDF pp.153-155" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable electricity share or separate renewable electricity volume; renewable purchased electricity is combined with heat, steam and cooling in the ESRS energy table.", "source": "mbg-ar-2025", "page": "PDF p.140" },
+    { "metric": "ghg_scope1", "year": 2025, "kind": "ambiguous", "description": "ESRS GHG table rounds Scope 1 and Scope 2 to 0.1 million t CO2e (Scope 2 market-based shows 0.1 for both years), so small changes and precise peer comparisons are not possible from this table.", "source": "mbg-ar-2025", "page": "PDF p.145" },
+    { "metric": "au_electrified_sales", "year": 2025, "kind": "other", "description": "No Group-level xEV or BEV unit sales total is printed; values are derived by adding the Mercedes-Benz Cars and Mercedes-Benz Vans division figures, which include sales of equity-method affiliates (BBAC, FBAC) per the unit-sales definition.", "source": "mbg-ar-2025", "page": "PDF pp.48-49" }
+  ],
+  "comparabilityNotes": ["GHG, energy, water and waste follow the CSRD/ESRS Sustainability Statement, prepared on the scope of consolidation of the consolidated financial statements; the report does not name a GHG Protocol consolidation approach (PDF p.106).", "Scope 1 and Scope 2 are printed in million t CO2e to one decimal, which makes them much coarser than most peers' figures.", "Scope 3 (118.8 Mt) includes vehicles sold by equity-method investments BBAC and FBAC; 2024 Scope 3 categories 1, 2 and 14 were affected by methodology changes.", "Total waste 2025 includes one-off construction and demolition waste; production waste fell from 518.0 kt to 484.8 kt.", "Electrified and BEV unit sales are derived sums of Cars and Vans division figures; Vans xEVs are all BEVs, Cars xEVs are PHEVs plus BEVs (no hybrids counted)."]
+}

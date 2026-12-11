@@ -1,0 +1,77 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "phillips-66",
+    "name": "Phillips 66",
+    "legalName": "Phillips 66",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "PSX" }
+    ],
+    "hq": {
+      "city": "Houston",
+      "country": "United States",
+      "lat": 29.76,
+      "lon": -95.37
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Oil & Gas Refining & Marketing",
+      "sasb": "Oil & Gas - Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The CDP 2025 response reports data for the year ending 12/31/2024 (CDP p.9); the 10-K covers the fiscal year ended 31 December 2025."
+    },
+    "website": "https://www.phillips66.com",
+    "sustainabilityPage": "https://www.phillips66.com/sustainability/"
+  },
+  "researchStatus": "partial",
+  "researchNotes": "Latest obtainable document with absolute data: Phillips 66 2025 CDP questionnaire response (company-published in its ESG library, reporting year 2024), PDF pp.9, 105-106, 119-120, 144-146. The 2026 Sustainability and People Highlights Report (RY2025) is only on Issuu and could not be saved. Targets from the IFRS S2 disclosure (p.14). Downgraded to partial: data are calendar 2024 (one year behind the newest report, which is published only on Issuu) and the energy table was not read.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "p66-cdp",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none"
+    }
+  },
+  "sources": [
+    { "id": "p66-cdp", "organisation": "Phillips 66", "title": "Phillips 66 2025 CDP Corporate Questionnaire response (company-published export, data for year ending 31 Dec 2024)", "type": "other", "url": "https://phillips66.widen.net/s/pc86bspvnn/phillips-66-cdp-responses", "accessed": "2026-12-11", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Company's own response text, listed in its ESG library. PDF page numbers used; printed footer page numbers are 1-2 lower. Numbers are printed without separators." },
+    { "id": "p66-ifrs-s2", "organisation": "Phillips 66", "title": "Climate-Related Disclosure (IFRS S2)", "type": "other", "url": "https://phillips66.widen.net/s/dxkp6fbc8f/climate-related-disclosure-ifrs-s2", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for targets and frameworks. Contains no absolute emissions values." },
+    { "id": "p66-ghg-review", "organisation": "Phillips 66", "title": "Independent Limited Assurance Report (ERM CVS, RY2025)", "type": "other", "url": "https://phillips66.widen.net/s/tdtk9jlgpx/independent-review-of-ghg-emissions", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Assurance statement only; no figures." },
+    { "id": "p66-10k-2025", "organisation": "Phillips 66", "title": "Form 10-K for the fiscal year ended 31 December 2025", "type": "annual_report", "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001534701/54e20f71-238d-429c-ab9b-8466fb12e8d4.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for profile and target statements; no absolute GHG values." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "other", "source": "p66-cdp", "assurance": { "level": "none" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 32700000, "unit": "tCO2e", "page": "PDF p.105", "reportedWording": "(7.6.1) Gross global Scope 1 emissions (metric tons CO2e) | 32700000", "note": "Value printed as 32700000 (rounded to 0.1 million)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 7500000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.106", "reportedWording": "(7.7.2) Gross global Scope 2, market-based emissions (metric tons CO2e) | 7500000" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "not_disclosed", "scope2Method": "location", "page": "PDF p.98", "note": "CDP 7.3.1: 'We are not reporting a Scope 2, location-based figure'." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "not_found", "page": "PDF p.106", "note": "Only Category 11 (use of sold products) is calculated; other categories are listed as not relevant or not reported. No total printed; not summed." },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 365000000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "(7.8.2) Emissions in reporting year (metric tons CO2e) | 365000000", "note": "Use of sold products; assumes fuels are 100% combusted by end users." },
+    { "metric": "energy_total", "year": 2024, "state": "not_assessed", "page": "PDF pp.114-115", "note": "Not assessed: the CDP energy table (7.30.1) did not extract as text, so the document was not fully read for this metric. Not evidence that the value is absent." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "not_assessed", "page": "PDF pp.114-115", "note": "Not assessed: the CDP energy table (7.30.1) did not extract as text, so the document was not fully read for this metric. Not evidence that the value is absent." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 104265, "unit": "ML", "page": "PDF p.144", "reportedWording": "(9.2.2.1) Volume (megaliters/year) | 104265", "note": "Total withdrawals across all operations." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 54494, "unit": "ML", "page": "PDF p.146", "reportedWording": "(9.2.2.1) Volume (megaliters/year) | 54494", "note": "Total consumption." },
+    { "metric": "waste_total", "year": 2024, "state": "not_found", "page": "PDF pp.119-120", "note": "Hazardous waste (0.04 million metric tons, p.119) and non-hazardous waste (0.21 million metric tons, p.120) are given separately and rounded; no total printed, not summed." }
+  ],
+  "targets": [
+    { "id": "p66-2030-scope12-intensity", "category": "emissions", "type": "intensity", "description": "Reduce Scope 1 and 2 emissions intensity (tCO2e/MBOE, operated assets) by 30% by 2030 and 50% by 2050.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "validation": "not_stated", "source": "p66-ifrs-s2", "page": "PDF p.14", "note": "50% by 2050 also stated." },
+    { "id": "p66-2030-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Reduce Scope 3 (products) emissions intensity by 15% by 2030.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 15, "unit": "% reduction" }, "validation": "not_stated", "source": "p66-ifrs-s2", "page": "PDF p.14" }
+  ],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "kind": "blocked_source", "description": "The 2026 Sustainability and People Highlights Report (reporting year 2025, with data tables) is published only on Issuu (https://issuu.com/phillips66co/docs/2026_sustainability_and_people_highlights) and cannot be saved. A person should save it so RY2025 values and energy, waste and renewable data can be added.", "source": "p66-cdp", "page": "n/a" },
+    { "metric": "energy_total", "year": 2024, "kind": "missing", "description": "CDP energy table (7.30.1) values are not readable in the extracted text.", "source": "p66-cdp", "page": "PDF p.114" },
+    { "metric": "waste_total", "year": 2024, "kind": "ambiguous", "description": "Hazardous and non-hazardous waste generated are reported separately in million metric tons (rounded); no total.", "source": "p66-cdp", "page": "PDF pp.119-120" }
+  ],
+  "comparabilityNotes": ["Values are for calendar year 2024 from the company's CDP response, not RY2025; the RY2025 assurance statement (ERM CVS, limited) exists but the figures are in an Issuu-only report.", "Boundary is operated assets (operational control); operated joint ventures such as WRB Refining are included at 100%, non-operated JVs such as CPChem and MiRO are excluded (CDP p.105).", "Scope 3 covers only Category 11 (use of sold products); this is not a full Scope 3 total."]
+}

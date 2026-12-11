@@ -1,0 +1,103 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "neste",
+    "name": "Neste",
+    "legalName": "Neste Oyj",
+    "listings": [
+      { "exchange": "Nasdaq Helsinki", "ticker": "NESTE" }
+    ],
+    "hq": {
+      "city": "Espoo",
+      "country": "Finland",
+      "lat": 60.21,
+      "lon": 24.66
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Oil & Gas Refining & Marketing (renewable fuels)",
+      "sasb": "Oil & Gas – Refining & Marketing (EM-RM)",
+      "sasbCodes": ["EM-RM"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Annual Report 2025 sustainability data cover 1 January to 31 December 2025 (data package PDF p.4)."
+    },
+    "website": "https://www.neste.com",
+    "sustainabilityPage": "https://www.neste.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Neste Annual Report 2025 Sustainability data package (PDF pp.4-7, 15, 20). The sustainability statement inside the Review by the Board of Directors was not read in detail; the full Annual Report PDF is stored locally for reference.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "neste-sdp2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG Oy Ab",
+      "scope": "Numerical information in the Value creation section (p.35) and the Performance in figures section (pp.36-42) of the Sustainability data package (assurance report, PDF p.20)"
+    }
+  },
+  "sources": [
+    { "id": "neste-sdp2025", "organisation": "Neste Oyj", "title": "Neste Annual Report 2025: Sustainability data package", "type": "sustainability_report", "url": "https://www.neste.com/files/pdf/7spez01rONU0ftvjP9pujP-Neste_Annual_Report_2025_Sustainability_Data_Package.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page + 30 (PDF p.6 is printed p.36). Numbers use comma thousands separators and are rounded to thousands in the climate table." },
+    { "id": "neste-ar2025", "organisation": "Neste Oyj", "title": "Neste Annual Report 2025", "type": "annual_report", "url": "https://www.neste.com/files/pdf/3zHO401Kf2W4YihDtm9uNK-Neste_Annual_Report_2025.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Full annual report including the sustainability statement; stored locally, used for context only." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "neste-sdp2025", "assurance": { "level": "limited", "provider": "KPMG Oy Ab", "scope": "Numerical information in the Value creation section (p.35) and the Performance in figures section (pp.36-42) of the Sustainability data package (assurance report, PDF p.20)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 2669000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Direct CO emissions (scope 1) | 2,669,000 | 2,290,000 | 2,291,000" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 2290000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Direct CO emissions (scope 1) | 2,669,000 | 2,290,000 | 2,291,000", "note": "Prior-year column; 2025 and 2024 data are not comparable with 2023 (ESRS-aligned scope)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 412000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.6 (printed p.36)", "reportedWording": "Indirect GHG emissions (scope 2, market-based) | 412,000 | 393,000 | 463,000" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 393000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.6 (printed p.36)", "reportedWording": "Indirect GHG emissions (scope 2, market-based) | 412,000 | 393,000 | 463,000" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 466000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.6 (printed p.36)", "reportedWording": "Indirect GHG emissions (scope 2, location-based) | 466,000 | 470,000 | 503,000" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 470000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.6 (printed p.36)", "reportedWording": "Indirect GHG emissions (scope 2, location-based) | 466,000 | 470,000 | 503,000" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 51590000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Other indirect GHG emissions (scope 3) | 51,590,000 | 56,490,000 | 58,000,000", "note": "Row label printed as 'Other indirect GHG emissions (scope 3)'; the listed categories sum to this figure." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 56490000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Other indirect GHG emissions (scope 3) | 51,590,000 | 56,490,000 | 58,000,000" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 13564000, "unit": "MWh", "page": "PDF p.7 (printed p.37)", "reportedWording": "Total energy consumption, MWh | 13,564,000 | 12,272,000 | 12,600,000", "note": "Includes fossil, nuclear and renewable sources (80% fossil, 5% nuclear, 15% renewable)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 12272000, "unit": "MWh", "page": "PDF p.7 (printed p.37)", "reportedWording": "Total energy consumption, MWh | 13,564,000 | 12,272,000 | 12,600,000" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "note": "Only the share of renewable sources in total energy consumption (15%, p.37) is printed; no renewable share of electricity in the Sustainability data package pp.36-37 or its principles pp.48-49." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 9298000, "unit": "m3", "page": "PDF p.7 (printed p.37)", "reportedWording": "Total water withdrawal by source | 9,298,000 | 8,921,000 | 9,562,000", "note": "Unit printed as m3/a. Surface water 7,866,000 + third-party 1,432,000." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 8921000, "unit": "m3", "page": "PDF p.7 (printed p.37)", "reportedWording": "Total water withdrawal by source | 9,298,000 | 8,921,000 | 9,562,000", "note": "Prior-year column; marked 'Figure revised' in the report." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "note": "Withdrawal and discharge are printed (pp.36-37) but no total water consumption figure was found in the Sustainability data package." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 194000, "unit": "t", "page": "PDF p.5 (printed p.35)", "reportedWording": "• Waste generated 194,000t of which 37% was", "note": "Value-creation table (rounded). Performance table p.37 lists non-hazardous 53,500 t and hazardous 140,300 t (sum 193,800 t)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 37, "unit": "%", "page": "PDF p.5 (printed p.35)", "reportedWording": "• Waste generated 194,000t of which 37% was", "note": "Report says 'recycled or recovered'; line continues on the next extracted line." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 5070000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Purchased goods and services | 5,070,000 | 7,390,000 | 5,800,000" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 7390000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Purchased goods and services | 5,070,000 | 7,390,000 | 5,800,000" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 90000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Fuel- and energy-related activities | 90,000 | 100,000 | <50,000" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 100000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Fuel- and energy-related activities | 90,000 | 100,000 | <50,000" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 670000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Upstream transportation and distribution | 670,000 | 820,000 | 2,000,000" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 820000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Upstream transportation and distribution | 670,000 | 820,000 | 2,000,000" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 30000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Waste generated in operations | 30,000 | 310,000 | 400,000" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 310000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Waste generated in operations | 30,000 | 310,000 | 400,000" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 590000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Downstream transportation and distribution | 590,000 | 720,000 | 700,000" },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "disclosed", "value": 720000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Downstream transportation and distribution | 590,000 | 720,000 | 700,000" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 42240000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Use of sold products | 42,240,000 | 45,070,000 | 47,700,000" },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 45070000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Use of sold products | 42,240,000 | 45,070,000 | 47,700,000" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1110000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "End-of-life treatment of sold products | 1,110,000 | 900,000 | 1,100,000" },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 900000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "End-of-life treatment of sold products | 1,110,000 | 900,000 | 1,100,000" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 1790000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Investments | 1,790,000 | 1,180,000 | -" },
+    { "metric": "ghg_scope3_c15", "year": 2024, "state": "disclosed", "value": 1180000, "unit": "tCO2e", "page": "PDF p.6 (printed p.36)", "reportedWording": "Investments | 1,790,000 | 1,180,000 | -" }
+  ],
+  "targets": [
+    { "id": "neste-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce GHG emissions in Neste's own operations (scope 1 & 2) by 24% by 2030, 50% by 2035 and 80% by 2040 compared to 2019 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 24, "unit": "% reduction" }, "validation": "not_stated", "source": "neste-sdp2025", "page": "PDF p.6 (printed p.36)", "note": "Further milestones: 50% by 2035, 80% by 2040. Report says the targets used SBTi guidance but does not state SBTi validation." },
+    { "id": "neste-scope3-use-phase-2040", "category": "emissions", "type": "intensity", "description": "Reduce the use-phase emission intensity of sold products by 50% by 2040 compared to 2020 levels.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2040, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 54, "unit": "gCO2e/MJ" }, "validation": "not_stated", "source": "neste-sdp2025", "page": "PDF p.6 (printed p.36)" },
+    { "id": "neste-handprint-2030", "category": "emissions", "type": "qualitative", "description": "Help Neste's customers reduce their greenhouse gas emissions by at least 20 million tons annually by 2030 with renewable and circular solutions.", "target": { "year": 2030 }, "latest": { "year": 2025, "value": 14.2, "unit": "MtCO2e" }, "validation": "not_stated", "source": "neste-sdp2025", "page": "PDF p.6 (printed p.36)", "note": "Entity-specific carbon handprint (avoided emissions vs fossil fuel), not a reduction of Neste's own emissions." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Reporting meets ESRS requirements (Delegated Regulation (EU) 2023/2772)", "source": "neste-sdp2025", "page": "PDF p.4" },
+    { "name": "TCFD", "detail": "Commits to applying TCFD principles; TCFD index on p.44", "source": "neste-sdp2025", "page": "PDF p.4" },
+    { "name": "SASB", "detail": "Selected indicators from SASB Oil & Gas Refining and Marketing and Biofuels; content index p.45", "source": "neste-sdp2025", "page": "PDF p.4" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Only the renewable share of total energy (15%) is printed, not of electricity.", "source": "neste-sdp2025", "page": "PDF p.7 (printed p.37)" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "No total water consumption figure in the data package; only withdrawal and discharge.", "source": "neste-sdp2025", "page": "PDF p.7 (printed p.37)" },
+    { "kind": "other", "description": "Neste does not publish a separate GRI index in 2025 (refers to GRI principles for relevant metrics). Sustainability statement in the Review by the Board of Directors not cross-checked.", "source": "neste-sdp2025", "page": "PDF p.4" }
+  ],
+  "comparabilityNotes": ["Joint operations, joint ventures and associates outside Neste's operational control (including Martinez Renewables) are excluded from own-operations data.", "2025 and 2024 climate data are ESRS-aligned and not comparable with 2023 disclosures; only 2025 and 2024 are recorded.", "Scope 3 is dominated by use of sold products (about 82%); only categories printed in the report are recorded.", "Neste is a renewable fuels refiner, so refining-intensity KPIs are not comparable with crude-oil refiners without caution."]
+}

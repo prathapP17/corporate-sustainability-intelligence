@@ -1,0 +1,97 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "stellantis",
+    "name": "Stellantis",
+    "legalName": "Stellantis N.V.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "STLA" },
+      { "exchange": "Euronext Milan", "ticker": "STLAM" },
+      { "exchange": "Euronext Paris", "ticker": "STLAP" }
+    ],
+    "hq": {
+      "city": "Hoofddorp",
+      "country": "Netherlands",
+      "lat": 52.3,
+      "lon": 4.69
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year: the Sustainability Statement covers the year ended 31 December 2025 (p.200)."
+    },
+    "website": "https://www.stellantis.com"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ESRS Sustainability Statement in the Stellantis N.V. 2025 Annual Report (official ESEF/iXBRL copy from filings.xbrl.org, since stellantis.com returned HTTP 403 to curl): energy p.239, GHG p.240, water pp.250-251, targets pp.206 and 237, ESRS index pp.325-329. Principal office Taurusavenue 1, Hoofddorp (p.13); corporate seat Amsterdam (p.109). The Sustainability Statement is covered by Deloitte's limited assurance (pp.195-200).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "stellantis-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte Accountants B.V.",
+      "scope": "Whole 2025 Sustainability Statement (Dutch Standard 3810N, based on ISAE 3000), pp.195-200; 2021 base-year results are not assured"
+    }
+  },
+  "sources": [
+    { "id": "stellantis-ar-2025", "organisation": "Stellantis N.V.", "title": "Stellantis N.V. Annual Report 2025 (ESEF filing, incl. ESRS Sustainability Statement)", "type": "annual_report", "url": "https://filings.xbrl.org/549300LKT9PW7ZIBDF31/2025-12-31/ESEF/NL/0/stellantis-2025-12-31-en/reports/stellantis-2025-12-31-en.xhtml", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Official ESEF (iXBRL XHTML) annual report for the year ended 31 Dec 2025, filed in the Netherlands (LEI 549300LKT9PW7ZIBDF31); stellantis.com refused curl with HTTP 403. Printed page numbers equal the XHTML page markers of the extracted text. GHG is printed in million tons CO2-eq with one decimal; energy in MWh; water in million m3. Comma thousands separators." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "stellantis-ar-2025", "assurance": { "level": "limited", "provider": "Deloitte Accountants B.V.", "scope": "Limited assurance on the consolidated Sustainability Statement for the year ended 31 Dec 2025 (Dutch Standard 3810N / ISAE 3000), pp.195-199" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 1.3, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Gross Scope 1 GHG Emissions | 1.3 | 1.1 | 1.8", "note": "Includes 0.1 Mt from Stellantis-owned logistics trucks, reclassified from Scope 3 categories 4 and 9 starting in 2025 (footnote 2); sites alone 1.2 Mt.", "trendBreak": true },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 1.1, "unit": "MtCO2e", "page": "p.240", "note": "Excludes owned logistics trucks (then reported in Scope 3)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1.2, "unit": "MtCO2e", "scope2Method": "market", "page": "p.240", "reportedWording": "Gross market-based Scope 2 GHG emissions | 1.2 | 1.4 | 2.4" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1.4, "unit": "MtCO2e", "scope2Method": "market", "page": "p.240" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1.7, "unit": "MtCO2e", "scope2Method": "location", "page": "p.240", "reportedWording": "Gross location-based Scope 2 GHG emissions | 1.7 | 1.8 | n.a." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 1.8, "unit": "MtCO2e", "scope2Method": "location", "page": "p.240" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 389.4, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Total Gross indirect (Scope 3) GHG emissions | 389.4 | 412.2 | 523.3", "note": "Covers significant categories only (1, 4, 6, 7, 9, 11, 12); categories below 1% individually and 2% in aggregate are excluded (p.239). From 2025, owned logistics trucks moved from categories 4 and 9 to Scope 1." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 412.2, "unit": "MtCO2e", "page": "p.240" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 38.6, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 1 Purchased goods and services | 38.6 | 39.2 | 43.5" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1.3, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 4 Upstream transportation and distribution | 1.3 | 1.3 | 1.2" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.1, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 6 Business travel | 0.1 | 0.0 | 0.0" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.4, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 7 Employee commuting | 0.4 | 0.3 | n.a." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1.5, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 9 Downstream transportation | 1.5 | 1.4 | 1.2" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 345.5, "unit": "MtCO2e", "status": "derived", "page": "p.240", "note": "Derived: the report prints category 11 in two rows, 'Use of sold products (vehicles sold)' 337.3 Mt (well-to-tank 40.6 + tank-to-wheel 296.7) and 'Use of sold products (vehicle maintenance)' 8.2 Mt; 337.3 + 8.2 = 345.5 Mt." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 2, "unit": "MtCO2e", "page": "p.240", "reportedWording": "Category 12 End-of-life treatment of sold products | 2.0 | 2.0 | 2.3" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 12577752, "unit": "MWh", "page": "p.239", "reportedWording": "Total energy consumption (calculated as the sum of lines 6, 7 and 11) | 12,577,752 | 12,311,232", "note": "2025 includes fuel used by company-owned logistics trucks, not included in 2024 (footnote 1).", "trendBreak": true },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 12311232, "unit": "MWh", "page": "p.239" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "pp.237-241", "note": "No renewable share of electricity is printed. The energy table (p.239) combines purchased electricity, heat, steam and cooling from renewable sources (1,861,276 MWh) with no separate electricity total, so a share of electricity cannot be derived. The entity-specific 'Percentage of decarbonized electricity used in own operations' (59%, p.237) is not defined as renewable-only. Renewable energy is 15.4% of total energy (p.239)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 21.9, "unit": "million m3", "page": "p.250", "reportedWording": "Total water withdrawal | 21.9 | 5.6 | 22.0 | 6.0", "note": "Worldwide; of which 5.6 million m3 in water-stressed areas." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 22, "unit": "million m3", "page": "p.250" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 6.9, "unit": "million m3", "page": "p.250", "reportedWording": "Total water consumed | 6.9 | 2.4 | 7.7 | 2.5", "note": "Worldwide; withdrawal minus discharges. Exact figure 6,932,589 m3 in the water intensity table (p.251)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 7.7, "unit": "million m3", "page": "p.250" },
+    { "metric": "waste_total", "year": 2025, "state": "not_disclosed", "page": "p.329", "note": "The ESRS datapoint table marks E5-5 'Non-recycled waste' and 'Hazardous waste and radioactive waste' as NM (non-material); the Resource Outflows section (pp.263-264) gives no operational waste quantities." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "not_found", "page": "pp.25, 231", "note": "The Annual Report gives no BEV sales or shipment volume; p.231 states only the number of BEV models whose retail sales began in 2025 (9), and p.25 a B-segment BEV market share." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "not_found", "page": "pp.231, 240", "note": "No electrified (BEV/PHEV/HEV) sales volume is printed in the Annual Report or its Sustainability Statement." }
+  ],
+  "targets": [
+    { "id": "stellantis-s123-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute GHG emissions across Scopes 1, 2 and 3 by 20-30% by 2030 vs 2021 (range).", "scopes": ["1", "2", "3"], "baseline": { "year": 2021, "value": 527.5, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 20, "unit": "% reduction (lower end of 20-30% range)" }, "latest": { "year": 2025, "value": 391.9, "unit": "MtCO2e" }, "validation": "self_declared", "source": "stellantis-ar-2025", "page": "p.237", "note": "Revised in 2025; expressed as a range. The report states current targets do not align with an SBTi 1.5°C pathway. 26% reduction vs 2021 achieved in 2025. Conditioned on external enablers (footnote 1)." },
+    { "id": "stellantis-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 47-50% by 2030 vs 2021 (Stellantis sites; excludes owned logistics trucks).", "scopes": ["1", "2"], "baseline": { "year": 2021, "value": 4.2, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 47, "unit": "% reduction (lower end of 47-50% range)" }, "latest": { "year": 2025, "value": 2.4, "unit": "MtCO2e" }, "validation": "self_declared", "source": "stellantis-ar-2025", "page": "p.237", "note": "43% reduction vs 2021 achieved in 2025." },
+    { "id": "stellantis-netzero-2050", "category": "emissions", "type": "net_zero", "description": "Carbon Net Zero by 2050 across Scopes 1, 2 and 3, with single-digit percent compensation of residual emissions.", "scopes": ["1", "2", "3"], "baseline": { "year": 2021 }, "target": { "year": 2050 }, "validation": "self_declared", "source": "stellantis-ar-2025", "page": "p.237" },
+    { "id": "stellantis-decarb-electricity-2030", "category": "energy", "type": "increase_to", "description": "Raise the share of decarbonized electricity used in own operations to 70% by 2030.", "baseline": { "year": 2021, "value": 45, "unit": "%" }, "target": { "year": 2030, "value": 70, "unit": "%" }, "latest": { "year": 2025, "value": 59, "unit": "%" }, "validation": "self_declared", "source": "stellantis-ar-2025", "page": "p.237" },
+    { "id": "stellantis-water-2030", "category": "water", "type": "intensity", "description": "Total water withdrawal normalized of 3.0-3.4 m3 per vehicle produced by 2030 (manufacturing sites).", "baseline": { "year": 2021, "value": 4.61, "unit": "m3/vehicle" }, "target": { "year": 2030, "value": 3.4, "unit": "m3/vehicle (upper end of 3.0-3.4 range)" }, "latest": { "year": 2025, "value": 3.68, "unit": "m3/vehicle" }, "validation": "self_declared", "source": "stellantis-ar-2025", "page": "p.249", "note": "Previously 3.0 m3/vehicle; widened to a range in 2025. 2021 base-year figure unaudited." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability Statement prepared under CSRD/ESRS on a voluntary basis (CSRD not yet transposed into Dutch law)", "source": "stellantis-ar-2025", "page": "p.200" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable electricity percentage; the energy table mixes electricity, heat, steam and cooling, and the 59% 'decarbonized electricity' KPI is not defined as renewable-only (it may include nuclear).", "source": "stellantis-ar-2025", "page": "pp.237, 239" },
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "Waste datapoints (ESRS E5-5 non-recycled and hazardous waste) assessed as non-material; no operational waste figures reported.", "source": "stellantis-ar-2025", "page": "p.329" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Scope 3 inventory includes only categories 1, 4, 6, 7, 9, 11 and 12; other categories are excluded as insignificant (<1% each, <2% combined). The listed categories sum to the printed total.", "source": "stellantis-ar-2025", "page": "pp.239-240" },
+    { "metric": "au_bev_sales", "year": 2025, "kind": "missing", "description": "BEV and electrified sales volumes are not printed in the Annual Report; a separate CSR/sustainability report or investor material may hold them (not checked as a values source here).", "source": "stellantis-ar-2025", "page": "pp.25, 231" }
+  ],
+  "comparabilityNotes": ["GHG figures are printed in million tCO2e rounded to one decimal, so Scope 1 and 2 values carry roughly ±0.05 Mt rounding.", "From 2025, emissions from Stellantis-owned logistics trucks moved from Scope 3 (categories 4 and 9) to Scope 1, and their fuel was added to energy consumption; 2025 Scope 1 and energy are not like-for-like with 2024.", "Reporting scope follows the consolidated financial statements (parent and controlled subsidiaries) extended to sites under operational control (p.201); no single GHG Protocol consolidation approach is named.", "Scope 3 category 11 includes vehicle maintenance as a separate row in addition to vehicle use (well-to-wheel)."]
+}

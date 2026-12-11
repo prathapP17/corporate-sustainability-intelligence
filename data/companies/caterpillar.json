@@ -1,0 +1,90 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "caterpillar",
+    "name": "Caterpillar",
+    "legalName": "Caterpillar Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CAT" }
+    ],
+    "hq": {
+      "city": "Irving",
+      "country": "United States",
+      "lat": 32.81,
+      "lon": -96.95
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Construction Machinery & Heavy Transportation Equipment",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The reporting period is the 2025 calendar year, which is also Caterpillar's fiscal year (2025 Sustainability Report, PDF p.56)."
+    },
+    "website": "https://www.caterpillar.com",
+    "sustainabilityPage": "https://www.caterpillar.com/en/investors/reports.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESG data tables (PDF pp.58-59), endnotes (p.62), Scope 3 page (p.26), SASB index (p.66), About this report (p.56) and the ERM CVS limited assurance report (pp.63-65) of the Caterpillar 2025 Sustainability Report (calendar/fiscal 2025). Listing and HQ city confirmed against SEC EDGAR company data (NYSE: CAT, Irving TX).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "cat-sr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "ERM Certification & Verification Services Incorporated (ERM CVS)",
+      "scope": "ISAE 3000 (Revised) limited assurance of 2025 Scope 1, Scope 2 (location- and market-based), total energy, total electricity, Scope 3 Category 11 and total water consumption, plus intensities and safety indicators (PDF p.63)."
+    }
+  },
+  "sources": [
+    { "id": "cat-sr-2025", "organisation": "Caterpillar Inc.", "title": "Caterpillar Inc. 2025 Sustainability Report", "type": "sustainability_report", "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260508-cac43-ec231", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "78-page PDF on Caterpillar's Scene7 content server. Printed page numbers match PDF page numbers. ESG data tables show 2018 baseline (goal rows only) and 2021-2025 columns; emissions in million metric tons CO2e, energy in million gigajoules, water in billion U.S. gallons, waste in metric tons." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "cat-sr-2025", "assurance": { "level": "limited", "provider": "ERM Certification & Verification Services Incorporated (ERM CVS)", "scope": "Limited (ISAE 3000 Revised): Scope 1, Scope 2 location- and market-based, total Scope 1+2 and intensity, total energy and intensity, total electricity, Scope 3 Category 11 and intensity, total water consumption and intensity, LTCFR and RIF, for 2025 only. Waste is not in the selected information (PDF p.63)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 0.74, "unit": "MtCO2e", "page": "PDF p.58", "reportedWording": "Scope 1 Direct GHG emissions | 0.74 | 0.74 | 0.69 | 0.68 | 0.74", "note": "Columns are 2021-2025; the 2025 value is the last column. Printed as 'million metric tons CO2e'." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 0.68, "unit": "MtCO2e", "page": "PDF p.58", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 1 Direct GHG emissions | 0.74 | 0.74 | 0.69 | 0.68 | 0.74", "note": "Prior-year column of the 2025 table. The ERM CVS assurance covers 2025 only (PDF p.63)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 0.64, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.58", "reportedWording": "Scope 2 Market-based indirect | 0.78 | 0.75 | 0.75 | 0.69 | 0.64", "note": "Instruments: renewable energy guarantees of origin, energy contracts, supplier-specific rates, and otherwise grid-average factors (eGRID2023 rev2, IEA); no residual mix factors used in 2025 (endnote 2, PDF p.62)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 0.69, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.58", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 Market-based indirect | 0.78 | 0.75 | 0.75 | 0.69 | 0.64", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 0.73, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.58", "reportedWording": "Scope 2 Location-based indirect | 0.86 | 0.80 | 0.81 | 0.77 | 0.73" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 0.77, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.58", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 2 Location-based indirect | 0.86 | 0.80 | 0.81 | 0.77 | 0.73", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_disclosed", "page": "PDF pp.26, 59", "note": "No Scope 3 total is reported. Caterpillar reports only Category 11 (use of sold products) and states the remaining 14 categories are not relevant or immaterial, together under 5% of estimated Scope 3 emissions (PDF p.26). Category 11 is recorded separately; it is not used as a total." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 738, "unit": "MtCO2e", "page": "PDF p.59", "reportedWording": "Scope 3 GHG Emissions | 564 | 606 | 759 | 680 | 738", "note": "Enterprise use of sold products, lifetime emissions of products sold in the year (endnote 9, PDF p.62). Excludes upstream fuel production and refrigerant emissions; all liquid fuel assumed diesel and gaseous fuel natural gas." },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 680, "unit": "MtCO2e", "page": "PDF p.59", "assurance": { "level": "not_stated" }, "reportedWording": "Scope 3 GHG Emissions | 564 | 606 | 759 | 680 | 738", "note": "Prior-year column of the 2025 table." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 20.3, "unit": "million GJ", "page": "PDF p.58", "reportedWording": "Total energy use | 20.4 | 20.7 | 19.5 | 19.1 | 20.3", "note": "Printed in million gigajoules; also SASB RT-IG-130a.1 (PDF p.66)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 19.1, "unit": "million GJ", "page": "PDF p.58", "reportedWording": "Total energy use | 20.4 | 20.7 | 19.5 | 19.1 | 20.3", "assurance": { "level": "not_stated" }, "note": "Prior-year column of the 2025 data table." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.58, 62, 66", "note": "The tables print 'Renewable energy %' 32.0% (PDF p.58) and the SASB index reports it as RT-IG-130a.1 '(3) Percentage renewable' (p.66), a share of energy. Endnote 4 (p.62) does not state the denominator. No renewable electricity MWh is printed, so no electricity share can be derived. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 4.27, "unit": "billion gallons", "page": "PDF p.58", "reportedWording": "Total water | 3.74 | 4.14 | 4.57 | 4.20 | 4.27", "note": "Printed as 'billion U.S. gallons'. Caterpillar labels the breakdown 'Total water consumption by source' (cooling water from foundry operations 53.7%, municipal 24.7%, surface 8.9%, groundwater 10.8%, other 1.8%), and ERM CVS assures it as 'Total water consumption' (p.63); as a total by source it is treated as withdrawal. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 4.2, "unit": "billion gallons", "page": "PDF p.58", "assurance": { "level": "not_stated" }, "reportedWording": "Total water | 3.74 | 4.14 | 4.57 | 4.20 | 4.27", "note": "Prior-year column of the 2025 table." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 733000, "unit": "t", "page": "PDF p.59", "assurance": { "level": "none", "scope": "Waste is not in the ERM CVS selected information (PDF p.63)." }, "reportedWording": "Total waste | 567,000 575,000 620,000 594,000 | 733,000", "note": "Printed in metric tons." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 594000, "unit": "t", "page": "PDF p.59", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste | 567,000 575,000 620,000 594,000 | 733,000", "note": "Prior-year column of the 2025 table." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 92.4, "unit": "%", "page": "PDF p.59", "assurance": { "level": "none", "scope": "Waste is not in the ERM CVS selected information (PDF p.63)." }, "reportedWording": "Waste recycled | 90.8% | 89.6% | 91.0% | 90.7% | 92.4%", "note": "Reported as 'Waste recycled' share of waste, not explicitly a diversion rate." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 90.7, "unit": "%", "page": "PDF p.59", "assurance": { "level": "not_stated" }, "reportedWording": "Waste recycled | 90.8% | 89.6% | 91.0% | 90.7% | 92.4%", "note": "Prior-year column of the 2025 table." }
+  ],
+  "targets": [
+    { "id": "cat-2030-scope12-absolute", "category": "emissions", "type": "absolute", "description": "Science-based goal to reduce absolute Scope 1 and Scope 2 GHG emissions from operations by 30% from 2018 to 2030.", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 2.08, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 34, "unit": "% reduction" }, "validation": "not_stated", "source": "cat-sr-2025", "page": "PDF pp.8, 58", "note": "Report calls it 'science-based' but does not state SBTi validation. Scope 2 in the goal is market-based (endnote 1, p.62). 2018 baseline 2.08 and 2025 1.38 million metric tons CO2e (p.58)." },
+    { "id": "cat-2030-landfill-intensity", "category": "waste", "type": "intensity", "description": "Reduce landfill intensity (metric tons of landfill waste per million dollars of sales and revenues) by 50% from 2018 to 2030.", "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 48, "unit": "% reduction" }, "validation": "not_stated", "source": "cat-sr-2025", "page": "PDF pp.8, 59" },
+    { "id": "cat-2030-water-strategies", "category": "water", "type": "increase_to", "description": "Implement water management strategies at 100% of facilities located in water high-risk areas by 2030.", "target": { "year": 2030, "value": 100, "unit": "% of in-scope facilities" }, "latest": { "year": 2025, "value": 77, "unit": "% of in-scope facilities" }, "validation": "not_stated", "source": "cat-sr-2025", "page": "PDF pp.8, 58" }
+  ],
+  "frameworks": [
+    { "name": "SASB", "detail": "Prepared with reference to SASB (Industrial Machinery & Goods); SASB index.", "source": "cat-sr-2025", "page": "PDF pp.56, 66" },
+    { "name": "GRI", "detail": "With reference to the GRI Universal Standards; GRI index.", "source": "cat-sr-2025", "page": "PDF pp.56, 67-73" },
+    { "name": "TCFD", "detail": "In alignment with the 11 recommended TCFD disclosures; TCFD index and climate scenarios.", "source": "cat-sr-2025", "page": "PDF pp.56, 74-76" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Only 'Renewable energy %' (32.0%) is printed, mapped in the SASB index to RT-IG-130a.1 percentage renewable (a share of total energy). Endnote 4 does not state whether the denominator is total energy or electricity, so no renewable electricity share is recorded. Grid electricity is 87.0% of total electricity.", "source": "cat-sr-2025", "page": "PDF pp.58, 62, 66" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "ambiguous", "description": "The only water total, 'Total water' 4.27 billion U.S. gallons, is broken down under 'Total water consumption by source' and assured as 'Total water consumption'. Because it is a total by source (including 'cooling water from foundry operations'), it is recorded as withdrawal; no separate withdrawal or GRI 303-5 consumption figure is printed, though the GRI index points both 303-3 and 303-5 to this table.", "source": "cat-sr-2025", "page": "PDF pp.58, 63, 70" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "ambiguous", "description": "Unit inconsistency: the data table prints 'billion U.S. gallons' while the ERM CVS selected-information list says 'billion imperial gallons'. The table's U.S. gallons is used.", "source": "cat-sr-2025", "page": "PDF pp.58, 63" },
+    { "kind": "other", "description": "The PDF URL (Caterpillar Scene7 content server) was found via web search; caterpillar.com pages, including the reports page, returned Akamai 403 to curl and timed out in WebFetch, so the link from caterpillar.com/reports could not be confirmed. The document itself is Caterpillar's 2025 Sustainability Report.", "source": "cat-sr-2025" }
+  ],
+  "comparabilityNotes": ["Scope 3 covers only Category 11 (use of sold products, lifetime emissions of products sold in the year); no Scope 3 total is reported.", "Environmental data excludes office locations with fewer than 500 employees and minor operations with fewer than 50 employees (PDF p.56).", "Market-based Scope 2 uses grid-average factors (not residual mix) for facilities without instruments (endnote 2, PDF p.62).", "Waste recycled (92.4%) is used as the waste diversion rate; waste data is not externally assured.", "Only 2025 values are covered by the ERM CVS limited assurance; prior-year columns are not."]
+}

@@ -1,0 +1,120 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "stmicroelectronics",
+    "name": "STMicroelectronics",
+    "legalName": "STMicroelectronics N.V.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "STM" }
+    ],
+    "hq": {
+      "city": "Geneva (Plan-les-Ouates)",
+      "country": "Switzerland",
+      "lat": 46.2,
+      "lon": 6.14
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Semiconductors",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The sustainability statement's reporting period is consistent with the financial statements' period; tables are headed 'December 31, 2025' (2025 Dutch Statutory Annual Report, Section 3.4)."
+    },
+    "website": "https://www.st.com",
+    "sustainabilityPage": "https://www.st.com/content/st_com/en/about/sustainability/sustainability-reports.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS sustainability statement (Section 3.4) of the 2025 Dutch Statutory Annual Report, ESEF filing copy: energy E1-5 (p.102), Scope 1/2/3 E1-6 (pp.105-111), renewable electricity rate (p.97), water E3-4 (p.131), waste E5-5 (pp.138-139), EY limited assurance report (p.404). Page citations are printed page numbers; the XHTML page marker in the extracted text is printed page + 6. www.st.com timed out for curl and WebFetch, and investors.st.com and sec.gov returned HTTP 403 (Akamai / undeclared-agent block), so the ESEF copy on filings.xbrl.org was used; the 'Sustainability at a glance 2026' summary could not be read. Headquarters: the report gives the legal seat as Amsterdam and head offices at Schiphol, with 'headquarters and operational offices' at Plan-les-Ouates, Geneva (p.5); Geneva is used for the map. The report states listings on Euronext Paris, NYSE and Borsa Italiana (p.4) but prints no ticker; only the NYSE ticker STM is recorded, from the SEC EDGAR company record (data.sec.gov submissions, CIK 932787).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "stm-dar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "EY Accountants B.V.",
+      "scope": "Limited assurance on the whole consolidated sustainability statement (Section 3.4), Dutch Standard 3810N based on ISAE 3000 (Revised)"
+    }
+  },
+  "sources": [
+    { "id": "stm-dar-2025", "organisation": "STMicroelectronics N.V.", "title": "2025 Dutch Statutory Annual Report – Section 3.4 Sustainability statement (ESEF filing)", "type": "annual_report", "url": "https://filings.xbrl.org/213800Z8NOHIKRI42W10/2025-12-31/ESEF/NL/0/stm-2025-12-31-1-en/reports/stm-2025-12-31-1-en.xhtml", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "ESEF inline-XBRL report (Workiva) as filed, copy on filings.xbrl.org. The same report was furnished to the SEC on Form 6-K on 2026-03-26 (stm_arxmaster-dar2025sec.htm), which returned 403 to plain curl. Citations give printed page numbers; XHTML page marker = printed page + 6 (manifest pageOffset 6). Numbers use comma thousands separators; '—' means nil." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "stm-dar-2025", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "Limited assurance engagement on the consolidated sustainability statement for 2025 (ESRS and EU Taxonomy Article 8), Dutch Standard 3810N based on ISAE 3000 (Revised) (p.404). The 2025 intermediate milestones (SBTi-endorsed) are stated to be outside the assurance scope (pp.94, 101)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 471546, "unit": "tCO2e", "page": "p.105", "trendBreak": true, "reportedWording": "Scope 1 GHG emissions | 471,546 | 538,136 |", "note": "Consolidated accounting group. 2025 uses IPCC AR6 GWPs (AR5 before) and a refined, site-specific heat transfer fluid (HTF) estimate (131,690 tCO2e in 2025 vs 101,810 in 2024); the report says these refinements raised 2025 Scope 1, so the year-on-year change mixes method and operations (pp.105-106)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 538136, "unit": "tCO2e", "page": "p.111", "reportedWording": "Scope 1 GHG emissions from the consolidated accounting group | 538,136 | 471,546 | (12)%", "note": "2024 (base year) column of the 2025 report." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 136788, "unit": "tCO2e", "scope2Method": "market", "page": "p.106", "reportedWording": "Market-based Scope 2 GHG emissions | 136,788 | 171,347 |" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 171347, "unit": "tCO2e", "scope2Method": "market", "page": "p.106", "reportedWording": "Market-based Scope 2 GHG emissions | 136,788 | 171,347 |" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 818642, "unit": "tCO2e", "scope2Method": "location", "page": "p.106", "reportedWording": "Location-based Scope 2 GHG emissions | 818,642 | 864,057 |" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 864057, "unit": "tCO2e", "scope2Method": "location", "page": "p.106", "reportedWording": "Location-based Scope 2 GHG emissions | 818,642 | 864,057 |" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 3660187, "unit": "tCO2e", "page": "p.107", "reportedWording": "Total Gross indirect Scope 3 upstream GHG emissions | 3,660,187 | 3,837,356 |", "note": "Upstream categories 1-8 only (category 8 nil). Categories 9, 10 and 12 are not disclosed, category 11 is not reported, and 13-15 are stated as not relevant (pp.107-109). Spend-based, distance-based and average-data methods; no supplier primary data." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 3837356, "unit": "tCO2e", "page": "p.107", "reportedWording": "Total Gross indirect Scope 3 upstream GHG emissions | 3,660,187 | 3,837,356 |", "note": "Upstream categories 1-8 only, as for 2025." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2872353, "unit": "tCO2e", "page": "p.107", "reportedWording": "1 Purchased goods and service | 2,872,353 | 2,903,098 |" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 2903098, "unit": "tCO2e", "page": "p.107", "reportedWording": "1 Purchased goods and service | 2,872,353 | 2,903,098 |" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 325980, "unit": "tCO2e", "page": "p.107", "reportedWording": "2 Capital goods | 325,980 | 449,764 |" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 449764, "unit": "tCO2e", "page": "p.107", "reportedWording": "2 Capital goods | 325,980 | 449,764 |" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 268618, "unit": "tCO2e", "page": "p.107", "reportedWording": "3 Fuel and energy-related activities | 268,618 | 259,815 |" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 259815, "unit": "tCO2e", "page": "p.107", "reportedWording": "3 Fuel and energy-related activities | 268,618 | 259,815 |" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 88087, "unit": "tCO2e", "page": "p.107", "reportedWording": "4 Upstream transportation and distribution | 88,087 | 126,762 |" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 126762, "unit": "tCO2e", "page": "p.107", "reportedWording": "4 Upstream transportation and distribution | 88,087 | 126,762 |" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 3907, "unit": "tCO2e", "page": "p.107", "reportedWording": "5 Waste generated in operations | 3,907 | 4,332 |" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 4332, "unit": "tCO2e", "page": "p.107", "reportedWording": "5 Waste generated in operations | 3,907 | 4,332 |" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 30471, "unit": "tCO2e", "page": "p.107", "reportedWording": "6 Business traveling | 30,471 | 39,182 |" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 39182, "unit": "tCO2e", "page": "p.107", "reportedWording": "6 Business traveling | 30,471 | 39,182 |" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 70770, "unit": "tCO2e", "page": "p.107", "reportedWording": "7 Employee commuting | 70,770 | 54,403 |", "note": "10% of category 7 data estimated by extrapolation (p.109)." },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 54403, "unit": "tCO2e", "page": "p.107", "reportedWording": "7 Employee commuting | 70,770 | 54,403 |" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Printed as '—'; the report says scope 3.8 is not applicable because upstream leased assets are finance leases accounted for in Scope 2." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Not disclosed under the ESRS significance criteria (categories 3.9, 3.10, 3.12)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Not disclosed under the ESRS significance criteria (categories 3.9, 3.10, 3.12)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "not_disclosed", "page": "p.107", "note": "ST states it cannot produce a reliable estimate of use-of-sold-products emissions and does not report scope 3.11." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Not disclosed under the ESRS significance criteria (categories 3.9, 3.10, 3.12)." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Stated as not relevant for ST (categories 3.13, 3.14, 3.15)." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Stated as not relevant for ST (categories 3.13, 3.14, 3.15)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "p.109", "note": "Stated as not relevant for ST (categories 3.13, 3.14, 3.15)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 3520297, "unit": "MWh", "page": "p.102", "reportedWording": "Total energy consumption | 3,520,297 | 3,356,519 |", "note": "Fossil 727,298, nuclear 117,696, renewable 2,675,302 MWh. Includes the full consolidated perimeter from 2025 (non-manufacturing sites under 0.5%)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 3356519, "unit": "MWh", "page": "p.102", "reportedWording": "Total energy consumption | 3,520,297 | 3,356,519 |" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 86, "unit": "%", "page": "p.97", "coverage": "Target perimeter: 14 main manufacturing sites, 3 large R&D sites and 1 EWS site", "reportedWording": "Renewable electricity rate | 84% | 86% | 100% |", "note": "Ratio of renewable electricity (onsite solar, PPAs, green electricity contracts, unbundled EACs) to total electricity consumption. Share of renewable sources in total energy (consolidated) is 76% (p.104), a different measure." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 84, "unit": "%", "page": "p.97", "coverage": "Target perimeter: 14 main manufacturing sites, 3 large R&D sites and 1 EWS site", "reportedWording": "Renewable electricity rate | 84% | 86% | 100% |", "note": "2024 base-year value." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "pp.128-133", "note": "The E3-4 table (p.131) gives water consumption, consumption in water-risk areas, water recycled and water stored only; no total water withdrawal is printed. Searched the sustainability statement for 'withdraw'." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 5051321, "unit": "m3", "page": "p.131", "reportedWording": "Total water consumption | 5,051,321 | 5,072,354 |", "note": "Water drawn into the boundaries and not discharged (non-manufacturing sites: full withdrawal treated as consumed). Of which 1,402,552 m3 in areas at water risk." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 5072354, "unit": "m3", "page": "p.131", "reportedWording": "Total water consumption | 5,051,321 | 5,072,354 |" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 74740182, "unit": "kg", "page": "p.139", "reportedWording": "Total amount of waste generated | 74,740,182 | 76,693,366", "note": "Table 'Total waste diverted from and directed to disposal', in kilogram, December 31, 2025." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 76693366, "unit": "kg", "page": "p.139", "reportedWording": "Total amount of waste generated | 74,740,182 | 76,693,366", "note": "Prior-year column (December 31, 2024)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 97, "unit": "%", "page": "p.138", "coverage": "Target perimeter: 14 main manufacturing sites, 3 large R&D sites and 1 EWS site", "reportedWording": "Waste prepared for reuse, recycled and recovered | 97% | 97% |", "note": "Diverted = preparation for reuse, recycling and incineration with energy recovery, divided by total waste generated (p.139)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 97, "unit": "%", "page": "p.138", "coverage": "Target perimeter: 14 main manufacturing sites, 3 large R&D sites and 1 EWS site", "reportedWording": "Waste prepared for reuse, recycled and recovered | 97% | 97% |" },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "not_found", "page": "pp.96, 105-106", "note": "No PFC or CAPG emissions figure in tCO2e is printed; only the CAPG abatement rate (83%, p.96) and the HTF fugitive estimate (131,690 tCO2e, p.105), which is not PFC emissions." }
+  ],
+  "targets": [
+    { "id": "stm-s1s2-2030", "category": "emissions", "type": "absolute", "description": "Achieve a 20% overall reduction in absolute Scope 1 and Scope 2 (market-based) GHG emissions by 2030 versus 2024.", "scopes": ["1", "2"], "baseline": { "year": 2024, "value": 709483, "unit": "tCO2e" }, "target": { "year": 2030, "value": 20, "unit": "% reduction" }, "latest": { "year": 2025, "value": 15, "unit": "% reduction" }, "validation": "self_declared", "source": "stm-dar-2025", "page": "pp.94-95", "note": "Perimeter: 14 manufacturing sites, 3 R&D sites and 1 EWS site (2025 total 599,878 tCO2e). The report says these 2024-set targets 'have not yet been assessed to be science based' (p.95)." },
+    { "id": "stm-s3-upstream-2030", "category": "emissions", "type": "absolute", "description": "Achieve a 10% reduction in Scope 3 upstream GHG emissions by 2030 versus 2024.", "scopes": ["3"], "baseline": { "year": 2024, "value": 3837356, "unit": "tCO2e" }, "target": { "year": 2030, "value": 10, "unit": "% reduction" }, "latest": { "year": 2025, "value": 5, "unit": "% reduction" }, "validation": "self_declared", "source": "stm-dar-2025", "page": "pp.94, 99", "note": "Categories 3.1-3.8; consolidated perimeter for 3.1, 3.2, 3.4, 3.6 and the 18 target sites for 3.3, 3.5, 3.7 (2025: 3,648,510 tCO2e). Not yet assessed as science based (p.95)." },
+    { "id": "stm-s3-upstream-2035", "category": "emissions", "type": "absolute", "description": "Achieve a 20% reduction in Scope 3 upstream GHG emissions by 2035 versus 2024.", "scopes": ["3"], "baseline": { "year": 2024, "value": 3837356, "unit": "tCO2e" }, "target": { "year": 2035, "value": 20, "unit": "% reduction" }, "latest": { "year": 2025, "value": 5, "unit": "% reduction" }, "validation": "self_declared", "source": "stm-dar-2025", "page": "pp.94, 99" },
+    { "id": "stm-carbon-neutral-2027", "category": "emissions", "type": "absolute", "description": "Be carbon neutral each year from 2027 in Scope 1 and 2 emissions and in product transportation, business travel and employee commuting (Scope 3 focus), offsetting residual emissions with carbon credits.", "scopes": ["1", "2", "3"], "baseline": { "year": 2024, "value": 929830, "unit": "tCO2e" }, "target": { "year": 2027, "value": 0, "unit": "tCO2e net (after carbon credits)" }, "latest": { "year": 2025, "value": 779619, "unit": "tCO2e" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "p.101", "note": "Carbon neutrality relies on carbon credits for residual emissions; no credits purchased or retired in 2025 (p.111). Not a net-zero target." },
+    { "id": "stm-2025-milestone-s1s2", "category": "emissions", "type": "absolute", "description": "2025 intermediate milestone: decrease Scope 1 + Scope 2 market-based GHG emissions by 50% versus 2018.", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2025, "value": 50, "unit": "% reduction" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "pp.94, 101", "note": "Report: milestones 'endorsed by the Science Based Targets Initiative' and achieved in 2025; outside the assurance scope. The report says these 2025 milestones were 'endorsed by the Science Based Targets Initiative'; 'endorsed' is not the SBTi's validation/approval wording, so validation is left not_stated." },
+    { "id": "stm-re-100-2027", "category": "energy", "type": "increase_to", "description": "Source 100% renewable electricity by the end of 2027 and maintain it each year thereafter.", "baseline": { "year": 2024, "value": 84, "unit": "%" }, "target": { "year": 2027, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 86, "unit": "%" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "pp.96-97", "note": "A 2025 milestone of 80% renewable electricity was SBTi-endorsed and achieved (p.101)." },
+    { "id": "stm-capg-abatement-2030", "category": "emissions", "type": "increase_to", "description": "Abate at least 90% of climate adverse process gas (CAPG) emissions by 2030 (entity-specific).", "scopes": ["1"], "baseline": { "year": 2024, "value": 76, "unit": "% abated" }, "target": { "year": 2030, "value": 90, "unit": "% abated" }, "latest": { "year": 2025, "value": 83, "unit": "% abated" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "p.96" },
+    { "id": "stm-energy-savings-2035", "category": "energy", "type": "absolute", "description": "Achieve cumulative energy savings of 100 GWh by 2035 versus 2024 (entity-specific).", "baseline": { "year": 2024 }, "target": { "year": 2035, "value": 100, "unit": "GWh cumulative savings" }, "latest": { "year": 2025, "value": 14, "unit": "GWh cumulative savings" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "p.97" },
+    { "id": "stm-water-recycling-2035", "category": "water", "type": "increase_to", "description": "Achieve an annual water recycling rate of at least 60% by 2035 (entity-specific).", "baseline": { "year": 2024, "value": 53, "unit": "%" }, "target": { "year": 2035, "value": 60, "unit": "%" }, "latest": { "year": 2025, "value": 51, "unit": "%" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "p.129" },
+    { "id": "stm-water-savings-2035", "category": "water", "type": "absolute", "description": "Achieve cumulative water savings of 6 million cubic meters by 2035 versus 2024.", "baseline": { "year": 2024 }, "target": { "year": 2035, "value": 6000000, "unit": "m3 cumulative savings" }, "latest": { "year": 2025, "value": 959147, "unit": "m3 cumulative savings" }, "validation": "not_stated", "source": "stm-dar-2025", "page": "p.130" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statement drawn up in alignment with the CSRD and based on the ESRS (voluntary; CSRD not yet transposed into Dutch law).", "source": "stm-dar-2025", "page": "pp.62-63" },
+    { "name": "TCFD", "detail": "Transition risk identification leveraged the analysis previously conducted under the TCFD.", "source": "stm-dar-2025", "page": "p.92" },
+    { "name": "CDP", "detail": "Received a B score from CDP for climate change and water security in 2025.", "source": "stm-dar-2025", "page": "p.62" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Total water withdrawal is not printed in the ESRS E3-4 table, which gives consumption, recycled water and storage only.", "source": "stm-dar-2025", "page": "p.131" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "The Scope 3 total covers upstream categories 1-8 only. Category 11 (use of sold products) is not reported and categories 9, 10 and 12 are not disclosed, so the total is not comparable with peers that report downstream categories.", "source": "stm-dar-2025", "page": "pp.107-109" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "boundary_mismatch", "description": "The renewable electricity rate (86%) and waste diversion rate (97%) cover the 18-site target perimeter (14 manufacturing, 3 R&D, 1 EWS), while emissions, energy, water consumption and waste totals cover the full consolidated perimeter.", "source": "stm-dar-2025", "page": "pp.97, 138" },
+    { "kind": "blocked_source", "description": "www.st.com (sustainability reports page, 'Sustainability at a glance 2026' PDF) timed out for curl and WebFetch; investors.st.com and sec.gov returned HTTP 403. Values come from the ESEF copy of the 2025 Dutch Statutory Annual Report; the at-a-glance summary and any st.com PDF of the integrated report were not read.", "source": "stm-dar-2025" }
+  ],
+  "comparabilityNotes": ["Scope 3 is upstream only (categories 1-8); use of sold products and other downstream categories are not reported.", "2025 Scope 1 uses IPCC AR6 GWPs (AR5 in 2024) and a refined heat-transfer-fluid estimate (131,690 tCO2e in 2025), so the 2024-2025 Scope 1 change mixes method and operational effects.", "From 2025 energy and water cover all sites of the consolidated perimeter and waste of non-manufacturing sites is estimated; the report puts the impact at under 1%.", "Renewable electricity share and waste diversion rate are reported for the 18-site target perimeter, not the full consolidated group.", "Consolidation approach is described only as the 'consolidated accounting group' (financial statement perimeter); operational or financial control is not named."]
+}

@@ -31,7 +31,7 @@ export interface MetricDef {
 }
 
 const T = { tCO2e: 1, ktCO2e: 1_000, MtCO2e: 1_000_000 };
-const ENERGY = { MWh: 1, GWh: 1_000, TWh: 1_000_000, GJ: 1 / 3.6, TJ: 1_000 / 3.6 };
+const ENERGY = { kWh: 0.001, MWh: 1, GWh: 1_000, TWh: 1_000_000, "million MWh": 1_000_000, MJ: 1 / 3_600, GJ: 1 / 3.6, TJ: 1_000 / 3.6, "thousand GJ": 1_000 / 3.6, "million GJ": 1_000_000 / 3.6 };
 const WATER = {
   ML: 1,
   m3: 0.001,
@@ -40,11 +40,16 @@ const WATER = {
   kL: 0.001,
   // 1 US gallon = 3.785411784 L (exact)
   "million gallons": 3.785411784,
-  // Korean/Japanese reports state water in tonnes; reporting convention 1 t = 1 m3.
+  "billion gallons": 3_785.411784,
+  gallons: 0.000003785411784,
+  "thousand gallons": 0.003785411784,
+  // Korean/Japanese/Chinese reports state water in tonnes; reporting convention 1 t = 1 m3.
   "thousand tonnes": 1,
+  tonnes: 0.001,
 };
 // 1 lb = 0.45359237 kg (exact)
-const MASS = { t: 1, kt: 1_000, Mt: 1_000_000, lb: 0.00045359237 };
+// 1 US short ton = 2,000 lb = 0.90718474 t (exact)
+const MASS = { kg: 0.001, t: 1, kt: 1_000, Mt: 1_000_000, lb: 0.00045359237, "short tons": 0.90718474, "thousand short tons": 907.18474 };
 const PCT = { "%": 1 };
 
 export const SCOPE3_NAMES: Record<number, string> = {

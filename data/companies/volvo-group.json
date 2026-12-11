@@ -1,0 +1,91 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "volvo-group",
+    "name": "Volvo Group",
+    "legalName": "AB Volvo (publ)",
+    "listings": [
+      { "exchange": "Nasdaq Stockholm", "ticker": "VOLV A" },
+      { "exchange": "Nasdaq Stockholm", "ticker": "VOLV B" }
+    ],
+    "hq": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "lat": 57.71,
+      "lon": 11.97
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Machinery (trucks, buses, construction equipment, marine and industrial engines)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"],
+      "primarySasb": "RT-IG",
+      "classificationNote": "Volvo Group makes trucks, buses, construction equipment and Volvo Penta engines. Classified under SASB Industrial Machinery & Goods (RT-IG); heavy-duty vehicle makers are also commonly classed with SASB Automobiles (TR-AU)."
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Annual and Sustainability Report 2025 covers 1 Jan to 31 Dec 2025."
+    },
+    "website": "https://www.volvogroup.com",
+    "sustainabilityPage": "https://www.volvogroup.com/en/sustainable-transportation/responsible-business.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Volvo Group Annual and Sustainability Report 2025: energy and GHG data pp.157-158 (PDF pp.159-160), waste p.162 (PDF p.164), targets pp.153-154 (PDF pp.155-156), 11-year summary p.227 (PDF p.229), auditor's limited assurance report p.213 (PDF p.215).",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "volvo-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte AB",
+      "scope": "Statutory sustainability statement 2025 (pp.144-189), including ESRS compliance, in accordance with RevR 19"
+    }
+  },
+  "sources": [
+    { "id": "volvo-ar-2025", "organisation": "AB Volvo (publ)", "title": "Volvo Group Annual and Sustainability Report 2025", "type": "annual_report", "url": "https://www.volvogroup.com/content/dam/volvo-group/markets/master/news/2026/feb/Volvo-Group-Annual-Report-2025.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers are PDF page minus 2. Citations use the form 'p.157 (PDF p.159)'. Energy in GWh; emissions in kilotons (Kton)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "volvo-ar-2025", "assurance": { "level": "limited", "provider": "Deloitte AB", "scope": "Statutory sustainability statement for 2025 (pp.144-189). The 2024 statement was not assured." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 203, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 1 (Kton) | 203 | 207 | 256" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 207, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 1 (Kton) | 203 | 207 | 256", "note": "Restated for acquisitions and divestments; the 11-year summary (p.227) shows 209 unrestated." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 54, "unit": "ktCO2e", "scope2Method": "market", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 2, market based (Kton) | 54 | 60 | 126" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 60, "unit": "ktCO2e", "scope2Method": "market", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 2, market based (Kton) | 54 | 60 | 126" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 157, "unit": "ktCO2e", "scope2Method": "location", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 2, location based (Kton) | 157 | 165 | 220" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 165, "unit": "ktCO2e", "scope2Method": "location", "page": "p.157 (PDF p.159)", "reportedWording": "Scope 2, location based (Kton) | 157 | 165 | 220" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_disclosed", "page": "p.157 (PDF p.159)", "note": "No total Scope 3 is printed. Only categories 3.11 and 3.1 are reported as 'significant' (about 95% and 4% of the value chain); these are not summed." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 9200, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "3.1 Purchased goods and services (Kton) | 9,200 | 9,900 | 12,100", "note": "Rounded to the nearest hundred thousand tons per the report footnote; method improved in 2025 (volume-based rather than spend-based)." },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 9900, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "3.1 Purchased goods and services (Kton) | 9,200 | 9,900 | 12,100" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 228400, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "3.11 Use of sold products (Kton) | 228,400 | 249,000 | 331,300" },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 249000, "unit": "ktCO2e", "page": "p.157 (PDF p.159)", "reportedWording": "3.11 Use of sold products (Kton) | 228,400 | 249,000 | 331,300" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 2224, "unit": "GWh", "page": "p.157 (PDF p.159)", "reportedWording": "Total energy usage (GWh) | 2,224 | 2,250 | 2,406" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 2250, "unit": "GWh", "page": "p.157 (PDF p.159)", "reportedWording": "Total energy usage (GWh) | 2,224 | 2,250 | 2,406", "note": "Restated; the 11-year summary shows 2,250 as well." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "p.157 (PDF p.159)", "note": "Only the renewable share of total energy usage (56%) is printed; no renewable share of electricity was found on pp.157-158 (PDF pp.159-160). Renewable purchased electricity, heat, steam and cooling are combined in one line (1,143 GWh)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_disclosed", "page": "p.147 (PDF p.149)", "note": "Water is assessed as non-material 'due to low consumption' and no water volumes are reported in the sustainability statement; ESRS E3 water metrics are not provided." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 293457, "unit": "t", "page": "p.162 (PDF p.164)", "reportedWording": "Total | 259,085 | 34,372 | 293,457 | 278,448 | 40,860 | 319,308", "note": "Non-hazardous 259,085 + hazardous 34,372. Covers industrial operations and parts of service and other operations." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 319308, "unit": "t", "page": "p.162 (PDF p.164)", "reportedWording": "Total | 259,085 | 34,372 | 293,457 | 278,448 | 40,860 | 319,308" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 81, "unit": "%", "page": "p.162 (PDF p.164)", "reportedWording": "% of total | 87 | 41 | 81 | 88 | 49 | 83", "note": "Share of total waste diverted from disposal (recycling and other recovery): 238,853 t." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 83, "unit": "%", "page": "p.162 (PDF p.164)", "reportedWording": "% of total | 87 | 41 | 81 | 88 | 49 | 83" }
+  ],
+  "targets": [
+    { "id": "volvo-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 (market-based) emissions from own operations by 50% in absolute terms; net zero by 2040.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 33, "unit": "% reduction" }, "validation": "sbti_validated", "source": "volvo-ar-2025", "page": "p.153 (PDF p.155)", "note": "Table lists a -50% absolute target for the 2030 column; Scope 1 and 2 emissions fell from 382 to 257 kton (-33%). Report states the Scope 1 and 2 targets are validated by the SBTi as in line with 1.5C." },
+    { "id": "volvo-net-zero-2040", "category": "emissions", "type": "net_zero", "description": "Net-zero greenhouse gas emissions across the value chain by 2040.", "scopes": ["1", "2", "3"], "target": { "year": 2040 }, "validation": "not_stated", "source": "volvo-ar-2025", "page": "p.25 (PDF p.27)", "note": "The report notes the pace of the transition is slower than anticipated when targets were set, while the 2040 ambition remains." },
+    { "id": "volvo-trucks-s3-11-2040", "category": "emissions", "type": "intensity", "description": "Trucks use-phase (Scope 3.11): 40% lower emissions per vehicle-kilometre against the 2019 base year, with a 10% interim 2030 target.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2040, "value": 40, "unit": "% reduction per vehicle km" }, "latest": { "year": 2025, "value": 32, "unit": "% reduction per vehicle km" }, "validation": "not_stated", "source": "volvo-ar-2025", "page": "p.153 (PDF p.155)", "note": "Table columns: interim 2030 target (-10), 2040 target (-40% per vehicle km). Report states the truck and bus targets use a Volvo-specific approach; SBTi validation of this target is not stated explicitly." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability statements prepared in accordance with the Swedish Annual Accounts Act and ESRS", "source": "volvo-ar-2025", "page": "p.144 (PDF p.146)" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "No total Scope 3 and only categories 3.1 and 3.11 are quantified; other categories are stated to be under 0.5% combined but are not printed.", "source": "volvo-ar-2025", "page": "p.157 (PDF p.159)" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water is deemed non-material and no water withdrawal or consumption volume is reported.", "source": "volvo-ar-2025", "page": "p.147 (PDF p.149)" },
+    { "kind": "other", "description": "The consolidation approach for GHG emissions (operational or financial control) was not found stated; disclosures follow the scope of the group financial statements.", "source": "volvo-ar-2025", "page": "p.184 (PDF p.186)" }
+  ],
+  "comparabilityNotes": ["Prior-year Scope 1/2 values on p.157 are restated for acquisitions and divestments from 2019; the 11-year summary (p.227) is unrestated (for example 2024 Scope 1 is 209 there).", "Emissions are printed in kilotons and Scope 3 is dominated by category 3.11 use of sold products (about 95%), estimated from expected lifetime usage.", "Sustainability data is calendar-year and 2025 is the first year the sustainability statement received limited assurance.", "Energy total includes fuel and purchased energy and 56% is from renewable sources, but the renewable electricity share is not separately reported."]
+}

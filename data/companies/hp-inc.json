@@ -1,0 +1,122 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "hp-inc",
+    "name": "HP Inc.",
+    "legalName": "HP Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "HPQ" }
+    ],
+    "hq": {
+      "city": "Palo Alto",
+      "country": "United States",
+      "lat": 37.44,
+      "lon": -122.14
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Technology Hardware, Storage & Peripherals",
+      "sasb": "Hardware (TC-HW)",
+      "sasbCodes": ["TC-HW"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "10-31",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 31 October. The report 'encompasses fiscal year (FY) 2025 (November 1, 2024, through October 31, 2025)' (p.102). Years in the report refer to the fiscal year unless noted."
+    },
+    "website": "https://www.hp.com",
+    "sustainabilityPage": "https://www.hp.com/us-en/hp-sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Data appendix (pp.103-110) of the 2025 HP Sustainability Progress Report (published May 2026), cross-checked against EY's schedule of select environmental metrics (pp.120-121). Renewable electricity share from the Renewable energy section (p.50). Targets from pp.10-11, 42, 45 and 50. Ticker (NYSE: HPQ) taken from HP's own press releases (hp.com newsroom); the investor site returned a bot-check page and was not used.",
+  "lastReviewed": "2026-11-25",
+  "defaults": {
+    "source": "hp-spr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young LLP",
+      "scope": "Review (AT-C 105 / AT-C 210) of the Schedule of Select Environmental Metrics: Scope 1, Scope 2 (location and market), Scope 3 total and categories, direct and indirect energy use, voluntary renewable energy purchases, direct water withdrawal (pp.119-121)."
+    }
+  },
+  "sources": [
+    { "id": "hp-spr-2025", "organisation": "HP Inc.", "title": "2025 HP Sustainability Progress Report (covering fiscal year 2025)", "type": "sustainability_report", "url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09282379", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Linked as 'Download Report' from hp.com/us-en/sustainability-progress/document-reports.html. 134-page PDF; printed page numbers ('hp.com/sustainableimpact | 103') match PDF page numbers. Data tables print columns 2023 | 2024 | 2025. Values are rounded to the nearest hundred (Scope 3 to the nearest thousand). Water in cubic metres; waste in metric tonnes." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "hp-spr-2025", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Independent accountants' review report dated 1 April 2026 (AICPA AT-C 105 and AT-C 210 review engagement, limited assurance) on Scope 1, 2 and 3 GHG emissions, direct and indirect energy use, voluntary renewable energy purchases and direct water withdrawal for the year ended 31 October 2025 (pp.119-121). Waste, renewable electricity share and circularity metrics are not in the reviewed schedule." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 51300, "unit": "tCO2e", "page": "PDF p.105", "reportedWording": "Scope 1 emissions, by region 52,100 48,400 51,300", "note": "Also in EY's reviewed schedule (p.120). Scope 1 includes CO2, CH4, N2O, HFCs and PFCs (p.107)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 48400, "unit": "tCO2e", "page": "PDF p.105", "reportedWording": "Scope 1 emissions, by region 52,100 48,400 51,300", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 52100, "unit": "tCO2e", "page": "PDF p.105", "reportedWording": "Scope 1 emissions, by region 52,100 48,400 51,300", "note": "2023 column of the FY2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 69300, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.105", "reportedWording": "Scope 2 (market-based method) ... Scope 2 emissions, by region 94,300 79,200 69,300", "note": "Also in EY's reviewed schedule (p.120). Utility-specific emission factors only for a list of sites (footnote †††, p.107)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 79200, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.105", "reportedWording": "Scope 2 (market-based method) ... Scope 2 emissions, by region 94,300 79,200 69,300", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 94300, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.105", "reportedWording": "Scope 2 (market-based method) ... Scope 2 emissions, by region 94,300 79,200 69,300" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 181000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.106", "reportedWording": "Scope 2 (location-based method) ... Scope 2 emissions, by region 193,300 185,700 181,000", "note": "Also in EY's reviewed schedule (p.120)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 185700, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.106", "reportedWording": "Scope 2 (location-based method) ... Scope 2 emissions, by region 193,300 185,700 181,000", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 193300, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.106", "reportedWording": "Scope 2 (location-based method) ... Scope 2 emissions, by region 193,300 185,700 181,000" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 16282000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Scope 3^ 16,931,000 17,199,000 16,282,000", "note": "Reported total; also 'Scope 3 GHG emissions – Total' in EY's reviewed schedule (p.120). Category 15 (investments) is not included for FY2025 ('—', p.106). Category 1 includes supplier renewable-energy reductions accounted for as Scope 3 market-based mechanisms (footnote ^^, p.107)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 17199000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Scope 3^ 16,931,000 17,199,000 16,282,000", "note": "Restated in the FY2025 report (methodology updates, p.106); the latest report's figure is used." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 16931000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Scope 3^ 16,931,000 17,199,000 16,282,000", "note": "As restated in the FY2025 report (p.106)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 11501000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Materials extraction through manufacturing (category 1 ... 11,501,000^^", "note": "Includes reductions from suppliers' use of renewable energy, accounted as Scope 3 market-based mechanisms (footnote ^^, p.107)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 60000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Capital goods (category 2) 24,000 46,000 60,000" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 41000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Upstream energy production (category 3) 44,000 42,000 41,000" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "not_disclosed", "page": "PDF p.106", "note": "Reported only combined with category 9: 'Transportation (categories 4 and 9 ...) 511,000'. See data gaps." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 7000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Waste generated in operations (category 5) 9,000 10,000 7,000" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 33000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Business travel (category 6) | 47,000 44,000 33,000" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 53000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Employee commuting (category 7) 50,000 53,000 53,000" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 1000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Upstream leased assets (category 8) | 1,000 1,000 1,000" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF p.106", "note": "Reported only combined with category 4 (511,000 tCO2e for categories 4 and 9). See data gaps." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.106", "reportedWording": "Processing of sold products (category 10) Not relevant", "note": "HP states category 10 is not relevant (p.107)." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 3780000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Product energy use (category 11) | 3,992,000 3,972,000 3,780,000" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 283000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Product end of service (category 12) 301,000 297,000 283,000" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 12000, "unit": "tCO2e", "page": "PDF p.106", "reportedWording": "Buildings leased to others (category 13) 15,000 12,000 12,000" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.106", "reportedWording": "Franchises (category 14) Not relevant", "note": "HP states category 14 is not relevant (p.107)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.106", "reportedWording": "Investments (category 15) | 2,000 2,000 —", "note": "FY2025 shown as '—': subsidiaries' ESG reports were not available at publication; HP says the value will be restated next cycle (footnote §, p.107). FY2024 value was 2,000 tCO2e." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 667500, "unit": "MWh", "page": "PDF p.108", "reportedWording": "Energy use (MWh) 729,800 682,400 667,500", "note": "Operations energy use = direct (196,500 MWh) + indirect (471,000 MWh); both components are in EY's reviewed schedule (p.121)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 682400, "unit": "MWh", "page": "PDF p.108", "reportedWording": "Energy use (MWh) 729,800 682,400 667,500", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 729800, "unit": "MWh", "page": "PDF p.108", "reportedWording": "Energy use (MWh) 729,800 682,400 667,500" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 66, "unit": "%", "page": "PDF p.50", "assurance": { "level": "none", "scope": "The percentage is not in EY's reviewed schedule; the 309,700 MWh of voluntary renewable purchases is (p.121)." }, "reportedWording": "In total, renewables ... accounted for 66% of our global electricity", "note": "313,300 MWh of renewable electricity and attributes procured and generated; 91% RECs/GOs/I-RECs, 5% green electricity contracts, 4% on-site generation and on-site PPAs (p.50). 100% in U.S. operations." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 62, "unit": "%", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "consumption—up from 62% in 2024" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 2033000, "unit": "m3", "page": "PDF p.108", "reportedWording": "Water withdrawal, by region (cubic meters) 2,235,000 2,250,000 2,033,000", "note": "Municipal water, NEWater (reclaimed wastewater from another organisation), rainwater and well water; excludes reused sewage-treatment-plant water and Corvallis dewatering wells (p.109, p.121). 'Direct water withdrawal' in EY's reviewed schedule (p.121)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 2250000, "unit": "m3", "page": "PDF p.108", "reportedWording": "Water withdrawal, by region (cubic meters) 2,235,000 2,250,000 2,033,000", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 2235000, "unit": "m3", "page": "PDF p.108", "reportedWording": "Water withdrawal, by region (cubic meters) 2,235,000 2,250,000 2,033,000" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.55-56, 108-109", "note": "No water consumption volume in the water section (pp.55-56) or the HP operations data tables (pp.108-109). The GRI index points 303-5 to p.55, which gives no figure." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 23600, "unit": "t", "status": "derived", "page": "PDF pp.109-110", "assurance": { "level": "none" }, "note": "Derived: nonhazardous waste (17,900 t, p.109) + used electronic equipment recovered from HP operations (500 t, p.109, presented as a separate category) + hazardous waste (5,200 t, p.110). No total waste figure is printed." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 30600, "unit": "t", "status": "derived", "page": "PDF pp.109-110", "assurance": { "level": "none" }, "note": "Derived: nonhazardous 23,000 t + used electronic equipment 500 t + hazardous 7,100 t (FY2025 report columns)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 91, "unit": "%", "page": "PDF p.109", "assurance": { "level": "none" }, "coverage": "Nonhazardous waste and used electronic equipment only; hazardous waste excluded", "reportedWording": "landfill diversion rate ... Global 87 % 90 % 91 %", "note": "Landfill diversion rate of nonhazardous waste and used electronic equipment recovered from HP operations; waste-to-energy (5%) counts as diverted (composition table, p.109)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 90, "unit": "%", "page": "PDF p.109", "assurance": { "level": "none" }, "coverage": "Nonhazardous waste and used electronic equipment only; hazardous waste excluded", "reportedWording": "landfill diversion rate ... Global 87 % 90 % 91 %" },
+    { "metric": "hw_recycled_material_share", "year": 2025, "state": "disclosed", "value": 47, "unit": "%", "page": "PDF p.103", "assurance": { "level": "none" }, "reportedWording": "Circularity for products and packaging* (%) 40 % 43 % 47 %", "note": "Share of HP's total annual product and packaging content, by weight, from recycled and renewable materials and reused products and parts (footnote *, p.103). Includes packaging and reused parts. Postconsumer recycled plastic alone was 31% of plastic in products (p.103)." },
+    { "metric": "hw_recycled_material_share", "year": 2024, "state": "disclosed", "value": 43, "unit": "%", "page": "PDF p.103", "assurance": { "level": "none" }, "reportedWording": "Circularity for products and packaging* (%) 40 % 43 % 47 %" },
+    { "metric": "hw_ewaste_collected", "year": 2025, "state": "disclosed", "value": 117900, "unit": "t", "page": "PDF p.104", "assurance": { "level": "none" }, "reportedWording": "Total reuse and recycling of hardware and recycling of supplies (tonnes) 118,400 117,100 117,900", "note": "All hardware and supplies returned to HP for processing (reuse 6,600 t + recycling 111,300 t, approximate), including print supplies (p.104)." },
+    { "metric": "hw_ewaste_collected", "year": 2024, "state": "disclosed", "value": 117100, "unit": "t", "page": "PDF p.104", "assurance": { "level": "none" }, "reportedWording": "Total reuse and recycling of hardware and recycling of supplies (tonnes) 118,400 117,100 117,900" }
+  ],
+  "targets": [
+    { "id": "hp-2030-value-chain-50", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1, 2 and 3 GHG emissions 50% by FY30 from the FY19 base year (near-term target).", "scopes": ["1", "2", "3"], "baseline": { "year": 2019, "value": 22894000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 28.4, "unit": "% reduction" }, "validation": "sbti_validated", "source": "hp-spr-2025", "page": "PDF p.42; roadmap PDF p.45", "note": "Labelled 'SBTi-validated near-term target' (p.45). Baseline 22,894,000 tCO2e and 28.4% carbon footprint reduction read from the roadmap chart (p.45)." },
+    { "id": "hp-2040-value-chain-90", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1, 2 and 3 GHG emissions 90% by FY40 from the FY19 base year (long-term target).", "scopes": ["1", "2", "3"], "baseline": { "year": 2019 }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "hp-spr-2025", "page": "PDF p.42; PDF p.45", "note": "HP states it secured SBTi validation of its long-term target in 2024 (p.42)." },
+    { "id": "hp-2040-net-zero", "category": "emissions", "type": "net_zero", "description": "Reach net zero GHG emissions across the value chain by FY40.", "scopes": ["1", "2", "3"], "target": { "year": 2040 }, "validation": "sbti_validated", "source": "hp-spr-2025", "page": "PDF p.42; PDF p.45", "note": "Report refers to 'existing validated near-term and overall net zero targets' (p.42)." },
+    { "id": "hp-2040-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Achieve 100% renewable electricity in global operations by 2040, with an interim objective of 75% by 2030.", "target": { "year": 2040, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 66, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "hp-spr-2025", "page": "PDF p.50; PDF p.10", "note": "Original target year 2025 was extended to 2040 (pp.10, 50)." },
+    { "id": "hp-2025-ops-scope12-65", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 emissions from global operations by 65% by 2025, compared with 2015 (concluded 2025 goal).", "scopes": ["1", "2"], "baseline": { "year": 2015 }, "target": { "year": 2025, "value": 65, "unit": "% reduction" }, "latest": { "year": 2025, "value": 69, "unit": "% reduction" }, "validation": "not_stated", "source": "hp-spr-2025", "page": "PDF p.10", "note": "Reported as 'Exceeded' with a 69% reduction. HP is transitioning its non-flagship 2025 goals into an internal management framework (p.11)." },
+    { "id": "hp-2025-potable-water-35", "category": "water", "type": "absolute", "description": "Reduce potable water withdrawal in global operations by 35% by 2025, compared with 2015, focusing on high-risk sites (concluded 2025 goal).", "baseline": { "year": 2015 }, "target": { "year": 2025, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 46, "unit": "% reduction" }, "validation": "not_stated", "source": "hp-spr-2025", "page": "PDF p.10" },
+    { "id": "hp-2025-zero-waste", "category": "waste", "type": "qualitative", "description": "Reach zero waste in HP operations by 2025 (concluded 2025 goal; HP reports a 91% landfill diversion rate).", "target": { "year": 2025 }, "latest": { "year": 2025, "value": 91, "unit": "% diversion" }, "validation": "not_stated", "source": "hp-spr-2025", "page": "PDF p.10", "note": "HP describes its aim as 90% or higher landfill diversion (p.57)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Report prepared in accordance with the GRI 2021 Standards; GRI index included.", "source": "hp-spr-2025", "page": "PDF p.123" },
+    { "name": "ISSB", "detail": "IFRS Sustainability Disclosure Standards listed among the standards considered in determining report content.", "source": "hp-spr-2025", "page": "PDF p.102" },
+    { "name": "CDP", "detail": "HP's CDP Climate Change response submitted in 2025 is referenced.", "source": "hp-spr-2025", "page": "PDF p.48" },
+    { "name": "TNFD", "detail": "LEAP assessment of nature-related risks under way using the TNFD framework; completion planned in 2026.", "source": "hp-spr-2025", "page": "PDF p.52" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c4", "year": 2025, "kind": "ambiguous", "description": "Upstream and downstream transportation are reported together ('Transportation (categories 4 and 9 ...) 511,000'), so categories 4 and 9 cannot be separated. The figure is an LCA-based estimate (footnote ^^^, p.107).", "source": "hp-spr-2025", "page": "PDF p.106" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "kind": "missing", "description": "Category 15 (investments) for FY2025 is shown as '—' because subsidiaries' reports were not available; HP says it will be restated next cycle.", "source": "hp-spr-2025", "page": "PDF pp.106-107" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "No water consumption volume is reported; only withdrawal by region and source.", "source": "hp-spr-2025", "page": "PDF pp.55, 108-109" },
+    { "metric": "waste_total", "year": 2025, "kind": "ambiguous", "description": "No total waste is printed. The derived total sums nonhazardous waste, used electronic equipment (shown separately) and hazardous waste. Nonhazardous waste at sites without direct tracking is extrapolated from intensity factors or headcount.", "source": "hp-spr-2025", "page": "PDF pp.57, 109-110" },
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "other", "description": "Prior-year Scope 3 values were restated in the FY2025 report (non-product categories and product carbon footprint methodology); figures here are the restated ones.", "source": "hp-spr-2025", "page": "PDF p.106" }
+  ],
+  "comparabilityNotes": ["Report boundary covers 100% of HP's global operations except independent subsidiaries Apogee, CyberCore and Simpress (p.102); with the updated methodology their emissions are included in Scope 3 (p.106).", "Scope 1 and 2, energy and water follow HP's operational control boundary (pp.107, 121).", "Scope 3 category 1 includes reductions from suppliers' renewable energy use, accounted as Scope 3 market-based mechanisms (p.107).", "Scope 3 for 2023 and 2024 was restated in the FY2025 report (p.106).", "Renewable electricity share (66%) includes unbundled RECs, GOs and I-RECs (91% of renewable sources, p.50).", "Waste diversion rate covers nonhazardous waste and used electronic equipment only, and counts waste-to-energy as diverted (p.109).", "Fiscal year ends 31 October."]
+}

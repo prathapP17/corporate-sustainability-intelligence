@@ -1,0 +1,90 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "mondelez",
+    "name": "Mondelēz International",
+    "legalName": "Mondelēz International, Inc.",
+    "listings": [
+      { "exchange": "Nasdaq", "ticker": "MDLZ" }
+    ],
+    "hq": {
+      "city": "Chicago",
+      "country": "United States",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Environmental data in the Snacking Made Right 2025 Report cover calendar year 2025."
+    },
+    "website": "https://www.mondelezinternational.com",
+    "sustainabilityPage": "https://www.mondelezinternational.com/snacking-made-right/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Snacking Made Right 2025 Report: GHG table (PDF p.28), energy (p.29), water (p.30), waste (p.38), goals dashboard (p.8), methodology endnotes (pp.62-65). The independent verification statements are held in the company's Reporting Archive and were not part of the downloaded report.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "mdlz-smr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "Report says reported GHG, water and waste information is verified by an independent third party, with statements in the Reporting Archive (PDF pp.62-65); provider and level not stated in the report."
+    }
+  },
+  "sources": [
+    { "id": "mdlz-smr-2025", "organisation": "Mondelēz International, Inc.", "title": "Snacking Made Right 2025 Report", "type": "sustainability_report", "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2025/2025-MDLZ-Snacking-Made-Right-Report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page number is PDF page minus 1. Columns in KPI tables are 2025, 2024, 2018 (some 2023). Extracted text interleaves table columns." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "mdlz-smr-2025", "assurance": { "level": "not_stated" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 892000, "unit": "tCO2e", "page": "PDF p.28", "reportedWording": "Scope 1 (direct) emissions (CO₂e metric tonnes) | 892,000 875,000 873,000" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 875000, "unit": "tCO2e", "page": "PDF p.28", "note": "Prior-year column in the same table (recalculated per p.62)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 251000, "unit": "tCO2e", "page": "PDF p.28", "reportedWording": "Scope 2 (energy indirect) emissions (CO₂e metric tonnes) | 251,000 372,000 848,000", "scope2Method": "market" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 372000, "unit": "tCO2e", "page": "PDF p.28", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF pp.28-29, 62-64", "note": "Only the market-based Scope 2 figure is printed in the report; no location-based figure found in the report text." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 26303000, "unit": "tCO2e", "page": "PDF p.28", "reportedWording": "Scope 3 (other indirect) emissions (CO₂e metric tonnes) | 26,303,000 29,223,000 32,864,000", "note": "Covers the Scope 3 categories in the SBTi near-term boundary only; excludes capital goods, upstream transport of raw materials, employee commuting, downstream transport and end-of-life treatment (PDF p.62, p.64)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 29223000, "unit": "tCO2e", "page": "PDF p.28", "note": "Same boundary as 2025." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 18284000, "unit": "GJ", "page": "PDF p.29", "reportedWording": "Total energy consumed | 18,284,000 18,464,000 18,857,000", "coverage": "Manufacturing operations (energy use, mix and emissions table)" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 18464000, "unit": "GJ", "page": "PDF p.29", "coverage": "Manufacturing operations (energy use, mix and emissions table)" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 70, "unit": "%", "page": "PDF p.29", "reportedWording": "Total renewable electricity | 70 % 54 % —", "note": "Share of electricity used across manufacturing sites; the report aims for 100% by 2030." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 54, "unit": "%", "page": "PDF p.29" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 10242000, "unit": "m3", "page": "PDF p.30", "reportedWording": "Total incoming water | 10,242,000 10,578,000 11,545,000", "note": "Labelled 'Total incoming water' (water drawn into manufacturing, PDF p.64); the report calls the 2025 change a reduction in 'total water withdrawal across our manufacturing operations' (p.30). Treated as withdrawal.", "coverage": "Manufacturing sites; excludes rainwater harvested and borrowed water" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 10578000, "unit": "m3", "page": "PDF p.30", "coverage": "Manufacturing sites; excludes rainwater harvested and borrowed water" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.30, 64", "note": "No water consumption (withdrawal minus discharge) figure found; the table gives incoming water only." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 318000, "unit": "t", "page": "PDF p.38", "reportedWording": "Total waste generated in internal | 318,000 318,000 383,000", "note": "Printed as 'Total waste generated in internal manufacturing sites (metric tonnes)'.", "coverage": "Internal manufacturing sites only" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 318000, "unit": "t", "page": "PDF p.38", "coverage": "Internal manufacturing sites only" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.37-38, 64-65", "note": "No recovery or diversion rate for total waste found; the report gives food-waste reduction percentages vs 2018 only." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.8, 24-26", "note": "No share of primary supply chains assessed deforestation-free found; the report gives commodity-specific coverage (for example Cocoa Life 100% of chocolate cocoa volume) with different definitions." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_found", "page": "PDF pp.8, 37", "note": "Report gives 96% of all packaging designed to be recyclable (all packaging, not plastic packaging only), so not recorded against the plastic-packaging metric; see data gap." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF pp.37, 68", "note": "Only percentage reductions in virgin plastic vs 2020 (11.5% overall, 8.4% rigid) are printed; no virgin plastic weight found." }
+  ],
+  "targets": [
+    { "id": "mondelez-ghg-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute end-to-end (Scope 1-3) GHG emissions by about 35% by 2030 from a 2018 base year, including absolute gross Scope 1 and 2 reduction of 50.4%; net zero by 2050.", "scopes": ["1", "2", "3"], "baseline": { "year": 2018, "value": 34585000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 21, "unit": "% reduction" }, "validation": "sbti_validated", "source": "mdlz-smr-2025", "page": "PDF p.23; progress p.8, p.28", "note": "Report states the SBTi validated the goal in April 2024. Near-term target excludes some Scope 3 categories (p.62)." },
+    { "id": "mondelez-water-2025", "category": "water", "type": "absolute", "description": "10% absolute water usage reduction in priority sites by 2025 (vs 2018); 22% reduction by 2030 aimed.", "target": { "year": 2025, "value": 10, "unit": "% reduction" }, "latest": { "year": 2025, "value": 18, "unit": "% reduction" }, "validation": "not_stated", "source": "mdlz-smr-2025", "page": "PDF p.8; p.30" },
+    { "id": "mondelez-renewable-electricity-2030", "category": "energy", "type": "increase_to", "description": "All electricity across manufacturing sites to be renewable by 2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 70, "unit": "%" }, "validation": "not_stated", "source": "mdlz-smr-2025", "page": "PDF p.29" }
+  ],
+  "frameworks": [
+    { "name": "SASB", "source": "mdlz-smr-2025", "page": "PDF p.14" },
+    { "name": "TCFD", "source": "mdlz-smr-2025", "page": "PDF p.14" },
+    { "name": "CDP", "source": "mdlz-smr-2025", "page": "PDF p.14" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "missing", "description": "No location-based Scope 2 figure in the report.", "source": "mdlz-smr-2025", "page": "PDF p.28" },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "kind": "boundary_mismatch", "description": "Report gives 96% of all packaging designed to be recyclable, not a plastic-packaging-only share.", "source": "mdlz-smr-2025", "page": "PDF p.37" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "ambiguous", "description": "The table is labelled 'Total incoming water' and excludes harvested rainwater and borrowed water; treated as withdrawal for manufacturing sites.", "source": "mdlz-smr-2025", "page": "PDF p.64" },
+    { "kind": "other", "year": 2025, "description": "Independent assurance statements are published in the company's Reporting Archive, not in the report; assurance level and provider not confirmed here.", "source": "mdlz-smr-2025", "page": "PDF p.62" }
+  ],
+  "comparabilityNotes": ["Scope 3 total excludes capital goods, upstream transport of raw materials, employee commuting, downstream transport and end-of-life treatment (SBTi near-term boundary).", "Energy, water and waste figures cover manufacturing sites only; water excludes rainwater and borrowed water.", "Prior years are recalculated per the report; GHG uses the operational control approach."]
+}

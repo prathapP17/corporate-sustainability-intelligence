@@ -1,0 +1,109 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "alfa-laval",
+    "name": "Alfa Laval",
+    "legalName": "Alfa Laval AB (publ)",
+    "listings": [
+      { "exchange": "Nasdaq Stockholm", "ticker": "ALFA" }
+    ],
+    "hq": {
+      "city": "Lund",
+      "country": "Sweden",
+      "lat": 55.7,
+      "lon": 13.19
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Industrial Machinery (heat transfer, separation and fluid handling equipment)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year. FY2025 = 1 Jan to 31 Dec 2025 ('annual report for the 2025 financial year', PDF p.10; auditor's limited assurance report 'for the financial year 2025', PDF p.145)."
+    },
+    "website": "https://www.alfalaval.com",
+    "sustainabilityPage": "https://www.alfalaval.com/about-us/sustainability/sustainability-reports/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS Sustainability Statement in the Annual & Sustainability Report 2025: energy table (PDF p.34), GHG table (p.35), water table (p.38), waste table (p.43), targets (pp.18, 33, 57), methodology notes (pp.57-60), consolidation (p.27) and EY limited assurance report (pp.145-146). Listing exchange (Nasdaq Stockholm) and registered office (Lund) are from the report (p.71); the ticker 'ALFA' is not printed in the report and was taken from public market listings, so it needs a human check against the company's investor pages.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "alfa-laval-asr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young AB",
+      "scope": "Limited assurance of the whole sustainability statement (pp.16-69) under FAR RevR 19; prior-year comparatives only partly assured (pp.145-146)."
+    }
+  },
+  "sources": [
+    { "id": "alfa-laval-asr-2025", "organisation": "Alfa Laval AB (publ)", "title": "Annual & Sustainability Report 2025 (incl. ESRS Sustainability Statement)", "type": "annual_report", "url": "https://www.alfalaval.com/contentassets/126cf7ff2776412a9a91e39bcffef344/wkr0006.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "156-page PDF; printed page numbers equal PDF page numbers (pageOffset 0). GHG figures in the main table are printed in 1,000 tCO2e (recorded as ktCO2e); energy in MWh; water in m3; waste in tonnes. Comma thousands separators, point decimals." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "alfa-laval-asr-2025", "assurance": { "level": "limited", "provider": "Ernst & Young AB", "scope": "Limited assurance (RevR 19) of the full ESRS sustainability statement, pp.16-69, signed Stockholm 24 March 2026 (pp.145-146)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 13.6, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Gross scope 1 | 21.8 | 14.2 | 13.6 | -4%" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 14.2, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Gross scope 1 | 21.8 | 14.2 | 13.6", "note": "2024 column of the 2025 GHG table." },
+    { "metric": "ghg_scope1", "year": 2020, "state": "disclosed", "value": 21.8, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Gross scope 1 | 21.8 | 14.2 | 13.6", "note": "Base year 2020 column of the 2025 GHG table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 4.5, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.35", "reportedWording": "Gross market-based scope 2 | 26.0 | 5.0 | 4.5 | -10%" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 5, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.35", "reportedWording": "Gross market-based scope 2 | 26.0 | 5.0 | 4.5", "note": "2024 column of the 2025 GHG table." },
+    { "metric": "ghg_scope2_market", "year": 2020, "state": "disclosed", "value": 26, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.35", "reportedWording": "Gross market-based scope 2 | 26.0 | 5.0 | 4.5", "note": "Base year 2020 column." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 68.6, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.35", "reportedWording": "Gross location-based scope 2 | 68.0 | 65.8 | 68.6 | 4%" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 65.8, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.35", "reportedWording": "Gross location-based scope 2 | 68.0 | 65.8 | 68.6", "note": "2024 column of the 2025 GHG table." },
+    { "metric": "ghg_scope2_location", "year": 2020, "state": "disclosed", "value": 68, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.35", "reportedWording": "Gross location-based scope 2 | 68.0 | 65.8 | 68.6", "note": "Base year 2020 column." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 74148, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Total gross scope 3 GHG emissions | 66,062 | 79,476 | 74,148 | -7%", "note": "Covers categories 1-7, 9, 11, 12 and 15; categories 8, 10, 13 and 14 excluded as not applicable (p.58). Category 11 (use of sold products) is 97% of the total." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 79476, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Total gross scope 3 GHG emissions | 66,062 | 79,476 | 74,148", "note": "Restated in the 2025 report after significant Scope 3 methodology changes (p.28); this is the restated figure." },
+    { "metric": "ghg_scope3_total", "year": 2020, "state": "disclosed", "value": 66062, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Total gross scope 3 GHG emissions | 66,062 | 79,476 | 74,148", "note": "Base year 2020, recalculated in 2025 after Scope 3 methodology changes (pp.28, 57)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 1872, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "1 Purchased goods and services | 1,695 | 1,750 | 1,872 | 7%" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 63.9, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "2 Capital goods | 31.5 | 59.1 | 63.9 | 8%" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 19.7, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "3 Fuel and energy-related activities | 18.0 | 17.7 | 19.7 | 11%" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 73.1, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "4 Upstream transportation & distribution | 51.7 | 62.2 | 73.1 | 18%" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 1.8, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "Waste generated in operations | 0.7 | 1.0 | 1.8 | 67%" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 27.5, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "6 Business traveling | 14.8 | 28.6 | 27.5 | -4%" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 29.9, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "7 Employee commuting | 21.9 | 29.0 | 29.9 | 3%" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 14.6, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "9 Downstream transportation & distribution | 10.4 | 12.4 | 14.6 | 18%" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 72046, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "11 Use of sold products | 64,216 | 77,516 | 72,046 | -7%" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 0.5, "unit": "ktCO2e", "page": "PDF p.35", "reportedWording": "12 End-of-life treatment of sold products | 1.8 | 0.7 | 0.5 | -18%" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 334021, "unit": "MWh", "page": "PDF p.34", "reportedWording": "12. Total energy consumption (sum of 6, 7, 11) | 334,021 | 308,848 | 8%", "note": "Covers all operational sites and companies owned during the period, including leased assets (p.57)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 308848, "unit": "MWh", "page": "PDF p.34", "reportedWording": "12. Total energy consumption (sum of 6, 7, 11) | 334,021 | 308,848" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 97, "unit": "%", "page": "PDF p.33", "reportedWording": "around 97 percent of its total electricity use", "note": "Narrative, approximate ('around 97 percent'); no exact share of electricity is printed in a data table. The energy table (p.34) gives only the renewable share of total energy (80% in 2025, 78% in 2024). Same figure repeated on p.102." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 770576, "unit": "m3", "page": "PDF p.38", "reportedWording": "Total water withdrawal | 770,576 695,405 | 11%" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 695405, "unit": "m3", "page": "PDF p.38", "reportedWording": "Total water withdrawal | 770,576 695,405" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_disclosed", "page": "PDF p.38", "reportedWording": "there is no reliable consolidated data on water discharge, water con", "note": "Company states water discharge, consumption, recycled and stored water cannot be reasonably estimated or disclosed at group level." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 39556, "unit": "t", "page": "PDF p.43", "reportedWording": "Total waste generated | 3,886 | 35,670 | 39,556", "note": "Hazardous 3,886 t + non-hazardous 35,670 t." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 32518, "unit": "t", "page": "PDF p.43", "reportedWording": "Total waste generated | 3,886 | 35,670 | 39,556 | 4,494 | 28,024 | 32,518" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 84.1, "unit": "%", "status": "derived", "page": "PDF p.43", "note": "Derived: total diverted from disposal 33,264 t / total waste generated 39,556 t. The report prints the complement, 'Percentage non-recycled waste' 16% (waste directed to disposal / total). Diversion counts reuse, recycling and other recovery (incl. incineration with energy recovery)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 84.1, "unit": "%", "status": "derived", "page": "PDF p.43", "note": "Derived: diverted from disposal 27,346 t / total waste generated 32,518 t." }
+  ],
+  "targets": [
+    { "id": "alfa-laval-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute combined Scope 1 and market-based Scope 2 GHG emissions by 95% by 2030 from a 2020 base year; ambition to reach net zero Scope 1 and 2 by 2027.", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 48, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 95, "unit": "% reduction" }, "latest": { "year": 2025, "value": 62, "unit": "% reduction" }, "validation": "sbti_validated", "source": "alfa-laval-asr-2025", "page": "PDF p.33; p.57", "note": "Report states the targets were approved by SBTi as compatible with 1.5°C (p.33) and validated by SBTi (p.57)." },
+    { "id": "alfa-laval-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 GHG emissions by 50% by 2030 from a 2020 base year.", "scopes": ["3"], "baseline": { "year": 2020, "value": 66062, "unit": "ktCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 12, "unit": "% increase" }, "validation": "sbti_validated", "source": "alfa-laval-asr-2025", "page": "PDF p.33; p.57", "note": "2025 emissions are 12% above the (recalculated) 2020 baseline (p.33)." },
+    { "id": "alfa-laval-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Net zero GHG emissions across the value chain by 2050, reducing absolute Scope 1, 2 and 3 emissions by 95% from 2020 and neutralising the remainder through removals.", "scopes": ["1", "2", "3"], "baseline": { "year": 2020, "value": 66110, "unit": "ktCO2e" }, "target": { "year": 2050, "value": 95, "unit": "% reduction" }, "validation": "sbti_validated", "source": "alfa-laval-asr-2025", "page": "PDF p.33; p.57" },
+    { "id": "alfa-laval-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Increase annual sourcing of renewable electricity from 80% in 2020 to 100% by 2030.", "baseline": { "year": 2020, "value": 80, "unit": "%" }, "target": { "year": 2030, "value": 100, "unit": "%" }, "validation": "not_stated", "source": "alfa-laval-asr-2025", "page": "PDF p.34; p.57", "note": "p.102 refers to a target of 100% by the end of 2027." },
+    { "id": "alfa-laval-energy-efficiency", "category": "energy", "type": "intensity", "description": "Improve energy efficiency (MWh per SEK million net sales) by 4% year on year to 2030; base year 2024 at 4.61 MWh/SEK million.", "baseline": { "year": 2024, "value": 4.61, "unit": "MWh/SEK million" }, "target": { "year": 2030, "value": 4, "unit": "% annual improvement" }, "latest": { "year": 2025, "value": 4.79, "unit": "MWh/SEK million" }, "validation": "not_stated", "source": "alfa-laval-asr-2025", "page": "PDF p.34; p.57", "note": "Not met in 2025 (intensity rose 4%)." },
+    { "id": "alfa-laval-water-efficiency", "category": "water", "type": "intensity", "description": "Improve water efficiency (total withdrawal in m3 per SEK million net sales) by 5% annually up to 2030.", "target": { "year": 2030, "value": 5, "unit": "% annual improvement" }, "latest": { "year": 2025, "value": 11.1, "unit": "m3/SEK million" }, "validation": "not_stated", "source": "alfa-laval-asr-2025", "page": "PDF p.38; p.18", "note": "Not achieved in 2025; water intensity increased 6% (p.38)." },
+    { "id": "alfa-laval-2030-waste-diversion", "category": "waste", "type": "increase_to", "description": "Divert 95% of all non-hazardous waste from disposal by 2030 (base year 2024, baseline 91%).", "baseline": { "year": 2024, "value": 91, "unit": "%" }, "target": { "year": 2030, "value": 95, "unit": "%" }, "latest": { "year": 2025, "value": 87, "unit": "%" }, "validation": "not_stated", "source": "alfa-laval-asr-2025", "page": "PDF p.40; p.42; p.60", "note": "Covers all sites except field service operations (p.40)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability Statement prepared in accordance with CSRD/ESRS; previously reported under GRI.", "source": "alfa-laval-asr-2025", "page": "PDF p.28" },
+    { "name": "TCFD", "detail": "Climate-related risk assessment (2024) aligned with the TCFD methodology.", "source": "alfa-laval-asr-2025", "page": "PDF p.29" }
+  ],
+  "initiatives": [
+    { "name": "Science Based Targets initiative", "detail": "Near-term and long-term (net zero) targets validated/approved by SBTi as 1.5°C-compatible.", "source": "alfa-laval-asr-2025", "page": "PDF p.33; p.57" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c15", "year": 2025, "kind": "ambiguous", "description": "Category 15 (investments) is printed only as '<0.1' (1,000 tCO2e), so no exact value is recorded.", "source": "alfa-laval-asr-2025", "page": "PDF p.35" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The renewable share of electricity is given only as narrative 'around 97 percent'; the energy table reports renewable share of total energy (80%) and does not split electricity from heat and cooling, so no exact electricity share can be derived.", "source": "alfa-laval-asr-2025", "page": "PDF p.33-34" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "Company states there is no reliable consolidated group-level data on water discharge or consumption.", "source": "alfa-laval-asr-2025", "page": "PDF p.38" },
+    { "kind": "other", "description": "Consolidation approach not named as operational/financial control: the statement follows the same consolidation principles as the financial statements (parent and subsidiaries under decisive influence), and Scope 1-2 boundaries equal the financial statements (pp.27, 58). Recorded as not_stated.", "source": "alfa-laval-asr-2025", "page": "PDF p.27; p.58" }
+  ],
+  "comparabilityNotes": ["GHG figures are printed in 1,000 tCO2e with one decimal for Scope 1 and 2, so small values are rounded (e.g. Scope 2 market-based 4.5 kt).", "Scope 3 for 2024 and the 2020 baseline were restated in the 2025 report after significant methodology changes; compare only with the restated series.", "Scope 3 is dominated by category 11 (use of sold products, ~97%), which depends on product lifetime energy assumptions.", "Waste diversion rate is derived from tonnes (diverted / total generated) and counts incineration with energy recovery as diverted."]
+}

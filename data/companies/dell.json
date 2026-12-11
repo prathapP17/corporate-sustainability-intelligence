@@ -1,0 +1,64 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "dell",
+    "name": "Dell Technologies",
+    "legalName": "Dell Technologies Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "DELL" }
+    ],
+    "hq": {
+      "city": "Round Rock",
+      "country": "United States",
+      "lat": 30.51,
+      "lon": -97.68
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Technology Hardware, Storage & Peripherals",
+      "sasb": "Hardware (TC-HW)",
+      "sasbCodes": ["TC-HW"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "01-30",
+      "labelConvention": "end_year",
+      "note": "52/53-week fiscal year ending on the Friday nearest 31 January. Dell calls the year ended 30 January 2026 'Fiscal 2026' (Form 10-K, PDF p.9), so labels follow the calendar year in which the fiscal year ends (FY2026 = Feb 2025 to Jan 2026). The end date shifts by a few days each year (31 Jan 2025, 2 Feb 2024)."
+    },
+    "website": "https://www.dell.com",
+    "sustainabilityPage": "https://www.dell.com/en-us/lp/dt/reports-and-resources"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. Dell's sustainability data documents are hosted on dell.com / delltechnologies.com, which returned HTTP 403 'Access Denied' (Akamai) to every curl request on 2026-11-25, including regional copies and older reports; no other official copy was found on the investor-relations site. Profile facts (legal name, NYSE ticker, HQ, fiscal year) come from the FY2026 Annual Report / Form 10-K on investors.delltechnologies.com (PDF pp.5, 9, 13). That filing has only a qualitative environment section (PDF p.15) and no environmental metrics. Retried on 2026-12-03 with WebFetch and the built-in browser (per protocol step 2); still could not obtain a local copy.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "dell-ar-fy26",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "dell-ar-fy26", "organisation": "Dell Technologies Inc.", "title": "Fiscal 2026 Annual Report (shareholder letter and Form 10-K for the fiscal year ended January 30, 2026)", "type": "annual_report", "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001193125-26-226755/0001193125-26-226755.pdf", "accessed": "2026-11-25", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "PDF pp.1-4 are the May 2026 shareholder letter (some glyphs garbled in the text layer); the Form 10-K starts at PDF p.5. 10-K printed page = PDF page minus 4 (printed p.11 = PDF p.15). Used for profile facts only." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste).", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste).", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." },
+    { "metric": "energy_total", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." },
+    { "metric": "water_withdrawal", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." },
+    { "metric": "waste_total", "year": 2026, "state": "not_assessed", "note": "Not researched: Dell's sustainability documents (FY26 Impact By the Numbers, FY25 Greenhouse Gas Emissions Report) could not be downloaded (bot block). The FY2026 Annual Report / Form 10-K contains no environmental data table (searched for emissions, energy, water, waste)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2026, "kind": "blocked_source", "description": "FY26 Impact By the Numbers (https://www.delltechnologies.com/assetlink/doc/en-us/fy26-impact-by-the-numbers-dl117nmn-original.pdf), Dell's latest ESG data document listed on its Reports and Resources page. Download refused (HTTP 403 'Access Denied', Akamai edge) on 2026-11-25 with curl -L -A 'Mozilla/5.0'; the en-gb copy was refused too. Needs a manual download into data/external/reports/dell/. Retried on 2026-12-03: curl and WebFetch both got HTTP 403. The PDF opens in the built-in browser, but no available tool could save it to disk (the viewer's download button sits in an embedded frame that cannot be clicked, and fetching it from page JavaScript was refused by the permission system)." },
+    { "year": 2025, "kind": "blocked_source", "description": "FY25 Greenhouse Gas Emissions Report (https://www.delltechnologies.com/asset/en-us/solutions/business-solutions/briefs-summaries/greenhouse-gas-emissions-report.pdf) and FY25 Impact By the Numbers. Download refused (HTTP 403 'Access Denied', Akamai edge) on 2026-11-25 with curl -L -A 'Mozilla/5.0'. Retried on 2026-12-03: curl and WebFetch both got HTTP 403. The PDF opens in the built-in browser, but no available tool could save it to disk (the viewer's download button sits in an embedded frame that cannot be clicked, and fetching it from page JavaScript was refused by the permission system)." },
+    { "year": 2026, "kind": "missing", "description": "The FY2026 Form 10-K has only a qualitative 'Corporate Impact Activities / Environment' section with no emissions, energy, water or waste figures, so it cannot replace the sustainability documents.", "source": "dell-ar-fy26", "page": "p.11 (PDF p.15)" }
+  ],
+  "comparabilityNotes": ["Dell's fiscal year ends in late January or early February; FY2026 covers February 2025 to January 2026, so it is about eleven months offset from calendar-year reporters."]
+}

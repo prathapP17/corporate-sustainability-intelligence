@@ -1,0 +1,98 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "general-motors",
+    "name": "General Motors",
+    "legalName": "General Motors Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "GM" }
+    ],
+    "hq": {
+      "city": "Detroit",
+      "country": "United States",
+      "lat": 42.33,
+      "lon": -83.05
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The Climate-Related Disclosures 2025 Report covers the year ended December 31, 2025 (PDF p.3)."
+    },
+    "website": "https://www.gm.com",
+    "sustainabilityPage": "https://www.gm.com/impact/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Key Metrics tables (PDF pp.23-25) and the Target Inventory (PDF p.22) of GM's Climate-Related Disclosures 2025 Report (published 25 June 2026), the report linked from gm.com/impact/sustainability. Listing and HQ from the cover of GM's Q3 2026 Form 10-Q (SEC EDGAR). The third-party verification statement is hosted on investor.gm.com, which refused automated access (HTTP 403), so assurance level and provider are not recorded.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "gm-crd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "Report says assurance is obtained on select environmental metrics including Scope 1, 2 and 3 emissions (PDF p.23); the verification statement (provider, level) could not be retrieved."
+    }
+  },
+  "sources": [
+    { "id": "gm-crd-2025", "organisation": "General Motors Company", "title": "Climate-Related Disclosures 2025 Report", "type": "sustainability_report", "url": "https://www.gm.com/content/dam/company/docs/us/en/gmcom/company/2025_Climate-Related_Disclosures_Report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "27-page report prepared with reference to TCFD and IFRS S2. Printed page numbers match PDF page numbers. Tables show 2023, 2024 and 2025 columns; numbers use comma thousands separators." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "gm-crd-2025", "assurance": { "level": "not_stated", "scope": "Independent third-party verification of select GHG and sustainability data is stated (PDF pp.3, 23); the statement itself (investor.gm.com) returned HTTP 403." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 1258157, "unit": "tCO2e", "page": "PDF p.23", "reportedWording": "Direct (Scope 1) GHG Emissions | 1,304,570 | 1,248,627 | 1,258,157", "note": "GM operations incl. GM Financial, excl. China JVs (whose emissions are reported under Scope 3 Investments, PDF p.22)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 1248627, "unit": "tCO2e", "page": "PDF p.23" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 2200424, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.23", "reportedWording": "Indirect (Scope 2) Location-Based GHG Emissions | 2,341,276 | 2,365,886 | 2,200,424" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 2365886, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.23" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 799149, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.23", "reportedWording": "Indirect (Scope 2) Market-Based GHG Emissions | 1,410,047 | 1,071,159 | 799,149" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1071159, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.23" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 365495497, "unit": "tCO2e", "page": "PDF p.23", "reportedWording": "Total Other Indirect (Scope 3) GHG Emissions | 352,622,302 | 364,599,650 | 365,495,497", "note": "Includes China JV emissions as category 15 Investments. Use of sold products on a well-to-wheel basis. Footnote 2: certain Scope 3 data points revised retrospectively." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 364599650, "unit": "tCO2e", "page": "PDF p.23", "note": "As shown in the 2025 report (certain Scope 3 data points revised retrospectively, footnote 2)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 62990953, "unit": "tCO2e", "page": "PDF p.24", "reportedWording": "Other Indirect (Scope 3) GHG Emissions Purchased Goods and Services | 55,183,666 | 66,626,922 | 62,990,953", "note": "Hybrid method (supplier-specific, Ecoinvent average-data and CEDA spend-based factors) since 2024." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 262226709, "unit": "tCO2e", "page": "PDF p.23", "reportedWording": "Other Indirect (Scope 3) GHG Emissions Use of Sold Products | 246,115,503 | 254,157,717 | 262,226,709", "note": "Well-to-wheel method." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 26733435, "unit": "tCO2e", "page": "PDF p.23", "reportedWording": "Other Indirect (Scope 3) GHG Emissions Investments | 39,711,347 | 28,505,392 | 26,733,435", "note": "Emissions from GM's China JVs." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 12490707, "unit": "MWh", "page": "PDF p.25", "reportedWording": "Total Energy Consumption | 11,643,527 | 11,628,596 | 12,490,707" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 11628596, "unit": "MWh", "page": "PDF p.25" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 70, "unit": "%", "page": "PDF p.25", "reportedWording": "Renewable Electricity as a Percentage of Our Global Electricity Use | 39 % | 51 % | 70 %", "note": "Aligned with RE100 technical criteria; includes generation and consumption of electricity from landfill gas (footnotes 1-2)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 51, "unit": "%", "page": "PDF p.25" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 16976, "unit": "ML", "coverage": "Automotive operational and manufacturing facilities; excludes GM Financial and China JVs", "page": "PDF p.25", "reportedWording": "Total Water Withdrawal (megaliters) | 17,724 | 17,357 | 16,976" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 17357, "unit": "ML", "coverage": "Automotive operational and manufacturing facilities; excludes GM Financial and China JVs", "page": "PDF p.25" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF p.25", "note": "Only total withdrawal and water intensity are given in the Global Water table (PDF p.25); no consumption figure in the report." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 1334176, "unit": "t", "page": "PDF p.25", "reportedWording": "Total Waste Generated | 1,277,702 | 1,307,632 | 1,334,176" },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 1307632, "unit": "t", "page": "PDF p.25" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 94.1, "unit": "%", "status": "derived", "page": "PDF p.25", "note": "Derived: total waste diverted from disposal 1,255,985 t ÷ total waste generated 1,334,176 t = 94.1%. Diverted = reuse, recycle, compost and other treatment; energy recovery counts as disposal (footnotes 4-5). GM separately prints 'GM's Zero Waste Performance' of 95%." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 93.6, "unit": "%", "status": "derived", "page": "PDF p.25", "note": "Derived: 1,223,470 t diverted ÷ 1,307,632 t generated = 93.6%." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "not_found", "page": "PDF p.24", "note": "GM reports 'Zero Emission Vehicles—Globally' (1,108,545 units), not battery-electric vehicles as such; not recorded as BEV sales. See data gaps." },
+    { "metric": "au_bev_sales", "year": 2024, "state": "not_found", "page": "PDF p.24", "note": "GM reports 'Zero Emission Vehicles—Globally' (868,877 units), not battery-electric vehicles as such; not recorded as BEV sales. See data gaps." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "disclosed", "value": 1213694, "unit": "units", "status": "derived", "boundary": "not_stated", "page": "PDF p.24", "note": "Derived: global hybrid 2,690 + plug-in hybrid 102,459 + zero emission vehicles 1,108,545. No total printed. Likely includes China JV volumes." },
+    { "metric": "au_electrified_sales", "year": 2024, "state": "disclosed", "value": 975217, "unit": "units", "status": "derived", "boundary": "not_stated", "page": "PDF p.24", "note": "Derived: global hybrid 2,108 + plug-in hybrid 104,232 + zero emission vehicles 868,877." }
+  ],
+  "targets": [
+    { "id": "gm-s12-2035", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 GHG emissions from GM operations by 72% by 2035 against a 2018 baseline (includes GM Financial, excludes China JVs).", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 4.3, "unit": "MtCO2e" }, "target": { "year": 2035, "value": 72, "unit": "% reduction" }, "latest": { "year": 2025, "value": 2.1, "unit": "MtCO2e" }, "validation": "not_stated", "source": "gm-crd-2025", "page": "PDF p.22", "note": "Report states alignment with 1.5°C; 2025 performance to target 52%." },
+    { "id": "gm-re-2035", "category": "energy", "type": "increase_to", "description": "Match 100% of electricity use with renewable electricity globally by 2035 (RE100).", "baseline": { "year": 2018, "value": 10, "unit": "%" }, "target": { "year": 2035, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 70, "unit": "%" }, "validation": "self_declared", "source": "gm-crd-2025", "page": "PDF p.22" },
+    { "id": "gm-water-2035", "category": "water", "type": "intensity", "description": "Reduce water intensity by 35% by 2035 against a 2010 baseline (automotive operational and manufacturing facilities).", "baseline": { "year": 2010, "value": 5.71, "unit": "m3/vehicle" }, "target": { "year": 2035, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 4.84, "unit": "m3/vehicle" }, "validation": "self_declared", "source": "gm-crd-2025", "page": "PDF p.22" },
+    { "id": "gm-wtw-2035", "category": "emissions", "type": "intensity", "description": "Reduce Scope 3 use-of-sold-products GHG emissions by 51% per vehicle kilometre by 2035 against a 2018 baseline (well-to-wheel).", "scopes": ["3"], "baseline": { "year": 2018, "value": 294, "unit": "gCO2e/vkm" }, "target": { "year": 2035, "value": 51, "unit": "% reduction" }, "latest": { "year": 2025, "value": 299, "unit": "gCO2e/vkm" }, "validation": "self_declared", "source": "gm-crd-2025", "page": "PDF p.22", "note": "Footnote 4: the goal has not been revalidated by SBTi following the 2023 organisational boundary update (China JVs moved to Scope 3 Investments). 2025 performance to target: (2)%." },
+    { "id": "gm-tailpipe-2035", "category": "other", "type": "qualitative", "description": "Eliminate tailpipe emissions from new U.S. light-duty vehicles by 2035.", "target": { "year": 2035 }, "latest": { "year": 2025, "value": 121742, "unit": "vehicles" }, "validation": "self_declared", "source": "gm-crd-2025", "page": "PDF p.22", "note": "2025 performance to target: 9%." },
+    { "id": "gm-carbon-neutral-2040", "category": "emissions", "type": "net_zero", "description": "Achieve carbon neutrality in global products and operations by 2040.", "scopes": ["1", "2", "3"], "target": { "year": 2040 }, "validation": "not_stated", "source": "gm-crd-2025", "page": "PDF p.22", "note": "Report says GM is 'actively reevaluating our path' to its zero emissions vision and these goals." }
+  ],
+  "frameworks": [
+    { "name": "TCFD", "detail": "Report prepared guided by TCFD recommendations", "source": "gm-crd-2025", "page": "PDF p.3" },
+    { "name": "ISSB", "detail": "Guided by emerging IFRS S2 expectations", "source": "gm-crd-2025", "page": "PDF p.3" }
+  ],
+  "dataGaps": [
+    { "kind": "blocked_source", "description": "Third-party GHG/sustainability data verification statement (linked from the report, hosted at investor.gm.com/static-files/...) returned HTTP 403 (Akamai) to curl and WebFetch; assurance provider and level not recorded. A person should save the statement from the Governance & Sustainability page.", "source": "gm-crd-2025", "page": "PDF p.23" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "Scope 3 is broken down only into Use of Sold Products (c11), Purchased Goods and Services (c1), Investments (c15) and an aggregated 'Other' line (13,544,400 tCO2e) covering categories 2-8 and 12-14; those individual categories are not disclosed.", "source": "gm-crd-2025", "page": "PDF pp.23-24" },
+    { "metric": "au_bev_sales", "year": 2025, "kind": "ambiguous", "description": "GM reports 'Zero Emission Vehicles' rather than BEVs, and the global sales figures appear to include China JV volumes (global vehicles sold 6,184k = excl. China 4,304k + China 1,880k). Recorded as BEV sales with boundary not_stated; needs human check before peer comparison.", "source": "gm-crd-2025", "page": "PDF p.24" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "No water consumption figure; only withdrawal and intensity.", "source": "gm-crd-2025", "page": "PDF p.25" }
+  ],
+  "comparabilityNotes": ["Scope 1 and 2 cover GM operations including GM Financial but exclude the China JVs, whose emissions are reported as Scope 3 Investments (category 15).", "Water covers automotive operational and manufacturing facilities only, excluding GM Financial and China JVs.", "Vehicle sales figures are global and appear to include China JV volumes, unlike the operational emissions boundary.", "Scope 3 Purchased Goods and Services moved from a spend-based to a hybrid method in 2024."]
+}

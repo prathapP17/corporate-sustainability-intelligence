@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "ajinomoto",
+    "name": "Ajinomoto",
+    "legalName": "Ajinomoto Co., Inc.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "2802" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Ajinomoto labels its April-March year by the year it starts: the Sustainability Report 2026 tables are headed 'FY2025' with the note 'year ending March 2026' (= 1 April 2025 to 31 March 2026), stored as 2025. Same period Toyota stores as 2025 and Honda as 2026."
+    },
+    "website": "https://www.ajinomoto.com/",
+    "sustainabilityPage": "https://www.ajinomoto.com/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Environmental values from the Ajinomoto Group Sustainability Report 2026 'Environmental Data' appendix (bilingual Japanese/English): GHG pp.2-4, energy p.8, water p.9, waste p.11, packaging p.12, assurance statement pp.29-30. Targets, SBTi status and frameworks from the full English Sustainability Report 2026 (targets p.17, SBTi pp.28, 57, 63). Page numbers are PDF pages.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "ajinomoto-sr-2026-data",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "Assurance applies only to indicators marked with a symbol in the report; the symbol is not readable in the extracted text (PDF pp.1, 29)"
+    }
+  },
+  "sources": [
+    { "id": "ajinomoto-sr-2026-data", "organisation": "Ajinomoto Co., Inc.", "title": "Ajinomoto Group Sustainability Report 2026 - Environmental Data, Personnel and Labor-Related Data, Third-party assurance", "type": "esg_data_book", "url": "https://www.ajinomoto.co.jp/company/en/ir/library/databook/main/011/teaserItems1/01/linkList/0/link/SR2026_data.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Fiscal year ended 31 March 2026, labelled 'FY2025'. Bilingual. Printed page markers D01-D30 equal PDF pages. Environmental data cover 128 sites; 12 entities outside data collection are excluded from Scope 1-3. Water in 1,000 kL; waste in tonnes; energy in TJ." },
+    { "id": "ajinomoto-sr-2026-en", "organisation": "Ajinomoto Co., Inc.", "title": "Ajinomoto Group Sustainability Report 2026 (full English report)", "type": "sustainability_report", "url": "https://www.ajinomoto.co.jp/company/en/ir/library/databook/main/011/teaserItems1/01/linkList/00/link/SR2026en_all.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Fiscal year ended 31 March 2026 ('FY2025'). Printed page numbers equal PDF page numbers on content pages." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "ajinomoto-sr-2026-data", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Selected environmental and social indicators marked with an assurance symbol, FY ended 31 March 2026, ISAE 3000 (Revised) and ISAE 3410 (PDF pp.1, 29-30)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 561956, "unit": "tCO2e", "page": "PDF p.2", "reportedWording": "1,196,969 | 1,005,363 | 973,780 | 767,084 | 675,022 | 561,956", "note": "Includes the effect of reclassifying emissions from power generation facilities without operational control from Scope 1 to Scope 2 (footnote [1])." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 675022, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 434121, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.2", "reportedWording": "1,015,723 | 606,594 | 611,712 | 512,652 | 444,362 | 434,121" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 444362, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.2" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 759222, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.2", "reportedWording": "1,026,764 | 622,059 | 620,751 | 516,707 | 477,929 | 759,222", "note": "Jump from 477,929 in FY2024 reflects a calculation-policy change (reclassification from Scope 1 and a corrected location-based method for renewable electricity, footnotes [1][2]); not comparable with earlier years." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 477929, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 9398859, "unit": "tCO2e", "page": "PDF p.2", "reportedWording": "11,933,270 | 10,947,844 | 10,492,309 | 10,187,420 | 9,870,610 | 9,398,859", "note": "Sum of categories 1-12; categories 13-15 are not included in the calculation and category 8 is included in category 1. 12 entities outside data collection are excluded (PDF p.1)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 9870610, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 5700985, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 413288, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 470610, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1247956, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 72178, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 4522, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 16364, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 2800, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 62554, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 1020443, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 387159, "unit": "tCO2e", "page": "PDF p.2" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.2", "note": "Printed as 'Included in category 1' (no separate figure)." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.2", "note": "Printed as '-' with footnote 'Not included in calculation'." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.2", "note": "Printed as '-' with footnote 'Not included in calculation'." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.2", "note": "Printed as '-' with footnote 'Not included in calculation'." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 28531, "unit": "TJ", "page": "PDF p.8", "reportedWording": "31,733 | 32,125 | 29,364 | 29,348 | 28,531", "note": "Energy input [TJ]: fuel, purchased electricity and purchased steam; joule conversion factors from 2005 are used. Cross-check: PDF p.55 of the Sustainability Report inputs table (fuel 22,364 + electricity 2,685 + 3,105 + steam 377)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 29348, "unit": "TJ", "page": "PDF p.8" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.8, 17, 55", "note": "No unambiguous percentage of electricity from renewables. The main report p.17 prints '45% renewable energy share of electricity' but the data book p.8 gives 45% as renewable energy share of total energy (thermal equivalent incl. fuel). The inputs table (main report p.55) prints renewable purchased electricity 3,105 TJ vs fossil 2,685 TJ, but this is not stated as a share and may exclude self-generated electricity. See data gap." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 55646, "unit": "thousand m3", "page": "PDF p.9", "reportedWording": "63,687 | 59,979 | 60,039 | 58,358 | 56,098 | 55,646", "note": "Printed in 1,000 kL (1 kL = 1 m3, so 1,000 kL = thousand m3). Excludes seawater/brackish (zero reported)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 56098, "unit": "thousand m3", "page": "PDF p.9" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 12071, "unit": "thousand m3", "page": "PDF p.9", "reportedWording": "12,382 | 11,945 | 13,685 | 12,623 | 8,678 | 12,071", "note": "'Total water consumption', printed in 1,000 kL." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 8678, "unit": "thousand m3", "page": "PDF p.9" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 1842290, "unit": "t", "page": "PDF p.11", "reportedWording": "発生量合計 Total generated | 1,826,201 | 1,784,478 | 1,658,086 | 1,708,195 | 1,842,290", "note": "Total waste and by-products generated (hazardous + non-hazardous incl. by-products 1,507,248 t). Only 19,105 t was disposed (incinerated or landfilled)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 1708195, "unit": "t", "page": "PDF p.11" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 99, "unit": "%", "page": "PDF p.11", "reportedWording": "資源化率 Resource recovery ratio | 98.4% | 98.6% | 98.8% | 98.7% | 99.0%", "note": "Company's 'resource recovery ratio' = recycled / generated, where generated includes by-products that are fully recycled." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 98.7, "unit": "%", "page": "PDF p.11" },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 48, "unit": "%", "page": "PDF p.12", "reportedWording": "51% | 48% | 47% | 46% | 48%", "note": "'Recyclable plastic packaging materials ratio' (plastic packaging 61 kt). The company defines it as plastics recyclable through technology and notes post-2020 ratios are updated only for major domestic divisions (main report PDF p.23). The text extraction of the table is interleaved; label and values are read from adjacent lines." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "disclosed", "value": 46, "unit": "%", "page": "PDF p.12" },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF pp.12, 88", "note": "Data book p.12 gives plastic packaging materials (61 kt) but no virgin vs recycled split; main report plastics section (PDF p.88) was searched and gives only a diagram." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.17, 83, 85", "note": "Deforestation-free shares are reported per commodity on different bases (e.g. soybeans 89% and palm oil 89%, based on FY2024 data; beef 100%), not as a single share of primary supply chains. The report says the no-deforestation target was not met (PDF p.17)." }
+  ],
+  "targets": [
+    { "id": "ajinomoto-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 GHG emissions 50.4% by FY2030 vs FY2018 (SBTi near-term target, Scope 2 market-based).", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 50.4, "unit": "% reduction" }, "latest": { "year": 2025, "value": 49, "unit": "% reduction" }, "validation": "sbti_validated", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.17, 63", "note": "Report says the group received SBTi certification in 2024. Baseline FY2018 is adjusted retroactively for companies that left the group (1,961,516 t-CO2e, PDF p.63), differing from the 2,212,692 t in the data book." },
+    { "id": "ajinomoto-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 GHG emissions (excluding category 11) 30% by FY2030 vs FY2018.", "scopes": ["3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 15, "unit": "% reduction" }, "validation": "sbti_validated", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.17, 63" },
+    { "id": "ajinomoto-s3flag-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 FLAG emissions 36.4% by FY2030 vs FY2018.", "scopes": ["3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 36.4, "unit": "% reduction" }, "validation": "sbti_validated", "source": "ajinomoto-sr-2026-en", "page": "PDF p.17", "note": "Listed within the group's SBTi-certified targets context (PDF pp.28, 57); the FLAG target's validation is not separately itemised, so confirm." },
+    { "id": "ajinomoto-nz-2050", "category": "emissions", "type": "net_zero", "description": "Net zero GHG emissions and 100% renewable energy for electricity by FY2050.", "target": { "year": 2050 }, "validation": "sbti_validated", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.17, 28", "note": "The report says SBTi certified the targets including net zero in 2024." },
+    { "id": "ajinomoto-water-2040", "category": "water", "type": "absolute", "description": "Reduce water use 15% by FY2040 vs FY2018.", "baseline": { "year": 2018 }, "target": { "year": 2040, "value": 15, "unit": "% reduction" }, "latest": { "year": 2025, "value": 13, "unit": "% reduction" }, "validation": "self_declared", "source": "ajinomoto-sr-2026-en", "page": "PDF p.17" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Report prepared with reference to the GRI standards", "source": "ajinomoto-sr-2026-en", "page": "PDF p.3" },
+    { "name": "TCFD", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.57, 61" },
+    { "name": "TNFD", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.17, 75" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Main report p.17 says '45% renewable energy share of electricity' while the data book p.8 shows 45% as the renewable share of total energy (thermal equivalent including fuel such as biomass). The two cannot both be right for electricity; a person should check. A share could alternatively be derived from the inputs table (renewable 3,105 TJ vs fossil 2,685 TJ purchased electricity) but self-generated electricity is not covered.", "source": "ajinomoto-sr-2026-data", "page": "PDF p.8" },
+    { "kind": "ambiguous", "description": "Which indicators are assured is shown only by a symbol in the report that is not present in the extracted text, so per-metric assurance is recorded as not stated although KPMG AZSA gave limited assurance on marked indicators. A person should check the PDF.", "source": "ajinomoto-sr-2026-data", "page": "PDF pp.1, 29" },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "kind": "missing", "description": "Deforestation-free shares are given per commodity (palm oil, soybeans, beef, paper, coffee) on FY2024 data and the group states its no-deforestation target was not met; no aggregate share.", "source": "ajinomoto-sr-2026-en", "page": "PDF pp.17, 85" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "boundary_mismatch", "description": "Scope 1-3 exclude 12 entities outside current data collection and include 18 non-material entities; SBTi base-year figures are restated for divested companies, so the SBTi-basis base year (Scope 1+2 1,961,516 t) differs from the data-book base year (2,212,692 t).", "source": "ajinomoto-sr-2026-data", "page": "PDF p.1; main report PDF p.63" }
+  ],
+  "comparabilityNotes": ["Ajinomoto labels its April-March year by the year it starts: 'FY2025' = April 2025 to March 2026, the same period Honda labels 2026.", "The group has a large Bio & Fine Chemicals business (amino acids, electronic materials) alongside Food Products; energy, GHG, water and waste cover both, so intensities against pure packaged-food peers are not like-for-like.", "Reported waste includes fully recycled by-products (about 1.5 Mt of 1.84 Mt), so total waste and the 99% resource recovery ratio are not comparable with peers that exclude by-products.", "FY2025 location-based Scope 2 rose due to a calculation-policy change and reclassification from Scope 1; Scope 1 and Scope 2 prior years are not strictly like-for-like."]
+}

@@ -1,0 +1,93 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "clorox",
+    "name": "Clorox",
+    "legalName": "The Clorox Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CLX" }
+    ],
+    "hq": {
+      "city": "Oakland",
+      "country": "United States",
+      "lat": 37.8,
+      "lon": -122.27
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year ends 30 June, but the report states environmental data is for the calendar year 1 Jan to 31 Dec 2024 (p.47); the FY25 report covers FY ended 30 June 2025. Metrics here are labelled 2024."
+    },
+    "website": "https://www.thecloroxcompany.com",
+    "sustainabilityPage": "https://www.thecloroxcompany.com/responsibility/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from Appendix A (pp.31-33), the SASB table (pp.37-38), the TCFD metrics table (p.43) and the Ernst & Young review report (pp.30-31) of the FY25 Integrated Annual Report. Clorox's Sustainability Data Hub (clorox.metrio.net) was not read. An FY26 report (fiscal year ended June 2026) was not found on Clorox's own site.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "clorox-iar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young LLP",
+      "scope": "Selected indicators: Scope 1, Scope 2 (location and market), Scope 1+2, Scope 3 categories 1 and 11, energy consumption, renewable electricity consumption and share in the U.S. and Canada (AICPA AT-C 105/210 review, CY2024)"
+    }
+  },
+  "sources": [
+    { "id": "clorox-iar-2025", "organisation": "The Clorox Company", "title": "FY25 Integrated Annual Report", "type": "annual_report", "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2025/ar/The-Clorox-Company-2025-Integrated-Annual-Report.pdf", "accessed": "2026-12-10", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF page numbers (footer 'FY25 INTEGRATED ANNUAL REPORT | N'). Environmental data is calendar year 2024." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "annual_report", "source": "clorox-iar-2025", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Independent Accountants' Review Report (pp.30-31), calendar year 2024" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 69998, "unit": "tCO2e", "page": "PDF p.31", "reportedWording": "Scope 1 greenhouse gas (GHG) emissions2, 3 | Metric tons carbon dioxide | 69,998", "note": "Calendar year 2024; includes biogenic-process CH4 and N2O from wood pyrolysis (p.33 note 2)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 19729, "unit": "tCO2e", "page": "PDF p.31", "reportedWording": "Scope 2 GHG emissions, market-based-method (MBM) | 19,729", "scope2Method": "market", "note": "Uses RECs tied to two VPPAs in the U.S. and Canada (p.33 note 5)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 149168, "unit": "tCO2e", "page": "PDF p.31", "reportedWording": "Scope 2 GHG emissions, location-based-method (LBM) | 149,168", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 3264625, "unit": "tCO2e", "page": "PDF p.38", "reportedWording": "Scope 3: 3,264,625 tCO2e in CY24", "assurance": { "level": "not_stated" }, "note": "Printed total in the SASB table; also p.43. Assurance covers only categories 1 and 11 of Scope 3 (p.31)." },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 2208009, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 1: 2,208,009 metric tons CO2e", "assurance": { "level": "limited", "provider": "Ernst & Young LLP" } },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 24033, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 2: 24,033 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 56665, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 3: 56,665 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 222635, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 4: 222,635 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 16807, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 5: 16,807 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 13405, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 6: 13,405 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 13663, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 7: 13,663 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c8", "year": 2024, "state": "disclosed", "value": 3426, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 8: 3,426 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "disclosed", "value": 96260, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 9: 96,260 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 301708, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 11: 301,708 metric tons CO2e", "assurance": { "level": "limited", "provider": "Ernst & Young LLP" } },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 308015, "unit": "tCO2e", "page": "PDF p.43", "reportedWording": "Scope 3 category 12: 308,015 metric tons CO2e", "assurance": { "level": "not_stated" } },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 707385, "unit": "MWh", "page": "PDF p.31", "reportedWording": "Energy consumption3 | Megawatt hours (MWh) | 707,385", "note": "GRI 302-1 items e-g only; p.38 says 50% of it is renewable. Includes divested Argentina and VMS units for the period under Clorox control (p.33 note 1)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.31", "reportedWording": "Percentage of electricity from renewable energy | Percent (%) | 100%", "coverage": "U.S. and Canada electricity only", "note": "Share of electricity in the U.S. and Canada only (includes RECs); a global electricity share is not printed. Renewable electricity 354,630 MWh (same page)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 2703, "unit": "thousand m3", "page": "PDF p.37", "reportedWording": "2,703 thousand cubic meters (megaliters) in CY24", "assurance": { "level": "not_stated" }, "note": "29% withdrawn from high or extremely high baseline water stress regions. Not covered by the assurance review." },
+    { "metric": "water_consumption", "year": 2024, "state": "not_disclosed", "note": "Clorox states it reports water consumed as water withdrawn (p.43), so no separate consumption figure exists.", "page": "PDF p.43" },
+    { "metric": "waste_total", "year": 2024, "state": "not_found", "note": "No total waste quantity found in the sustainability sections (pp.30-47); only the zero-waste-to-landfill status of plants is reported." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "not_found", "note": "No diversion percentage printed; the report gives only '100% of plants' zero waste to landfill status (p.36).", "page": "PDF p.36" },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "disclosed", "value": 89, "unit": "%", "page": "PDF p.37", "reportedWording": "89% of primary packaging is recyclable, reusable and/or compostable in", "assurance": { "level": "not_stated" }, "note": "Clorox definition (Ellen MacArthur Foundation recyclability assessment, p.47); primary packaging." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2024, "state": "not_found", "note": "The report gives only a 13% reduction in virgin plastic and fibre per case vs 2018 (p.36), not a weight." },
+    { "metric": "fb_deforestation_free_share", "year": 2024, "state": "not_found", "note": "Not reported as a deforestation-free share; SASB table gives palm oil purchased (2,096 t, 17% RSPO certified, p.37) only." }
+  ],
+  "targets": [
+    { "id": "clorox-2030-scope12", "category": "emissions", "type": "absolute", "description": "Achieve science-based targets by 2030: 50% reduction in scopes 1 and 2 emissions vs a 2020 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2024, "value": 66, "unit": "% reduction" }, "validation": "not_stated", "source": "clorox-iar-2025", "page": "PDF p.36", "note": "Report says 'achieving our target' (market-based). Does not state SBTi validation in the pages read." },
+    { "id": "clorox-2030-scope3", "category": "emissions", "type": "absolute", "description": "25% reduction in scope 3 emissions for purchased goods and services and use of sold products vs a 2020 baseline.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2024, "value": 18, "unit": "% reduction" }, "validation": "not_stated", "source": "clorox-iar-2025", "page": "PDF p.36" },
+    { "id": "clorox-renewable-electricity", "category": "energy", "type": "increase_to", "description": "100% electricity from renewable energy in the U.S. and Canada.", "target": { "year": 2021, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2024, "value": 100, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "clorox-iar-2025", "page": "PDF p.36", "note": "Achieved; U.S. and Canada only. Target year is the January 2021 start of 100% sourcing stated on p.38." },
+    { "id": "clorox-zwtl-2025", "category": "waste", "type": "increase_to", "description": "100% of global plants zero waste to landfill by 2025.", "target": { "year": 2025, "value": 100, "unit": "% of plants" }, "latest": { "year": 2025, "value": 100, "unit": "% of plants" }, "validation": "not_stated", "source": "clorox-iar-2025", "page": "PDF p.36", "note": "Achieved as of FY25." }
+  ],
+  "frameworks": [
+    { "name": "SASB", "detail": "Household and Personal Products Standard index", "source": "clorox-iar-2025", "page": "PDF p.37" },
+    { "name": "TCFD", "detail": "TCFD framework index; report says a more comprehensive TCFD-aligned analysis is being prepared", "source": "clorox-iar-2025", "page": "PDF p.39" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2024, "kind": "ambiguous", "description": "The 100% renewable electricity share covers the U.S. and Canada only; the report says 50% of total energy is renewable (p.38) but gives no global electricity share.", "source": "clorox-iar-2025", "page": "PDF p.31" },
+    { "metric": "waste_total", "year": 2024, "kind": "missing", "description": "No waste tonnage or diversion rate in the report; the Sustainability Data Hub (clorox.metrio.net) was not read.", "source": "clorox-iar-2025", "page": "PDF p.36" }
+  ],
+  "comparabilityNotes": ["Environmental data is calendar year 2024 while Clorox's financial year ends 30 June; the metrics are placed under 2024.", "Scope 3 total (3,264,625 tCO2e) is a printed figure but assurance covers only categories 1 and 11.", "Energy consumption is limited to GRI 302-1 e-g (fuel and electricity) and includes divested business units for the period under control, while the emissions exclude them (p.33 note 1).", "2020 base year was recalculated for divestments, but intervening years were not restated (p.43)."]
+}

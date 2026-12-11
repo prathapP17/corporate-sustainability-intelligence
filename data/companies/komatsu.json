@@ -1,0 +1,108 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "komatsu",
+    "name": "Komatsu",
+    "legalName": "Komatsu Ltd.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "6301" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Construction Machinery & Heavy Transportation Equipment",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Japanese convention: the ESG Databook 2026 labels April 2025 to March 2026 as 'FY2025' (period covered, PDF p.218; GRI index period 1 April 2025 to 31 March 2026, PDF p.255), stored as 2025."
+    },
+    "website": "https://www.komatsu.jp/en",
+    "sustainabilityPage": "https://www.komatsu.jp/en/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the ESG Databook 2026 (PDF version of Komatsu's sustainability website, FY2025): Environmental data (PDF pp.202-204), Scope 3 (PDF p.207), SBT progress (PDF p.208), FY2025 achievements (PDF p.214), scope and calculation standards (PDF pp.216-219), assurance (PDF p.220). Headquarters (Shiodome Building, Minato-ku, Tokyo) from komatsu.jp/en/aboutus/profile; ticker 6301 (TSE) from komatsu.jp/en/ir. Which FY2025 values carry KPMG's assurance mark was read from the Environmental data web page (komatsu.disclosure.site/en/themes/116), because the marks are images and do not appear in the PDF text.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "komatsu-esg-databook-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG AZSA Sustainability Co., Ltd.",
+      "scope": "FY2025 value marked as assured on the Environmental data web page (komatsu.disclosure.site/en/themes/116); limited assurance of quantitative environmental information for fiscal 2025 (PDF p.220)"
+    }
+  },
+  "sources": [
+    { "id": "komatsu-esg-databook-2026", "organisation": "Komatsu Ltd.", "title": "ESG Databook 2026 (full text, covering FY2025: April 2025 to March 2026)", "type": "esg_data_book", "url": "https://komatsu.disclosure.site/en/csr/pdf/KomatsuCSR2026_en.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page − 1 (e.g. printed p.201 = PDF p.202). Citations use PDF pages. Units: 'thousand t' for CO2 and waste, 'thousand m3' for water ('3' superscript is extracted on the line above). Assurance marks are images (not in the PDF text); they were checked on the matching web page." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "komatsu-esg-databook-2026", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Quantitative environmental and occupational safety and health information for fiscal 2025 on the Sustainability website (PDF p.220). Marked FY2025 values: Scope 1, Scope 2 (location and market), Scope 1+2, Scope 3 total, energy, renewable electricity use and ratio, waste generated, water input." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 83, "unit": "ktCO2e", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.201 (PDF p.202), table 1", "reportedWording": "Scope1 CO emissions2 | 109 | 113 | 93 | 80 | 83 | thousand t", "trendBreak": true, "note": "From FY2025, Scope 1 includes GHG other than energy-related CO2 (non-energy GHG calculated for Japan only, PDF p.217); earlier years are energy-related CO2 only." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 80, "unit": "ktCO2e", "coverage": "Manufacturing sites only", "assurance": { "level": "not_stated" }, "page": "p.201 (PDF p.202), table 1", "reportedWording": "Scope1 CO emissions2 | 109 | 113 | 93 | 80 | 83 | thousand t", "note": "Prior-year column of the FY2025 table; energy-related CO2 only." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 219, "unit": "ktCO2e", "scope2Method": "market", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.203 (PDF p.204)", "reportedWording": "Market-based | 219", "note": "Market-based: actual supplier emission factors in Japan, IEA 2023 factors overseas, zero for renewable electricity (PDF p.218). Equals the 'Scope2 CO2 emissions' row of table 1 (PDF p.202)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 297, "unit": "ktCO2e", "scope2Method": "location", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.203 (PDF p.204)", "reportedWording": "Location-based | 297", "note": "Location-based: national average factor in Japan, IEA 2023 factors overseas (PDF p.217)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 28241, "unit": "ktCO2e", "page": "p.206 (PDF p.207)", "reportedWording": "Total CO Emission Amount (thousand t-CO /year)2 | ... | 100.0 | 28,241", "note": "Categories 1-7, 11 and 12 reported; category 11 (customer use) is 87.2%. Category scopes differ (PDF p.218): C1, C11, C12 major products; C2, C6, C7 Komatsu Group; C3, C5 manufacturing sites; C4 logistics sites. T&D losses moved into category 3 from FY2025." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 28509, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.201 (PDF p.202), table 1", "reportedWording": "Scope3 CO emissions2 | 30,893 | 34,271 | 30,425 | 28,509 | 28,241 | thousand t", "note": "Prior-year column of the FY2025 table. Before FY2025, T&D losses were not in category 3 (PDF p.207)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2699, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (1)Purchased Goods and Services | 9.6 | 2,699" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 564, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (2)Capital Goods | 2.0 | 564" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 90, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (3)Fuel Procurement | 0.3 | 90", "note": "Includes transmission and distribution losses from FY2025." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 60, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (4)Upstream Transportation disposal | 0.2 | 60", "note": "Includes category 9 (downstream transportation)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 10, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (5)Waste Transportation | 0.0 | 10" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 157, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (6)Business Trips | 0.6 | 157" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 18, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (7)Commuting | 0.1 | 18" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-'; footnote: category 8 is included in Scope 1 and 2." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-'; footnote: category 9 is included in category 4." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-' with no explanation." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 24626, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (11)Customer Use | 87.2 | 24,626", "note": "Includes category 13 (downstream leased assets). Major products only: construction, mining and forestry equipment (PDF p.218)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 15, "unit": "ktCO2e", "assurance": { "level": "not_stated" }, "page": "p.206 (PDF p.207)", "reportedWording": "Scope3 (12)Product disposal | 0.1 | 15" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-'; footnote: category 13 is included in category 11." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-'; footnote: no applicable activities." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "p.206 (PDF p.207)", "note": "Shown as '-'; footnote: no material activities." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 4148, "unit": "TJ", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.201 (PDF p.202), table 1", "reportedWording": "Energy consumption | 9,612 | 9,916 | 8,291 | 7,902 | 4,148 | TJ", "trendBreak": true, "note": "From FY2025, electricity is converted at 3.6 GJ/MWh (energy consumed) instead of the primary-energy factor of 9.304 GJ/MWh, so FY2025 is not comparable with earlier years (PDF p.202)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 36, "unit": "%", "coverage": "Manufacturing sites only", "page": "p.201 (PDF p.202), table 1", "reportedWording": "Renewable electricity ratio | 14 | 17 | 25 | 31 | 36 | %", "note": "Renewable electricity use 259.8 GWh. Defined as percentage of electricity consumed (PDF p.214)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 31, "unit": "%", "coverage": "Manufacturing sites only", "assurance": { "level": "not_stated" }, "page": "p.201 (PDF p.202), table 1", "reportedWording": "Renewable electricity ratio | 14 | 17 | 25 | 31 | 36 | %" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 2762, "unit": "thousand m3", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.201 (PDF p.202), table 1", "reportedWording": "Water input | 3,140 | 3,081 | 2,721 | 2,516 | 2,762 | thousand m", "note": "'Water input' = total water input, including municipal water, industrial water and groundwater (PDF p.219)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 2516, "unit": "thousand m3", "coverage": "Manufacturing sites only", "assurance": { "level": "not_stated" }, "page": "p.201 (PDF p.202), table 1", "reportedWording": "Water input | 3,140 | 3,081 | 2,721 | 2,516 | 2,762 | thousand m" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.202-204, 219", "note": "Only water input (all manufacturing sites) and wastewater discharge (Japan only, PDF p.203) are given; no water consumption figure in the data section." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 67.9, "unit": "kt", "coverage": "Manufacturing sites only (35 sites in Japan and overseas)", "page": "p.201 (PDF p.202), table 1", "reportedWording": "Waste generated | 92.7 | 104.0 | 72.6 | 67.5 | 67.9 | thousand t", "note": "Includes 8.5 kt hazardous waste. Footnote defines total waste as recycled plus disposed (PDF p.202); calculation standards say 'total waste excluding valuable materials' (PDF p.219)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 67.5, "unit": "kt", "coverage": "Manufacturing sites only", "assurance": { "level": "not_stated" }, "page": "p.201 (PDF p.202), table 1", "reportedWording": "Waste generated | 92.7 | 104.0 | 72.6 | 67.5 | 67.9 | thousand t" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.202-205", "note": "No recycled amount or recycling rate for manufacturing sites. Only Komatsu Customer Support Japan (a sales subsidiary) reports a recycling rate of 85.7% (PDF p.205), which cannot stand in for the group." }
+  ],
+  "targets": [
+    { "id": "komatsu-sbt-s12-2034", "category": "emissions", "type": "absolute", "description": "Reduce total Scope 1+2 emissions 59% by 2034 vs 2022 (SBT).", "scopes": ["1", "2"], "baseline": { "year": 2022, "value": 524, "unit": "ktCO2" }, "target": { "year": 2034, "value": 59, "unit": "% reduction" }, "latest": { "year": 2025, "value": 33, "unit": "% reduction" }, "validation": "sbti_validated", "source": "komatsu-esg-databook-2026", "page": "PDF p.208", "note": "Report states the targets were renewed and certified by SBT as of March 2025. SBT progress boundary (production sites and major sales sites, FY2025 352 kt) differs from the manufacturing-site data table (302 kt)." },
+    { "id": "komatsu-sbt-s3-2034", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions 35% by 2034 vs 2022 (SBT); progress is tracked on category 11 (customer use).", "scopes": ["3"], "baseline": { "year": 2022, "value": 30361, "unit": "ktCO2" }, "target": { "year": 2034, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 19, "unit": "% reduction" }, "validation": "sbti_validated", "source": "komatsu-esg-databook-2026", "page": "PDF p.208" },
+    { "id": "komatsu-production-co2-2030", "category": "emissions", "type": "absolute", "description": "Reduce CO2 emissions from production (total volume) 50% by 2030 vs FY2010.", "scopes": ["1", "2"], "baseline": { "year": 2010 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 48, "unit": "% reduction" }, "validation": "self_declared", "source": "komatsu-esg-databook-2026", "page": "PDF p.214" },
+    { "id": "komatsu-renewable-2030", "category": "energy", "type": "increase_to", "description": "Raise renewable energy to 50% of electricity consumed by 2030.", "target": { "year": 2030, "value": 50, "unit": "%" }, "latest": { "year": 2025, "value": 36, "unit": "%" }, "validation": "self_declared", "source": "komatsu-esg-databook-2026", "page": "PDF p.214" },
+    { "id": "komatsu-water-intensity-2030", "category": "water", "type": "intensity", "description": "Reduce water input intensity 70% by 2030 vs FY2010.", "baseline": { "year": 2010 }, "target": { "year": 2030, "value": 70, "unit": "% reduction" }, "latest": { "year": 2025, "value": 71, "unit": "% reduction" }, "validation": "self_declared", "source": "komatsu-esg-databook-2026", "page": "PDF p.214" },
+    { "id": "komatsu-waste-intensity-2030", "category": "waste", "type": "intensity", "description": "Reduce waste generation intensity 62% by 2030 vs FY2010.", "baseline": { "year": 2010 }, "target": { "year": 2030, "value": 62, "unit": "% reduction" }, "latest": { "year": 2025, "value": 60, "unit": "% reduction" }, "validation": "self_declared", "source": "komatsu-esg-databook-2026", "page": "PDF p.214" },
+    { "id": "komatsu-carbon-neutral-2050", "category": "emissions", "type": "net_zero", "description": "Challenge target: carbon neutrality (net-zero CO2 emissions) by 2050.", "target": { "year": 2050 }, "validation": "self_declared", "source": "komatsu-esg-databook-2026", "page": "PDF p.13" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "With reference to the GRI Standards", "source": "komatsu-esg-databook-2026", "page": "PDF p.255" },
+    { "name": "SASB", "detail": "SASB content index", "source": "komatsu-esg-databook-2026", "page": "PDF p.262" },
+    { "name": "TCFD", "source": "komatsu-esg-databook-2026", "page": "PDF p.190" },
+    { "name": "TNFD", "detail": "Refers to the TNFD framework and LEAP approach", "source": "komatsu-esg-databook-2026", "page": "PDF p.196" },
+    { "name": "CDP", "detail": "CDP Climate Change A, Water Security A", "source": "komatsu-esg-databook-2026", "page": "PDF p.33" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2024, "kind": "ambiguous", "description": "Table 1 gives FY2024 Scope 2 as 250 thousand t without stating the method; the location/market split is printed only for FY2025. Not recorded.", "source": "komatsu-esg-databook-2026", "page": "PDF pp.202, 204" },
+    { "metric": "energy_total", "year": 2024, "kind": "boundary_mismatch", "description": "FY2024 energy (7,902 TJ) uses the primary-energy electricity factor (9.304 GJ/MWh); FY2025 uses 3.6 GJ/MWh. Not recorded, to avoid a false trend.", "source": "komatsu-esg-databook-2026", "page": "PDF p.202" },
+    { "metric": "water_consumption", "year": 2025, "kind": "missing", "description": "No water consumption figure; wastewater discharge is given for Japan only.", "source": "komatsu-esg-databook-2026", "page": "PDF p.203" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "No recycling amount or rate for manufacturing sites.", "source": "komatsu-esg-databook-2026", "page": "PDF pp.202-205" },
+    { "kind": "other", "description": "KPMG AZSA's independent assurance report (assurance_report_web_2026_en.pdf) is an image-only scan, so its text could not be extracted. The assured scope here comes from the Databook text (PDF p.220) and the assurance marks on the web data page. A person should read the scan to confirm.", "source": "komatsu-esg-databook-2026", "page": "PDF p.220" }
+  ],
+  "comparabilityNotes": ["Komatsu uses the Japanese start-year label: 'FY2025' = April 2025 to March 2026. Compared with calendar-year peers it ends three months later.", "Scope 1, Scope 2, energy, water and waste cover manufacturing sites only (35 sites; 97% of manufacturing-site headcount, PDF p.219). Sales, service and office sites are reported separately and are excluded.", "Scope 3 category boundaries differ: C1, C11 and C12 cover major products, while C2, C6 and C7 cover the whole Komatsu Group (PDF p.218).", "FY2025 Scope 1 adds non-energy GHG, and FY2025 energy uses a new electricity conversion factor. Both break the trend with earlier years."]
+}

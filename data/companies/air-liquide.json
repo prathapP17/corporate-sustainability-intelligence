@@ -1,0 +1,95 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "air-liquide",
+    "name": "Air Liquide",
+    "legalName": "L'Air Liquide S.A.",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "AI" }
+    ],
+    "hq": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Chemicals (industrial gases)",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 Universal Registration Document covers the year ended December 31, 2025 (statutory auditors' sustainability report, PDF p.368)."
+    },
+    "website": "https://www.airliquide.com",
+    "sustainabilityPage": "https://www.airliquide.com/our-2025-sustainability-performance"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the CSRD Sustainability Statement in chapter 5 of the 2025 Universal Registration Document (English interactive edition): GHG table E1-6 (PDF p.321), energy mix table (PDF p.326), water indicators (PDF p.330), and the GRI content index annex for water withdrawal and waste (PDF pp.374-375). Euronext Paris listing is stated in the URD (ISIN FR0000120073, PDF p.191); the ticker 'AI' is not printed in the URD and could not be confirmed on the investor pages (HTML pages return 403 to automated clients).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "al-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "PricewaterhouseCoopers Audit and KPMG S.A.",
+      "scope": "Statutory auditors' limited-assurance certification of the Sustainability Statement (ESRS) and Taxonomy information (PDF pp.368-371)."
+    }
+  },
+  "sources": [
+    { "id": "al-urd-2025", "organisation": "L'Air Liquide S.A.", "title": "2025 Universal Registration Document (interactive English edition), including the Sustainability Statement", "type": "annual_report", "url": "https://www.airliquide.com/sites/airliquide.com/files/2026-03/air-liquide-2025-universal-registration-document-interactive.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF page = printed page + 2 (printed p.319 is PDF p.321). Numbers use comma thousands separators. Downloaded with curl; Air Liquide HTML pages return 403 to automated clients but the PDF is public." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "al-urd-2025", "assurance": { "level": "limited", "provider": "PricewaterhouseCoopers Audit and KPMG S.A.", "scope": "Limited assurance (H2A guidelines) on the Sustainability Statement in chapter 5, including ESRS E1 GHG and energy data and E3 water data. The GRI content index annex (water withdrawal, waste tables) sits outside the Sustainability Statement." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 14590300, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 1 GHG Emissions (tCO2eq) | 15,505,000 | 14,868,470 | 14,590,300", "note": "Excludes 265 ktCO2eq of direct biogenic CO2 reported separately (PDF p.323). 47.9% of Scope 1 is from units in regulated emissions trading schemes." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 14868470, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 1 GHG Emissions (tCO2eq) | 15,505,000 | 14,868,470", "note": "Comparative column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 19599000, "unit": "tCO2e", "scope2Method": "market", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 2 GHG Emissions (Market-based) (tCO2eq) | 23,784,000 | 20,064,140 | 19,599,000", "note": "Electricity and steam for which Air Liquide pays; electricity paid by customers is reported in Scope 3 category 13 (PDF p.323)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 20064140, "unit": "tCO2e", "scope2Method": "market", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 2 GHG Emissions (Market-based) (tCO2eq) | 23,784,000 | 20,064,140" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 19204300, "unit": "tCO2e", "scope2Method": "location", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 2 GHG Emissions (Location-based) (tCO2eq) | — | 20,682,800 | 19,204,300" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 20682800, "unit": "tCO2e", "scope2Method": "location", "page": "p.319 (PDF p.321)", "reportedWording": "Gross Scope 2 GHG Emissions (Location-based) (tCO2eq) | — | 20,682,800" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 24252478, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "Total Gross Indirect (Scope 3) GHG Emissions (tCO2eq) | 19,448,700 | 23,243,928 | 24,252,478", "note": "Significant categories only: 1, 2, 3, 4, 6, 7, 11, 13. Categories 5, 8 and 15 'NS' (not significant); 9, 10, 12 and 14 'NA'." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 23243928, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "Total Gross Indirect (Scope 3) GHG Emissions (tCO2eq) | 19,448,700 | 23,243,928" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 6603625, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "1 Purchased goods and services | 2,835,770 | 6,526,255 | 6,603,625" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1305667, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "2 Capital goods | 460,736 | 909,808 | 1,305,667" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 6601978, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "(not included in Scope1 or Scope 2) | 5,131,150 | 6,211,500 | 6,601,978" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 522564, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "4 Upstream transportation and distribution | 70,490 | 513,665 | 522,564" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 22056, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "6 Business travel | 34,303 | 30,915 | 22,056" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 92864, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "7 Employee commuting | 70,274 | 71,365 | 92,864" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 6994615, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "11 Use of sold products | 9,276,075 | 6,845,518 | 6,994,615" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 2109109, "unit": "tCO2e", "page": "p.319 (PDF p.321)", "reportedWording": "13 Downstream leased assets | 1,569,902 | 2,134,902 | 2,109,109", "note": "Mainly indirect emissions of production units whose electricity is paid for by the customer (PDF p.323)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 67674517, "unit": "MWh", "page": "p.324 (PDF p.326)", "reportedWording": "Total Energy Consumption | MWh | 65,574,681 | 67,674,517", "note": "Industrial reporting scope; excludes raw-material consumption and 5,012,202 MWh of electricity paid for by customers (PDF p.325)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 65574681, "unit": "MWh", "page": "p.324 (PDF p.326)", "reportedWording": "Total Energy Consumption | MWh | 65,574,681" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 25, "unit": "%", "page": "p.324 (PDF p.326)", "reportedWording": "representing 25% of the quantities of power purchased by the Group", "note": "9.5 TWh of renewable electricity = 25% of power purchased. Footnote (2): the denominator incorporates steam used to drive certain air separation units and excludes self-consumed cogeneration electricity, so it is not a pure electricity share. Renewable sources are 14% of total energy consumption." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1653042712, "unit": "m3", "page": "p.372 (PDF p.374)", "reportedWording": "Total water withdrawal | 1,653,042,712", "assurance": { "level": "not_stated" }, "note": "From the GRI 303-3 table in the GRI content index annex, outside the assured Sustainability Statement. Freshwater 1,287,786,347 m3; other water 365,256,365 m3. No prior year printed." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 83562343, "unit": "m3", "page": "p.328 (PDF p.330)", "reportedWording": "Total water consumption (m³) | 82,971,976 | 83,562,343", "note": "Withdrawal minus discharge." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 82971976, "unit": "m3", "page": "p.328 (PDF p.330)", "reportedWording": "Total water consumption (m³) | 82,971,976", "note": "Restated: the 2024 report gave about 100 million m3; methodology revised in 2025 (footnote a, PDF p.330)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 57152, "unit": "t", "status": "derived", "page": "p.373 (PDF p.375)", "assurance": { "level": "not_stated" }, "note": "Derived: total hazardous wastes (13,306 t) + total non-hazardous waste & by-products (43,846 t). No grand total is printed. The non-hazardous line includes 26,616 t of lime by-product from acetylene production. From the GRI 306 tables in the GRI content index annex (resource use judged non-material, outside the assured Sustainability Statement)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "p.373 (PDF p.375)", "note": "Recycling rates are printed only separately for hazardous waste (37%) and non-hazardous waste & by-products (75%); no combined rate is given." }
+  ],
+  "targets": [
+    { "id": "air-liquide-2035-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and 2 (market-based) CO2-equivalent emissions by 33% in 2035 compared with the restated 2020 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2035, "value": 33, "unit": "% reduction" }, "latest": { "year": 2025, "value": 13, "unit": "% reduction" }, "validation": "sbti_validated", "source": "al-urd-2025", "page": "p.317 (PDF p.319); SBTi PDF p.42 and PDF p.307; progress PDF p.322", "note": "Report states the 2035 objectives were validated by the SBTi as 'well below 2 °C' in 2022 (cross-sector approach); the SBTi submission used a 2021 baseline to integrate the Sasol ASU acquisition. 2025 Scope 1+2 = 34,189 ktCO2eq, -13.0% vs 2020 on a comparable perimeter." },
+    { "id": "air-liquide-2050-carbon-neutrality", "category": "emissions", "type": "net_zero", "description": "Ambition to achieve carbon neutrality by 2050 across the value chain (Scopes 1, 2 and 3), with residual emissions neutralised by high-quality carbon credits.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "not_stated", "source": "al-urd-2025", "page": "p.317 (PDF p.319)", "note": "No quantitative Scope 3 reduction target has been announced (PDF p.319)." },
+    { "id": "air-liquide-2025-water-plans", "category": "water", "type": "increase_to", "description": "100% of the 75 sites withdrawing more than 50,000 m3 per year in high or very high water-stress and arid areas to develop a water management plan between 2022 and 2025.", "target": { "year": 2025, "value": 100, "unit": "% of sites" }, "latest": { "year": 2025, "value": 100, "unit": "% of sites" }, "validation": "not_stated", "source": "al-urd-2025", "page": "p.325 (PDF p.327)", "note": "Report states the target was met in 2025." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Sustainability Statement prepared under ESRS (CSRD), certified with limited assurance by the statutory auditors.", "source": "al-urd-2025", "page": "PDF p.368" },
+    { "name": "GRI", "detail": "GRI content index with additional water and waste tables.", "source": "al-urd-2025", "page": "PDF pp.374-375" },
+    { "name": "TCFD", "detail": "Climate-related risks and opportunities assessed using the TCFD guidance.", "source": "al-urd-2025", "page": "PDF p.313" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The 25% renewable share is of 'power purchased', whose denominator includes steam used to drive some air separation units; no pure renewable-electricity share is printed.", "source": "al-urd-2025", "page": "PDF p.326" },
+    { "metric": "waste_total", "year": 2025, "kind": "ambiguous", "description": "No total waste is printed; the derived total sums hazardous waste and 'non-hazardous waste & by-products', which includes 26,616 t of lime by-product. The tables are in the GRI index annex, outside the assured Sustainability Statement, and the footnote says 2025 coverage was more comprehensive than before.", "source": "al-urd-2025", "page": "PDF p.375" },
+    { "metric": "water_withdrawal", "year": 2024, "kind": "missing", "description": "Only the 2025 water withdrawal is printed (GRI 303-3 table); no 2024 comparative.", "source": "al-urd-2025", "page": "PDF p.374" }
+  ],
+  "comparabilityNotes": ["Electricity consumed by units whose power is paid for by customers (5,012,202 MWh, about 7% of energy) is excluded from energy and Scope 2 and counted in Scope 3 category 13; peers may count it in Scope 2.", "Scope 1 and Scope 2 exclude biogenic CO2 (265 and 696 ktCO2eq), reported separately.", "Scope 3 covers only the categories Air Liquide judges significant (1, 2, 3, 4, 6, 7, 11, 13).", "2024 water consumption was restated after a 2025 methodology revision (about 100 million m3 previously reported).", "The headline 2020 Scope 1+2 baseline is restated for scope changes (39,289 kt restated vs 32,529 kt as reported, PDF p.66)."]
+}

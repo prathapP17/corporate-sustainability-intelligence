@@ -1,0 +1,113 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "hershey",
+    "name": "Hershey",
+    "legalName": "The Hershey Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "HSY" }
+    ],
+    "hq": {
+      "city": "Hershey",
+      "country": "United States",
+      "lat": 40.29,
+      "lon": -76.65
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The 2025 Responsible Business Report covers the year ended 31 December 2025."
+    },
+    "website": "https://www.thehersheycompany.com",
+    "sustainabilityPage": "https://www.thehersheycompany.com/en_us/sustainability.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2025 Responsible Business Report appendix data tables (PDF pp.61-65) and goals table (PDF p.11). EY limited assurance of Scope 1 and 2 (assurance statement PDF pp.1-2); Scope 3 verified by Quantis. SASB and GRI indexes checked for page pointers.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "hershey-rbr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "hershey-rbr-2025", "organisation": "The Hershey Company", "title": "2025 Responsible Business Report", "type": "sustainability_report", "url": "https://www.thehersheycompany.com/content/dam/hershey-corporate/documents/pdf/hershey-2025-responsible-business-report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF pages. Data tables in the Appendix, PDF pp.61-65; tables show 2025, 2024, 2023." },
+    { "id": "hershey-ea-2025", "organisation": "Ernst & Young LLP", "title": "Hershey 2025 Independent Accountants' Review Report (limited assurance statement)", "type": "other", "url": "https://www.thehersheycompany.com/content/dam/hershey-corporate/documents/pdf/hershey-2025-limited-assurance-statement.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Hosted on Hershey's website; covers Scope 1 and 2 emissions." },
+    { "id": "hershey-sasb-2025", "organisation": "The Hershey Company", "title": "2025 SASB Index", "type": "other", "url": "https://www.thehersheycompany.com/content/dam/hershey-corporate/documents/pdf/hershey-2025-sasb-report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Index pointing to Responsible Business Report pages." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "hershey-rbr-2025", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Scope 1 and 2 emissions; Scope 3 verified by Quantis (level not stated)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 190815, "unit": "tCO2e", "page": "PDF p.61", "reportedWording": "Direct (Scope 1) emissions | MTCO2e | 190,815 | 190,984", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Scope 1 and Scope 2 (market- and location-based) emissions, review under AICPA AT-C 105/210 (assurance statement PDF p.1-2; report PDF p.61)" } },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 190984, "unit": "tCO2e", "page": "PDF p.61" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 49210, "unit": "tCO2e", "page": "PDF p.61", "reportedWording": "Indirect (Scope 2): market-based emissions | MTCO2e | 49,210 | 53,000", "scope2Method": "market", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Scope 1 and Scope 2 (market- and location-based) emissions, review under AICPA AT-C 105/210 (assurance statement PDF p.1-2; report PDF p.61)" } },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 53000, "unit": "tCO2e", "page": "PDF p.61", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 223564, "unit": "tCO2e", "page": "PDF p.61", "reportedWording": "Indirect (Scope 2): location-based emissions | MTCO2e | 223,564 | 220,505", "scope2Method": "location", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Scope 1 and Scope 2 (market- and location-based) emissions, review under AICPA AT-C 105/210 (assurance statement PDF p.1-2; report PDF p.61)" } },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 220505, "unit": "tCO2e", "page": "PDF p.61", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 5581219, "unit": "tCO2e", "page": "PDF p.61", "reportedWording": "Total value chain (Scope 3) emissions | MTCO2e | 5,581,219 | 6,379,418", "assurance": { "level": "not_stated", "provider": "Quantis", "scope": "Scope 3 emissions 'independently verified by Quantis'; level not stated in the report (PDF p.61-62)" } },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 6379418, "unit": "tCO2e", "page": "PDF p.61", "note": "Prior-year figure as printed in the 2025 report." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4650715, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 1 — Purchased Goods and Services | MTCO2e | 4,650,715" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 68481, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 2 — Capital Goods | MTCO2e | 68,481" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 111930, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 3 — Fuel and Energy-Related Activities | MTCO2e | 111,930" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 291530, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 4 — Upstream Transportation and Distribution | MTCO2e | 291,530" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 23010, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 5 — Waste Generated in Operations | MTCO2e | 23,010" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 14195, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 6 — Business Travel | MTCO2e | 14,195" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 22910, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 7 — Employee Commuting | MTCO2e | 22,910" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 331693, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 9 — Downstream Transportation and Distribution | MTCO2e | 331,693" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 66757, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 3: Category 12 — End-of-Life Treatment of Sold Products | MTCO2e | 66,757" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.62", "note": "Table prints 'Not Applicable' for this category." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 5771154, "unit": "GJ", "page": "PDF p.63", "reportedWording": "Energy consumption within the organization | Gigajoules (GJ) | 5,771,154 | 5,709,534", "note": "Operationally controlled manufacturing plants (energy intensity footnote 6); includes fuels and electricity." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 5709534, "unit": "GJ", "page": "PDF p.63" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 52.7, "unit": "%", "page": "PDF p.63", "reportedWording": "Percent of total electricity consumption that is identifiable as renewable electricity | % | 52.7 % | 32.3 %", "note": "Renewable electricity purchased / total electricity. A further 32.4% is covered by zero-emission contractual instruments; the report gives 85.0% for the two combined (its goal metric). Only the 52.7% is recorded here." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 32.3, "unit": "%", "page": "PDF p.63" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 5187, "unit": "ML", "page": "PDF p.65", "reportedWording": "Total water use | Millions of liters | 5,187 | 4,679", "coverage": "Manufacturing sites and select non-manufacturing and office locations under operational control", "note": "Report labels the figure 'Total water use' (groundwater % + purchased water %); the SASB index (FB-PF-140a.1) points to this table for total water withdrawn. Mapped to withdrawal on that basis." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 4679, "unit": "ML", "page": "PDF p.65" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1113, "unit": "ML", "page": "PDF p.65", "reportedWording": "Total water consumption | Millions of liters | 1,113 | 1,067", "note": "Calculated by Hershey as water withdrawal less water discharge (p.65 note 4)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 1067, "unit": "ML", "page": "PDF p.65" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 98170, "unit": "t", "page": "PDF p.64", "reportedWording": "Total non-hazardous waste generated | Metric tons | 97,990 | 119,405", "status": "derived", "coverage": "Sites operationally controlled by Hershey", "note": "Derived: non-hazardous waste generated 97,990 + hazardous waste 180 (both PDF p.64). The report prints no combined total." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 119587, "unit": "t", "page": "PDF p.64", "status": "derived", "note": "Derived: 119,405 non-hazardous + 182 hazardous." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 73, "unit": "%", "page": "PDF p.64", "reportedWording": "Company-wide waste recycling and reuse rate | % | 73% | 69%", "note": "Recycling and reuse (recycled, composted, stock feed); waste-to-energy is counted as disposal in the report's table." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 69, "unit": "%", "page": "PDF p.64" },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "disclosed", "value": 80, "unit": "%", "page": "PDF p.11", "reportedWording": "Deforestation and Conversion-Free (DCF) prioritized agricultural supply chains 2030 80%", "note": "Progress status against the 2030 goal of deforestation-and-conversion-free prioritized agricultural supply chains, as of 31 Dec 2025; the report does not define it further in the goals table." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 26, "unit": "%", "page": "PDF p.64", "reportedWording": "Percentage of plastic packaging designed to be recyclable | % | 26 % | 34 %", "coverage": "Candy, mint and gum products only", "note": "Report's figure for plastic packaging designed to be recyclable (also goals table PDF p.11)." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2024, "state": "disclosed", "value": 34, "unit": "%", "page": "PDF p.64" },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.64", "note": "Packaging table gives total packaging sourced (143,868 t), recyclable and recycled/renewable shares, but no virgin plastic weight. Searched RBR pp.33, 64 and SASB index." }
+  ],
+  "targets": [
+    { "id": "hershey-scope12-2030", "category": "emissions", "type": "absolute", "description": "50% absolute reduction in Scope 1 and 2 GHG emissions against a 2018 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 43, "unit": "% progress" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11; p.31", "note": "Report calls it the 'Scope 1 and 2 SBTi target' (p.31) but does not state validation status. Based on Scope 1 and 2 (market-based)." },
+    { "id": "hershey-scope3-flag-2030", "category": "emissions", "type": "absolute", "description": "36.4% absolute reduction in Scope 3 FLAG emissions against a 2018 baseline.", "scopes": ["3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 36.4, "unit": "% reduction" }, "latest": { "year": 2025, "value": 43, "unit": "% progress" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11" },
+    { "id": "hershey-scope3-nonflag-2030", "category": "emissions", "type": "absolute", "description": "30% absolute reduction in Scope 3 Non-FLAG emissions against a 2018 baseline.", "scopes": ["3"], "baseline": { "year": 2018 }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 9, "unit": "% progress" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11" },
+    { "id": "hershey-renewable-electricity-2030", "category": "energy", "type": "increase_to", "description": "Procure 100% of electricity from renewable and zero-emission sources.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 85, "unit": "%" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11" },
+    { "id": "hershey-packaging-2030", "category": "materials", "type": "absolute", "description": "25 million pounds of packaging to be eliminated (cumulative 2021-2025: 18.7 million lbs).", "target": { "year": 2030, "value": 25, "unit": "million lbs eliminated" }, "latest": { "year": 2025, "value": 18.7, "unit": "million lbs" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11" },
+    { "id": "hershey-dcf-2030", "category": "nature", "type": "increase_to", "description": "Deforestation and conversion-free prioritized agricultural supply chains.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 80, "unit": "%" }, "validation": "not_stated", "source": "hershey-rbr-2025", "page": "PDF p.11", "note": "Goals table lists the status as 80%; the 100% target value is taken from the text 'working toward 100% deforestation-free supply chains by 2030' (cited page of the strategy text not separately verified)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "hershey-rbr-2025", "page": "PDF p.75" },
+    { "name": "SASB", "source": "hershey-rbr-2025", "page": "PDF p.75" },
+    { "name": "TCFD", "source": "hershey-rbr-2025", "page": "PDF p.75" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2025, "kind": "other", "description": "No combined total waste is printed; the table gives non-hazardous waste generated (97,990 t) and hazardous waste (180 t) separately. The total here is their sum (derived). Data covers operationally controlled sites.", "source": "hershey-rbr-2025", "page": "PDF p.64" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "other", "description": "The report labels the figure 'Total water use' rather than 'withdrawal'; it is mapped to withdrawal via the SASB index.", "source": "hershey-rbr-2025", "page": "PDF p.65" },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "kind": "missing", "description": "Virgin plastic weight is not reported.", "source": "hershey-rbr-2025", "page": "PDF p.64" },
+    { "kind": "other", "description": "GHG inventory excludes the LesserEvil brand (acquired 2025), to be added in 2026.", "source": "hershey-rbr-2025", "page": "PDF p.61" }
+  ],
+  "comparabilityNotes": ["Scope 1/2/3 follow the operational control approach; the inventory excludes LesserEvil (2025 acquisition) and includes Sour Strips from 2025.", "Renewable electricity share is 52.7% renewable electricity; Hershey's goal metric (85.0%) also counts zero-emission contractual instruments.", "Energy, water and waste cover operationally controlled manufacturing sites (water also select offices); waste excludes waste-to-energy from recycling and reuse rate.", "Packaging data covers candy, mint and gum products only."]
+}

@@ -1,0 +1,100 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "colgate-palmolive",
+    "name": "Colgate-Palmolive",
+    "legalName": "Colgate-Palmolive Company",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CL" }
+    ],
+    "hq": {
+      "city": "New York",
+      "country": "United States",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Environmental data cover 1 January to 31 December 2025 (GRI statement of use, PDF p.67)."
+    },
+    "website": "https://www.colgatepalmolive.com",
+    "sustainabilityPage": "https://www.colgatepalmolive.com/en-us/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the KPI tables of the 2025 Sustainability & Social Impact Report (PDF pp.55-58, issued 30 June 2026). Assurance scope from Apex's 2025 environmental data assurance statement (PDF p.1). Scope 1/2 and Scope 3 verification statements were listed on the company site but not downloaded.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "colgate-ssi-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "colgate-ssi-2025", "organisation": "Colgate-Palmolive Company", "title": "2025 Sustainability & Social Impact Report", "type": "sustainability_report", "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/cp-2025-ssi-report.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF pages equal printed pages. KPI tables on PDF pp.55-58 have two-column layouts; row labels and numbers can fall on separate lines in the extracted text. Downloaded via WebFetch because curl got HTTP 403." },
+    { "id": "colgate-env-assurance-2025", "organisation": "Apex Companies, LLC", "title": "Independent Limited Assurance Statement (environmental data, 2025)", "type": "assurance_statement", "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-palmolive-environmental-data-assurance-statement-2025.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for assurance scope and the financial-control boundary." },
+    { "id": "colgate-climate-plan-2026", "organisation": "Colgate-Palmolive Company", "title": "Climate Strategy & Transition Plan (2026 update)", "type": "sustainability_report", "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/climate-strategy-transition-plan.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Downloaded for reference; no values taken from it." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "colgate-ssi-2025", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Energy, water and solid waste/wastewater from manufacturing operations; GHG and NOx verified by separate statements not obtained" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 199, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "250 | 248 | 249 | 232 | 206 | 199", "note": "Scope 1 including fugitives; row label 'Scope 1 (Including Fugitives) - Thousand MT CO2e' is printed on separate lines from the numbers in the extracted text. 2025 value cross-checked: (199+101) is 43.9% below (250+286) 2020, as the report states (p.13)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 206, "unit": "ktCO2e", "page": "PDF p.56" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 101, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "286 | 300 | 266 | 233 | 121 | 101", "scope2Method": "market" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 121, "unit": "ktCO2e", "page": "PDF p.56", "scope2Method": "market" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 410, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "408 | 401 | 408 | 437 | 384 | 410", "scope2Method": "location" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 384, "unit": "ktCO2e", "page": "PDF p.56", "scope2Method": "location" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 39846, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Scope 3 Emissions - Thousand MT CO e | 46,900 | 41,908 | 42,292 | 42,353 | 40,670 | 39,846", "note": "Printed total; the 2025 categories listed sum to 39,847 (rounding)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 40670, "unit": "ktCO2e", "page": "PDF p.56", "note": "2021-2024 recalculated in 2025 (acquisitions, data quality, methodology)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 7120, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Services - Thousand MT CO e | 8,226 | 7,838 | 7,320 | 7,468 | 7,457 | 7,120" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 130, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 2 - Capital Goods | 126 | 154 | 160 | 171 | 129 | 130" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 93, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "132 | 151 | 142 | 129 | 92 | 93" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 1782, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "and Distribution - Thousand MT CO e | 1,381 | 1,315 | 1,218 | 1,114 | 1,439 | 1,782" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 19, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "44 | 58 | 36 | 23 | 23 | 19" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 40, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 6 - Business Travel | 9 | 4 | 27 | 32 | 62 | 40" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 46, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 7 - Employee Commuting | 85 | 81 | 48 | 45 | 49 | 46" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 8 - Upstream Leased Assets | 0 | 0 | 0 | 0 | 0 | 0" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1043, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 9 - Downstream Transportation | 674 | 712 | 746 | 791 | 818 | 1,043" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 28435, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 11 - Use of Sold Products | 35,158 | 30,597 | 31,499 | 31,467 | 29,412 | 28,435" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1128, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "1,052 | 982 | 1,085 | 1,104 | 1,177 | 1,128" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 11, "unit": "ktCO2e", "page": "PDF p.56", "reportedWording": "Category 15 - Investments | 13 | 18 | 12 | 11 | 11 | 11" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1878, "unit": "GWh", "page": "PDF p.57", "reportedWording": "1,819 | 1,895 | 1,816 | 1,941 | 2,025 | 1,878", "consolidation": "financial_control", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Energy, water and solid waste/wastewater from manufacturing operations (limited assurance statement, 19 May 2026, ISAE 3000)" }, "note": "Printed in thousand MWh (= GWh). Row label 'Total Energy Consumption - Thousand MWh' is on separate lines from the numbers. Manufacturing operations per the assurance statement." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 2025, "unit": "GWh", "page": "PDF p.57" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 84, "unit": "%", "page": "PDF p.57", "reportedWording": "Renewable Electricity Consumption (%) | 35% | 32% | 52% | 60% | 75% | 84%", "note": "Report footnote: includes on-site solar, utility green power, PPAs, VPPAs and unbundled RECs (p.10)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 75, "unit": "%", "page": "PDF p.57" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 8.51, "unit": "million m3", "page": "PDF p.57", "reportedWording": "8.80 | 8.80 | 8.71 | 8.38 | 8.70 | 8.51", "consolidation": "financial_control", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Energy, water and solid waste/wastewater from manufacturing operations (limited assurance statement, 19 May 2026, ISAE 3000)" }, "coverage": "Owned manufacturing sites (incl. JVs >50% ownership); excludes co-manufactured products", "note": "Reported as 'Total Incoming Water' (municipal, ground, rain and other incoming water), used as withdrawal." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 8.7, "unit": "million m3", "page": "PDF p.57" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 4.29, "unit": "million m3", "page": "PDF p.57", "reportedWording": "Total Water Consumed - m³ | — | — | 4.76 | 4.37 | 4.19 | 4.29", "consolidation": "financial_control", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Energy, water and solid waste/wastewater from manufacturing operations (limited assurance statement, 19 May 2026, ISAE 3000)" }, "coverage": "Owned manufacturing sites; excludes co-manufactured products", "note": "Table header gives 'Million Cubic Meters (m³)' for the water block." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 4.19, "unit": "million m3", "page": "PDF p.57" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 219520, "unit": "t", "page": "PDF p.58", "reportedWording": "— | — | 179,193 | 179,531 | 211,770 | 219,520", "consolidation": "financial_control", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Energy, water and solid waste/wastewater from manufacturing operations (limited assurance statement, 19 May 2026, ISAE 3000)" }, "note": "'Total Weight of Waste Generated - Metric Tons'; label and numbers on separate lines in extracted text." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 211770, "unit": "t", "page": "PDF p.58" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 90.8, "unit": "%", "page": "PDF p.58", "reportedWording": "— | — | 161,990 | 154,271 | 190,692 | 199,310", "status": "derived", "note": "Derived: waste diverted from disposal 199,310 t / total generated 219,520 t = 90.8%. Report's separate 'Recycled Solid Waste' figure is 32%." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "disclosed", "value": 92, "unit": "%", "page": "PDF p.55", "reportedWording": "Plastic Packaging Designed for Recycling | 69% | 72% | 77% | 81% | 84% | 92%", "note": "Plastic packaging only. Total packaging recyclable, reusable or compostable is 96% (same page)." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.55", "note": "Only the % change vs 2019 (-32%) and total plastic packaging weight (242,678 tons) are printed; virgin plastic tonnage is not." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF p.58", "note": "Certification and traceability percentages for palm oil, soy and timber are printed (pp.58), but no deforestation-free share of volumes." }
+  ],
+  "targets": [
+    { "id": "colgate-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions in operations by 42% by 2030 against a 2020 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 43.9, "unit": "% reduction" }, "validation": "not_stated", "source": "colgate-ssi-2025", "page": "PDF p.13", "note": "Report calls it an SBTi-approved target (p.44) but does not say which target of the pair; stored as not_stated." },
+    { "id": "colgate-net-zero-2040", "category": "emissions", "type": "net_zero", "description": "Reach net zero carbon emissions across the value chain by 2040.", "target": { "year": 2040 }, "validation": "not_stated", "source": "colgate-ssi-2025", "page": "PDF p.13" },
+    { "id": "colgate-re100-2030", "category": "energy", "type": "absolute", "description": "Achieve 100% renewable electricity for global operations by 2030.", "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 84, "unit": "%" }, "validation": "not_stated", "source": "colgate-ssi-2025", "page": "PDF p.44" },
+    { "id": "colgate-virgin-plastic-2030", "category": "materials", "type": "absolute", "description": "Reduce virgin plastic by 33% vs. 2019 baseline.", "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 33, "unit": "% reduction" }, "latest": { "year": 2025, "value": 32, "unit": "% reduction" }, "validation": "not_stated", "source": "colgate-ssi-2025", "page": "PDF p.13" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "colgate-ssi-2025", "page": "PDF p.67" },
+    { "name": "TCFD", "source": "colgate-ssi-2025", "page": "PDF p.43" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope1", "kind": "other", "description": "GHG consolidation approach and the Scope 1/2 and Scope 3 verification statements were not obtained, so GHG boundary and assurance are recorded as not stated. The data assurance statement (energy, water, waste) names a financial-control boundary.", "source": "colgate-ssi-2025", "page": "PDF p.1 of assurance statement" },
+    { "metric": "fb_deforestation_free_share", "kind": "other", "description": "No deforestation-free share of volumes; only certification and traceability percentages.", "source": "colgate-ssi-2025", "page": "PDF p.58" }
+  ],
+  "comparabilityNotes": ["Scope 3 and 2021-2024 values were recalculated in 2025 for acquisitions and methodology; 2024 figures here use the restated numbers.", "Scope 3 is dominated by category 11 (use of sold products, 28.4 Mt of 39.8 Mt), which includes consumer water heating.", "Renewable electricity share (84%) includes unbundled RECs; energy, water and waste cover owned manufacturing sites on a financial-control basis."]
+}

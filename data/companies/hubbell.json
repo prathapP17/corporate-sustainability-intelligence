@@ -1,0 +1,100 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "hubbell",
+    "name": "Hubbell",
+    "legalName": "Hubbell Incorporated",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "HUBB" }
+    ],
+    "hq": {
+      "city": "Shelton",
+      "country": "United States",
+      "lat": 41.32,
+      "lon": -73.09
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Electrical Components & Equipment (utility and electrical solutions)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Fiscal and reporting year is the calendar year. The '2026 Sustainability Report' (published March 2026) covers calendar year 2025 (1 January - 31 December 2025) (GRI 2-3, PDF p.88). Metrics here are labelled 2025."
+    },
+    "website": "https://www.hubbell.com",
+    "sustainabilityPage": "https://sustainability.hubbell.com/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values read from the Hubbell 2026 Sustainability Report (covers calendar 2025): energy and GHG inventory (PDF p.36, repeated in the GRI index PDF p.96), water withdrawal (PDF p.39), waste and recycling (PDF p.42, repeated PDF p.98), GRI index (PDF pp.88-98), SASB index (PDF pp.111-114), TCFD index (PDF pp.115-118), Basis of Reporting (PDF pp.119-123) and the ERM CVS limited assurance statement (PDF p.124, also published separately). Downloaded from the Hubbell Sustainability Reporting Center (sustainability.hubbell.com/reporting-center.html). HQ and NYSE ticker from GRI 2-1 (PDF p.88). The company's CDP Climate Change disclosures on the same page were not downloaded or used.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "hubbell-sr-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "hubbell-sr-2026", "organisation": "Hubbell Incorporated", "title": "Hubbell 2026 Sustainability Report (calendar year 2025)", "type": "sustainability_report", "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2026-Sustainability-Report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page (offset 0). Energy printed in kWh, water in kilogallons (kgal), waste in US tons, GHG in tCO2e. Historical energy, emissions, water and waste data were restated in this report for completeness (PDF pp.88, 119-123)." },
+    { "id": "hubbell-assurance-2026", "organisation": "ERM Certification & Verification Services Incorporated", "title": "Independent Limited Assurance Report on Hubbell's 2026 Sustainability Report (2025 data)", "type": "assurance_statement", "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell_2026_Limited_Assurance_Report.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Same statement is reproduced in the report at PDF p.124." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "hubbell-sr-2026", "assurance": { "level": "limited", "provider": "ERM Certification & Verification Services Incorporated (ERM CVS)", "scope": "ISAE 3000 (Revised) limited assurance of 2025 total Scope 1, total Scope 2 (location-based) and total withdrawn water only (PDF p.124)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 43353, "unit": "tCO2e", "page": "PDF p.36", "reportedWording": "Total Scope 1 | 49,837 | 51,212 | 47,793 | 43,353", "assurance": { "level": "limited", "provider": "ERM CVS", "scope": "Total Scope 1, 2025 (ISAE 3000 Revised; PDF p.124)" }, "note": "2025 column (columns 2022-2025). Natural gas 32,373, stationary fuels 5,615, transport fuels 5,061, refrigerants 304 tCO2e. Excludes the DMC acquisition (Oct 2025) and immaterial sources such as acetylene and purchased CO2 (PDF p.119)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 47793, "unit": "tCO2e", "page": "PDF p.36", "reportedWording": "Total Scope 1 | 49,837 | 51,212 | 47,793 | 43,353", "note": "Restated in this report (PDF p.119); footnote 3 says 2023-2025 totals received limited assurance (2024 in the prior year's assurance report)." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 51212, "unit": "tCO2e", "page": "PDF p.36", "reportedWording": "Total Scope 1 | 49,837 | 51,212 | 47,793 | 43,353", "note": "Restated in this report (PDF p.119)." },
+    { "metric": "ghg_scope1", "year": 2022, "state": "disclosed", "value": 49837, "unit": "tCO2e", "page": "PDF p.36", "reportedWording": "Total Scope 1 | 49,837 | 51,212 | 47,793 | 43,353", "note": "Baseline year of the 2030 goals; restated in this report." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 85420, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.36", "reportedWording": "Total Scope 2 (Location-based Method) | 94,992 | 94,295 | 93,041 | 85,420", "assurance": { "level": "limited", "provider": "ERM CVS", "scope": "Total Scope 2 (location-based), 2025 (ISAE 3000 Revised; PDF p.124)" } },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 93041, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.36", "reportedWording": "Total Scope 2 (Location-based Method) | 94,992 | 94,295 | 93,041 | 85,420", "note": "Restated in this report (PDF p.119)." },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 94295, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.36", "reportedWording": "Total Scope 2 (Location-based Method) | 94,992 | 94,295 | 93,041 | 85,420", "note": "Restated in this report (PDF p.119)." },
+    { "metric": "ghg_scope2_location", "year": 2022, "state": "disclosed", "value": 94992, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.36", "reportedWording": "Total Scope 2 (Location-based Method) | 94,992 | 94,295 | 93,041 | 85,420", "note": "Baseline year; restated in this report." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "scope2Method": "market", "page": "PDF pp.36, 96, 119-120", "note": "Only location-based Scope 2 is reported in the inventory (PDF p.36, p.96) and Basis of Reporting (PDF pp.119-120); no market-based figure in the report." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_disclosed", "page": "PDF p.118", "note": "TCFD index states Hubbell began measuring Scope 3 emissions for the first time in 2025, 'with disclosure of our Scope 3 emissions expected within the next year'. No Scope 3 figures or categories in the report." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 463734744, "unit": "kWh", "page": "PDF p.36", "reportedWording": "Total Energy Consumption | 487,179,819 | 494,819,375 | 484,515,715 | 463,734,744" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 484515715, "unit": "kWh", "page": "PDF p.36", "reportedWording": "Total Energy Consumption | 487,179,819 | 494,819,375 | 484,515,715 | 463,734,744" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 494819375, "unit": "kWh", "page": "PDF p.36", "reportedWording": "Total Energy Consumption | 487,179,819 | 494,819,375 | 484,515,715 | 463,734,744" },
+    { "metric": "energy_total", "year": 2022, "state": "disclosed", "value": 487179819, "unit": "kWh", "page": "PDF p.36", "reportedWording": "Total Energy Consumption | 487,179,819 | 494,819,375 | 484,515,715 | 463,734,744" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "status": "derived", "value": 0.7, "unit": "%", "page": "PDF p.36", "reportedWording": "Renewable (Generated On-site) | – | – | – | 1,688,918", "note": "Derived: on-site solar renewable electricity 1,688,918 kWh / (purchased Electricity 238,444,669 + on-site renewable 1,688,918 kWh) = 0.70%. The renewable line is separate from the Electricity line (the energy lines sum to the printed total 463,734,744 kWh). Counts only on-site solar; no renewable content of purchased electricity is reported. SASB RT-EE-130a.1 percentages are stated as 'unavailable/incomplete' (PDF p.111)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 131957, "unit": "thousand gallons", "page": "PDF p.39", "reportedWording": "Total Withdrawn Water | 123,509 | 135,833 | 138,944 | 131,957", "note": "Printed in kilogallons (thousand US gallons); limited assurance by ERM CVS for 2025 (PDF p.97)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 138944, "unit": "thousand gallons", "page": "PDF p.39", "reportedWording": "Total Withdrawn Water | 123,509 | 135,833 | 138,944 | 131,957", "note": "Printed in kilogallons (thousand US gallons); limited assurance by ERM CVS for 2025 (PDF p.97)." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 135833, "unit": "thousand gallons", "page": "PDF p.39", "reportedWording": "Total Withdrawn Water | 123,509 | 135,833 | 138,944 | 131,957", "note": "Printed in kilogallons (thousand US gallons); limited assurance by ERM CVS for 2025 (PDF p.97)." },
+    { "metric": "water_withdrawal", "year": 2022, "state": "disclosed", "value": 123509, "unit": "thousand gallons", "page": "PDF p.39", "reportedWording": "Total Withdrawn Water | 123,509 | 135,833 | 138,944 | 131,957", "note": "Printed in kilogallons (thousand US gallons); limited assurance by ERM CVS for 2025 (PDF p.97)." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.38-39, 97, 121", "note": "Only water withdrawal is reported; no consumption or discharge figure in the water section, GRI 303 index or Basis of Reporting." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "status": "derived", "value": 59611, "unit": "short tons", "page": "PDF p.42", "note": "Derived: waste directed to disposal 29,979 + waste diverted from disposal (recycling) 29,632 US tons. The disposal table's subtotal row is labelled 'Total Waste Generation' (29,979) but covers only waste directed to disposal; the printed 'Waste Diversion Rate' of 50% (29,632 / 59,611 = 49.7%) implies the combined total. See data gaps." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "status": "derived", "value": 57789, "unit": "short tons", "page": "PDF p.42", "note": "Derived: disposal 27,947 + recycling 29,842 US tons (restated figures). Printed diversion rate 52%." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 50, "unit": "%", "page": "PDF p.42", "reportedWording": "Waste Diversion Rate | 66% | 74% | 52% | 50%", "note": "Recycling (waste diverted from disposal) as share of disposal plus recycling. 'Waste - Energy Recovery' is counted as disposal (reclassified in this report, PDF p.88)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 52, "unit": "%", "page": "PDF p.42", "reportedWording": "Waste Diversion Rate | 66% | 74% | 52% | 50%", "note": "Restated in this report." },
+    { "metric": "waste_diversion_rate", "year": 2023, "state": "disclosed", "value": 74, "unit": "%", "page": "PDF p.42", "reportedWording": "Waste Diversion Rate | 66% | 74% | 52% | 50%", "note": "Restated in this report." },
+    { "metric": "waste_diversion_rate", "year": 2022, "state": "disclosed", "value": 66, "unit": "%", "page": "PDF p.42", "reportedWording": "Waste Diversion Rate | 66% | 74% | 52% | 50%", "note": "Restated in this report." }
+  ],
+  "targets": [
+    { "id": "hubbell-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 30% by 2030 compared with a 2022 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2022, "value": 144829, "unit": "tCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 11, "unit": "% reduction" }, "validation": "not_stated", "source": "hubbell-sr-2026", "page": "PDF pp.14, 35-36", "note": "Report says the goal was 'developed using science-based methodologies' but does not mention SBTi validation. Baseline is the restated 2022 Scope 1 & 2 total (location-based) of 144,829 tCO2e (PDF p.36); 11% reduction achieved in 2025 (PDF p.35)." },
+    { "id": "hubbell-2030-water", "category": "water", "type": "absolute", "description": "Reduce water usage by 25% by 2030 compared with a 2022 baseline.", "baseline": { "year": 2022 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "validation": "not_stated", "source": "hubbell-sr-2026", "page": "PDF pp.14, 38", "note": "Withdrawal was 123,509 kgal in 2022 and 131,957 kgal in 2025 (PDF p.39), i.e. above the baseline." },
+    { "id": "hubbell-2030-hazwaste", "category": "waste", "type": "absolute", "description": "Reduce hazardous waste by 30% by 2030 compared with a 2022 baseline.", "baseline": { "year": 2022 }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "validation": "not_stated", "source": "hubbell-sr-2026", "page": "PDF pp.14, 41", "note": "Hazardous waste directed to disposal was 1,563 US tons in 2022 and 3,714 in 2025 (PDF p.42); the report does not state progress as a percentage." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported in accordance with the GRI Standards for 1 January - 31 December 2025.", "source": "hubbell-sr-2026", "page": "PDF p.88" },
+    { "name": "SASB", "detail": "SASB Electrical & Electronic Equipment index.", "source": "hubbell-sr-2026", "page": "PDF pp.111-114" },
+    { "name": "TCFD", "detail": "TCFD content index; report 'considered' the TCFD recommendations.", "source": "hubbell-sr-2026", "page": "PDF pp.115-118" },
+    { "name": "CDP", "detail": "Annual CDP Climate Change disclosure.", "source": "hubbell-sr-2026", "page": "PDF p.33" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change", "detail": "B for the 2025 submission (second consecutive year).", "source": "hubbell-sr-2026", "page": "PDF p.33" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2025, "kind": "ambiguous", "description": "The row labelled 'Total Waste Generation' (29,979 US tons in 2025) sits in the 'Waste directed to disposal' table and excludes recycled waste (29,632 US tons). waste_total is recorded as the derived sum 59,611; a reviewer should confirm this reading over the printed label.", "source": "hubbell-sr-2026", "page": "PDF p.42" },
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "missing", "description": "No market-based Scope 2 figure is reported; the Scope 1 & 2 total and goal progress are location-based.", "source": "hubbell-sr-2026", "page": "PDF pp.36, 119-120" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "Scope 3 measured for the first time in 2025 but not disclosed; disclosure expected within the next year.", "source": "hubbell-sr-2026", "page": "PDF p.118" },
+    { "kind": "boundary_mismatch", "description": "The 2025 inventory excludes DMC Power (acquired October 2025) and consolidated joint ventures without operational control; Ventev had no facilities. Nicor (July 2025) is included.", "source": "hubbell-sr-2026", "page": "PDF pp.119, 122" }
+  ],
+  "comparabilityNotes": ["Scope 2 is location-based only; the Scope 1+2 goal and its 11% progress are measured on a location-based basis.", "Energy, emissions, water and waste history for 2022-2024 was restated in the 2026 report for completeness, so it differs from earlier Hubbell reports.", "Renewable electricity share counts only on-site solar (first generated in 2025); no renewable electricity purchases are reported.", "Waste is reported in US (short) tons; 'Waste - Energy Recovery' is classed as disposal, not diversion.", "Total energy (kWh) and water withdrawal (kgal) are disclosed but not recorded as values because their printed units have no accepted label in the metric dictionary."]
+}

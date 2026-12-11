@@ -1,0 +1,94 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "kimberly-clark",
+    "name": "Kimberly-Clark",
+    "legalName": "Kimberly-Clark Corporation",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "KMB" }
+    ],
+    "hq": {
+      "city": "Irving",
+      "country": "United States",
+      "lat": 32.81,
+      "lon": -96.95
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Household Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The report covers fiscal year 2025 (January 1 - December 31, 2025)."
+    },
+    "website": "https://www.kimberly-clark.com",
+    "sustainabilityPage": "https://www.kimberly-clark.com/en-us/sustainability/key-downloads"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2025 Sustainability Report Appendix (SASB index PDF p.5, GRI data tables PDF pp.36-47) and the 2025 Sustainability Report (PDF p.19 for the renewable electricity share). Prior-year columns in the tables are the 2015 baseline, not 2024, so only 2025 is recorded.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "kc-appendix-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte & Touche LLP",
+      "scope": "Energy consumption, fiber, GHG emissions, water and effluents, waste, and health and safety (Appendix F, PDF p.54)"
+    }
+  },
+  "sources": [
+    { "id": "kc-appendix-2025", "organisation": "Kimberly-Clark Corporation", "title": "2025 Sustainability Report Appendix (SASB, TCFD/TNFD, GRI indexes and data tables)", "type": "esg_data_book", "url": "https://www.kimberly-clark.com/-/media/feature/kcc/corporate/pdf/key-download-pdf/2025-Sustainability-Appendices_Final_06222026.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Citations use PDF page numbers. Data tables list 2015 baseline and 2025 columns. GHG figures are in thousands of metric tons CO2e; energy in trillion joules; water in megaliters." },
+    { "id": "kc-report-2025", "organisation": "Kimberly-Clark Corporation", "title": "2025 Sustainability Report", "type": "sustainability_report", "url": "https://www.kimberly-clark.com/-/media/feature/kcc/corporate/pdf/key-download-pdf/KMB-2025-Sustainability-Report_Final.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Narrative report; used for the renewable electricity share and target progress. Citations use PDF page numbers." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "kc-appendix-2025", "assurance": { "level": "limited", "provider": "Deloitte & Touche LLP", "scope": "Energy, fiber, GHG, water and effluents, waste, health and safety (limited assurance)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 1660, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Direct (Scope 1) GHG Emissions 2,230 1,660", "note": "Reported in thousands of MTCO2e. Columns are 2015 baseline and 2025." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1039, "unit": "ktCO2e", "scope2Method": "market", "page": "PDF p.39", "reportedWording": "Indirect (Scope 2) GHG Emissions - market-based 2,742 1,039" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1508, "unit": "ktCO2e", "scope2Method": "location", "page": "PDF p.39", "reportedWording": "Indirect (Scope 2) GHG Emissions - Location Based 2,698 1,508" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 10345, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Total GHG Emissions: Scope 3 (Thousands MTCO e) 13,200 10,345", "note": "GRI data table. The Metrics & Targets summary on PDF p.13 prints 10,366 (and 257 for category 5 versus 236 in the table); see data gaps." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 6189, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 1 - Purchased Goods & Services 7,162 6,189" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 217, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 2 - Capital Goods 649 217" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 1113, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 3 - Fuel & Energy Related Activities 1,265 1,113" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 697, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 4 - Upstream Transport and Distribution 1,283 697" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 236, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 5 - Waste Generated in Operations 269 236" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 29, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 6 - Business Travel 83 29" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 9, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 7 - Employee Commuting 21 9" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1580, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 12 - End of Life Treatment of Sold Products 2,080 1,580" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 275, "unit": "ktCO2e", "page": "PDF p.39", "reportedWording": "Category 15 - Investments 388 275" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 47568, "unit": "TJ", "page": "PDF p.36", "reportedWording": "Total Energy Consumption | 60,502 47,568", "note": "Reported in trillion joules; columns are 2015 baseline and 2025." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 46, "unit": "%", "source": "kc-report-2025", "page": "PDF p.19", "reportedWording": "renewable electricity, representing 46%", "note": "Report states the 46% is of purchased electricity: 1,640,070 MWh of renewable electricity sourced." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 85162, "unit": "ML", "page": "PDF p.37", "reportedWording": "Total Water Withdrawal 85,162", "note": "All sites (surface 37,159; groundwater 15,411; third party 32,592). A footnote says an additional 20,423 ML was withdrawn for other water uses. SASB index (PDF p.5) prints 85,161,565 m3." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 7837, "unit": "ML", "page": "PDF p.37", "reportedWording": "Total Water Consumption 7,837 2,820", "note": "All areas 7,837 ML; areas with water stress 2,820 ML." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 809860, "unit": "t", "page": "PDF p.46", "reportedWording": "Total 809,860 742,101 67,759", "note": "Metric tons; excludes effluents. Columns: generated, diverted from disposal, directed to disposal." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 91.6, "unit": "%", "status": "derived", "page": "PDF p.46", "note": "Derived: total diverted from disposal 742,101 t divided by total generated 809,860 t = 91.6%. Diversion includes waste-to-energy and other recovery operations (PDF p.46 note 2)." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "SASB CG-HP-410a.1(3): the company says a quantification of % recyclable packaging is unavailable. 17.6% global recycled plastic packaging is reported, a different measure." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.5", "note": "Appendix SASB index gives total plastic packaging (98,009 MT) and recycled share, not virgin plastic weight; searched appendix and sustainability report." }
+  ],
+  "targets": [
+    { "id": "kc-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions by 50% by 2030 from a 2015 base year.", "scopes": ["1", "2"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kc-appendix-2025", "page": "PDF p.39", "note": "Appendix states SBTi officially approved the goals in 2020 (market-based Scope 1 and 2)." },
+    { "id": "kc-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 emissions from Purchased Goods and Services (cat. 1) and End of Life Treatment of Sold Products (cat. 12) by 20% by 2030 from a 2015 base year.", "scopes": ["3"], "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 20, "unit": "% reduction" }, "validation": "sbti_validated", "source": "kc-appendix-2025", "page": "PDF p.39" },
+    { "id": "kc-water-2030", "category": "water", "type": "absolute", "description": "Reduce the water used in manufacturing sites in water-stressed areas by 50% by 2030 from a 2015 base year.", "baseline": { "year": 2015 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "validation": "not_stated", "source": "kc-appendix-2025", "page": "PDF p.13" },
+    { "id": "kc-plastics-2030", "category": "materials", "type": "absolute", "description": "Reduce plastics footprint by 50% by 2030 from a 2019 base year.", "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "validation": "not_stated", "source": "kc-appendix-2025", "page": "PDF p.13" }
+  ],
+  "frameworks": [
+    { "name": "SASB", "source": "kc-appendix-2025", "page": "PDF p.2" },
+    { "name": "TCFD", "source": "kc-appendix-2025", "page": "PDF p.2" },
+    { "name": "GRI", "source": "kc-appendix-2025", "page": "PDF p.2" },
+    { "name": "TNFD", "source": "kc-appendix-2025", "page": "PDF p.3" }
+  ],
+  "dataGaps": [
+    { "kind": "ambiguous", "description": "Scope 3 total is 10,345 in the GRI data table (PDF p.39, categories sum to it) but 10,366 in the Metrics & Targets summary (PDF p.13, with category 5 at 257 versus 236). The GRI data table value is recorded.", "source": "kc-appendix-2025", "page": "PDF p.13 and p.39" },
+    { "kind": "ambiguous", "description": "Data tables show only the 2015 baseline and 2025 columns, so no 2024 prior-year values are recorded.", "source": "kc-appendix-2025", "page": "PDF pp.36-39" },
+    { "kind": "ambiguous", "description": "Scope 3 categories 8, 9, 10, 11, 13 and 14 are not listed in the data table.", "source": "kc-appendix-2025", "page": "PDF p.39" }
+  ],
+  "comparabilityNotes": ["Scope 1 and 2 cover owned and leased facilities under operational control; company vehicles, forklifts and refrigerant leaks are excluded as immaterial (PDF p.40).", "Renewable electricity share (46%) is stated by the report as a share of purchased electricity and includes virtual PPAs whose RECs are not matched to physical grid purchases (PDF p.40).", "Waste diversion counts waste-to-energy and other recovery operations as diverted; sludge is 516,185 t of the 809,860 t generated."]
+}

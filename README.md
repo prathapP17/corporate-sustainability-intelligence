@@ -3,6 +3,16 @@
 Benchmarks the sustainability disclosures of large operating companies. See
 [NEXT_PROJECT_BRIEF.md](NEXT_PROJECT_BRIEF.md) for the rules and phases.
 
+## Dataset (December 2026)
+
+117 curated company files in `data/companies/`: 106 `detailed` (all eight core metrics researched for the latest
+reported year from a primary document), 1 `partial` and 10 `profile_only` (the company's report could not be saved;
+the blocked URLs are recorded as `blocked_source` data gaps). Every disclosed value cites a source and a page, and
+`npx tsx scripts/research-check.ts --all` confirms each reported number and its quoted wording on the cited page of the
+local copy of the report. How a company is researched: [docs/RESEARCH-PROTOCOL.md](docs/RESEARCH-PROTOCOL.md). A random
+sample for human verification: [docs/SPOT-CHECK-2026-12-11.md](docs/SPOT-CHECK-2026-12-11.md). Downloaded reports live in
+`data/external/reports/` (git-ignored, never committed).
+
 ## Phase 1 (scaffold)
 
 - `data/companies/<id>.json`: curated company files (zod-validated, every value cites a source and page)
@@ -150,6 +160,10 @@ npm run eval          # extraction evaluation against the curated values (npm ru
 npm run perf          # performance budgets (needs a build and Chrome)
 npm run restore:drill # verify the newest backup snapshot restores cleanly
 npm run extract-text -- <file.pdf>   # page-marked text for manual research
+npx tsx scripts/research-check.ts <id>|--all   # validate a company file and confirm every value on its cited page
+npx tsx scripts/format-companies.ts <id>|--all  # canonical one-record-per-line layout
+npx tsx scripts/peer-coverage.ts      # which industries/metrics have a peer median (NODE_OPTIONS=--conditions=react-server)
+npx tsx scripts/spot-check-sample.ts 30 <seed>  # random values for a person to verify by eye
 ```
 
 Tests always use a temporary data directory, never `data/benchmark.db`.

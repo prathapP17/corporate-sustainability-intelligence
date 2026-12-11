@@ -1,0 +1,108 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "sandvik",
+    "name": "Sandvik",
+    "legalName": "Sandvik AB (publ)",
+    "listings": [
+      { "exchange": "Nasdaq Stockholm", "ticker": "SAND" }
+    ],
+    "hq": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.33,
+      "lon": 18.07
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Industrial Machinery (mining and rock solutions, metal-cutting tools)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Financial year = calendar year; the auditor's report covers 'the financial year 2025' (PDF p.62). Energy, fuel and waste data are collected January to November with December estimated from the prior year's December (PDF pp.21, 32)."
+    },
+    "website": "https://www.home.sandvik",
+    "sustainabilityPage": "https://www.home.sandvik/en/investors/reports-presentations/sustainability-reports"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the ESRS Sustainability Statement extract of the Sandvik Annual Report 2025 (printed pp.51-113 = PDF pp.1-63): E1-5 energy (PDF p.21), E1-6 GHG (PDF pp.22-23), E3 water (PDF p.26), E5-5 waste (PDF p.32), targets (PDF pp.11, 19-20), PwC limited assurance report (PDF pp.62-63). Exchange from Sandvik's investor page 'The share' (Stockholm Stock Exchange, Nasdaq OMX); HQ from the annual-report site footer (Box 510, SE-101 30 Stockholm).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "sandvik-ar-2025-sst",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Öhrlings PricewaterhouseCoopers AB",
+      "scope": "Statutory sustainability statement for 2025 (ESRS, EU Taxonomy), FAR RevR 19"
+    }
+  },
+  "sources": [
+    { "id": "sandvik-ar-2025-sst", "organisation": "Sandvik AB (publ)", "title": "Sandvik Annual Report 2025 - Sustainability Statement (ESRS)", "type": "annual_report", "url": "https://www.annualreport.sandvik/en/2025/_assets/downloads/sst-sustainable-statement-en-svk-ar25.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "63-page chapter extract of the 180-page Annual Report 2025. Printed page = PDF page + 50 (PDF p.21 = printed p.71). Numbers use comma thousands separators; in some E1-6 rows the three year columns are separated only by spaces." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "sandvik-ar-2025-sst", "assurance": { "level": "limited", "provider": "Öhrlings PricewaterhouseCoopers AB", "scope": "Limited assurance of the whole statutory sustainability statement 2025 (printed pp.51-111) under FAR RevR 19, signed 9 March 2026. Comparative figures for earlier years were not assured under the amended Annual Accounts Act (PDF p.62)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 78326, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross scope 1 GHG emissions | 99,979 | 81,458 | 78,326" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 81458, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross scope 1 GHG emissions | 99,979 | 81,458", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "2024 column of the 2025 E1-6 table." },
+    { "metric": "ghg_scope1", "year": 2019, "state": "disclosed", "value": 99979, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross scope 1 GHG emissions | 99,979", "assurance": { "level": "none", "scope": "Baseline figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "Baseline 2019 column of the 2025 E1-6 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 84232, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross market-based scope 2 GHG ... emissions | 158,450 | 80,938 | 84,232", "note": "Scope 2 covers CO2 only (PDF p.23)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 80938, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross market-based scope 2 GHG ... emissions | 158,450 | 80,938", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } },
+    { "metric": "ghg_scope2_market", "year": 2019, "state": "disclosed", "value": 158450, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross market-based scope 2 GHG ... emissions | 158,450", "assurance": { "level": "none", "scope": "Baseline figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "Baseline 2019 column." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 217754, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross location-based scope 2 GHG ... emissions | 215,054 | 216,042 | 217,754", "note": "Scope 2 covers CO2 only (PDF p.23)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 216042, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Gross location-based scope 2 GHG ... emissions | 215,054 | 216,042", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 8145000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Total gross indirect (scope 3) GHG ... emissions | 8,107,000 8,211,000 8,145,000", "note": "All 15 categories reported (13-15 as 0). The report lists scope 3 as a metric subject to measurement uncertainty (spend-based factors; PDF pp.3, 23)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 8211000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Total gross indirect (scope 3) GHG ... emissions | 8,107,000 8,211,000", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } },
+    { "metric": "ghg_scope3_total", "year": 2019, "state": "disclosed", "value": 8107000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Total gross indirect (scope 3) GHG ... emissions | 8,107,000", "assurance": { "level": "none", "scope": "Baseline figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "Baseline 2019 column." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2046000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 1: Purchased goods and ... services | 1,768,000 2,184,000 2,046,000" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 47000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 2: Capital goods | 62,000 | 41,000 | 47,000" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 76000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 3: Fuel and energy related ... actions | 52,000 | 80,000 | 76,000" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 376000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 4: Upstream transportation and ... distribution | 321,000 | 271,000 | 376,000" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 22000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 5: Waste generated in operation | 26,000 | 22,000 | 22,000" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 58000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 6: Business travel | 79,000 | 55,000 | 58,000" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 57000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 7: Employee commuting | 57,000 | 55,000 | 57,000" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 6000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 8: Upstream leased assets | 8,000 | 6,000 | 6,000" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 2000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 9: Downstream transportation ... and distribution | 11,000 | 2,000 | 2,000" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 1000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 10: Processing of sold goods | 6,000 | 1,000 | 1,000" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 5449000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 11: Use of sold products | 5,709,000 5,489,000 5,449,000", "note": "Lifetime fuel and electricity use of sold mining and rock processing equipment; combustion-engine equipment conservatively assumed to run on diesel (PDF p.23)." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 5000, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 12: End-of-life treatment of sold ... products | 7,000 | 5,000 | 5,000" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 13: Downstream leased assets | 0 | 0 | 0" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 14: Franchises | 0 | 0 | 0" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 0, "unit": "tCO2e", "consolidation": "operational_control", "page": "p.72 (PDF p.22)", "reportedWording": "Category 15: Investments | 0 | 0 | 0" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1102607, "unit": "MWh", "page": "p.71 (PDF p.21)", "reportedWording": "Total energy consumption | 1,127,291 | 1,131,851 | 1,102,607", "note": "Continuing operations; December estimated from prior-year December. Historical data updated for acquisitions and 2025 structure (PDF p.21)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1131851, "unit": "MWh", "page": "p.71 (PDF p.21)", "reportedWording": "Total energy consumption | 1,127,291 | 1,131,851", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "Restated to include acquisitions and reflect the 2025 organisational structure (PDF p.21)." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 1127291, "unit": "MWh", "page": "p.71 (PDF p.21)", "reportedWording": "Total energy consumption | 1,127,291", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." }, "note": "Restated to include acquisitions and reflect the 2025 organisational structure (PDF p.21)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "pp.71-73 (PDF pp.21-23)", "note": "No renewable share of electricity is printed. The E1-5 table combines purchased electricity, heat, steam and cooling (renewable 141,144 MWh; fossil 210,415 MWh) and gives renewable sources as 14.9% of total energy; the text says about 75% of grid electricity was covered by renewable and nuclear certificates combined (PDF p.23). Searched E1-5/E1-6 and the E1 transition-plan pages." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_disclosed", "page": "p.76 (PDF p.26)", "note": "Water was assessed as not material for own operations; Sandvik states it has not developed actions, targets and metrics on water and applies phase-in provisions for value-chain metrics. No water withdrawal figure anywhere in the statement." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_disclosed", "page": "p.76 (PDF p.26)", "note": "As for water withdrawal: own-operations water not material; no water metrics reported." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 398751, "unit": "t", "page": "p.82 (PDF p.32)", "reportedWording": "Total amount of waste generated | 332,836 | 371,535 | 398,751", "note": "Includes non-hazardous landfilled fractions such as tailings, sludge, foundry sand and slag (non-hazardous landfill 333,111 t). Continuing operations; December estimated." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 371535, "unit": "t", "page": "p.82 (PDF p.32)", "reportedWording": "Total amount of waste generated | 332,836 | 371,535", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 332836, "unit": "t", "page": "p.82 (PDF p.32)", "reportedWording": "Total amount of waste generated | 332,836", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 11.7, "unit": "%", "page": "p.82 (PDF p.32)", "reportedWording": "Share of circular waste, % | 14.8 | 14.0 | 11.7", "note": "Circular waste (preparation for reuse + recycling) as a share of total waste generated. Energy recovery is counted as non-circular. Differs from the target KPI 'waste circularity rate' (72%), which excludes tailings, digestion sludge, foundry sand and slag (PDF p.31)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 14, "unit": "%", "page": "p.82 (PDF p.32)", "reportedWording": "Share of circular waste, % | 14.8 | 14.0", "assurance": { "level": "none", "scope": "Comparative figure; not covered by the 2025 limited assurance (PDF p.62)." } }
+  ],
+  "targets": [
+    { "id": "sandvik-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 1 and 2 GHG emissions (market-based) by 50% by 2030 from a 2019 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 258429, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 37, "unit": "% reduction" }, "validation": "sbti_validated", "source": "sandvik-ar-2025-sst", "page": "p.69 (PDF p.19); SBTi validation p.61 (PDF p.11)", "note": "Validated by the SBTi in 2023. Gross target, no credits or removals; scope 2 is market-based (PDF p.20)." },
+    { "id": "sandvik-2040-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 1 and 2 GHG emissions by 90% by 2040 from a 2019 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 258429, "unit": "tCO2e" }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "validation": "sbti_validated", "source": "sandvik-ar-2025-sst", "page": "p.69 (PDF p.19)" },
+    { "id": "sandvik-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce absolute scope 3 GHG emissions by 30% by 2030 from a 2019 baseline.", "scopes": ["3"], "baseline": { "year": 2019, "value": 8107000, "unit": "tCO2e" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "validation": "sbti_validated", "source": "sandvik-ar-2025-sst", "page": "p.69 (PDF p.19)", "note": "2025 scope 3 (8,145,000 t) is described as stable versus the baseline; progress is lagging the linear pathway (PDF p.19)." },
+    { "id": "sandvik-2050-net-zero", "category": "emissions", "type": "net_zero", "description": "Reach net-zero GHG emissions across the value chain by 2050 at the latest.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "sbti_validated", "source": "sandvik-ar-2025-sst", "page": "p.69 (PDF p.19); p.55 (PDF p.5)", "note": "The statement refers to 'our validated SBTi net zero targets to 2050' (PDF p.5)." },
+    { "id": "sandvik-2025-waste-circularity", "category": "waste", "type": "increase_to", "description": "Reach a minimum of 80% waste circularity (preparation for reuse and recycling) in own operations by 2025, excluding tailings, digestion sludge, foundry sand and slag.", "target": { "year": 2025, "value": 80, "unit": "% waste circularity" }, "latest": { "year": 2025, "value": 72, "unit": "% waste circularity" }, "validation": "not_stated", "source": "sandvik-ar-2025-sst", "page": "p.81 (PDF p.31)", "note": "Target not reached in 2025 (72%, prior year 74%)." }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "Statutory sustainability statement prepared in accordance with ESRS (first CSRD year) and the EU Taxonomy Regulation.", "source": "sandvik-ar-2025-sst", "page": "p.53 (PDF p.3)" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "No renewable share of electricity. Purchased renewable energy is reported together with heat, steam and cooling, and the certificate coverage of grid electricity (about 75%) combines renewable and nuclear certificates.", "source": "sandvik-ar-2025-sst", "page": "PDF pp.21, 23" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Water is not material for own operations under the DMA; no water withdrawal, discharge or consumption metrics are reported (phase-in for value-chain metrics).", "source": "sandvik-ar-2025-sst", "page": "PDF p.26" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "Two circularity figures exist: share of circular waste in total waste (11.7%, recorded) and the target KPI waste circularity rate (72%), which excludes tailings, sludge, foundry sand and slag. Neither counts energy recovery as diverted.", "source": "sandvik-ar-2025-sst", "page": "PDF pp.31-32" }
+  ],
+  "comparabilityNotes": ["First CSRD/ESRS year. Comparative (2024, 2023) and 2019 baseline figures were not covered by the 2025 limited assurance.", "GHG inventory uses operational control; scope 2 covers CO2 only. Scope 3 (98% of the total) is dominated by category 11 (lifetime use of sold mining equipment, assumed diesel) and category 1, and partly uses spend-based factors.", "Energy and waste data cover January-November with December estimated from the prior year; history is restated for acquisitions and the 2025 structure.", "Total waste is dominated by non-hazardous landfilled fractions (tailings, slag, foundry sand), so the share of circular waste (11.7%) is far below the company's headline waste circularity KPI (72%)."]
+}

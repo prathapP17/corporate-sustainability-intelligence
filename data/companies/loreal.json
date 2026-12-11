@@ -1,0 +1,102 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "loreal",
+    "name": "L'Oréal",
+    "legalName": "L'Oréal S.A.",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "OR" }
+    ],
+    "hq": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Personal Care Products",
+      "sasb": "Household & Personal Products (CG-HP)",
+      "sasbCodes": ["CG-HP"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year; the Universal Registration Document 2025 covers the year ended 31 December 2025."
+    },
+    "website": "https://www.loreal.com",
+    "sustainabilityPage": "https://www.loreal.com/en/commitments-and-responsibilities/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Sustainability Report (section 4, ESRS) of the L'Oréal Universal Registration Document 2025, English PDF: energy PDF p.212, GHG PDF p.213, water PDF p.229, waste PDF p.238, targets PDF pp.53, 208, 212. Page numbers are PDF pages. Registered office 14 rue Royale, Paris (PDF p.140).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "loreal-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte & Associés and Ernst & Young Audit (statutory auditors)",
+      "scope": "Sustainability Report (section 4), limited assurance on ESRS compliance (report PDF p.285)"
+    }
+  },
+  "sources": [
+    { "id": "loreal-urd-2025", "organisation": "L'Oréal S.A.", "title": "Universal Registration Document 2025 (English PDF, includes Sustainability Report)", "type": "annual_report", "url": "https://www.loreal-finance.com/sites/default/files/2026-03/LOREAL_DEU_2025_EN.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF filed 18 March 2026 with the AMF; English translation of the ESEF original. Citations use PDF page numbers (printed page = PDF page minus 2). Environmental tables list 2019, 2024 and 2025 columns." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "loreal-urd-2025", "assurance": { "level": "limited", "provider": "Deloitte & Associés and Ernst & Young Audit", "scope": "Sustainability Report, ESRS (statutory auditors' report)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 42428, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "Gross Scope 1 GHG emissions | 98,869 | 54,329 | 42,428" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 54329, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "Gross Scope 1 GHG emissions | 98,869 | 54,329 | 42,428" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 24206, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.213", "reportedWording": "Gross Scope 2 GHG emissions (market- ... based) 60,330 | 23,417 | 24,206" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 23417, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.213", "reportedWording": "Gross Scope 2 GHG emissions (market- ... based) 60,330 | 23,417 | 24,206" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 171924, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.213", "reportedWording": "Gross Scope 2 GHG emissions (location- ... based) 191,550 | 175,667 | 171,924" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 175667, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.213", "reportedWording": "Gross Scope 2 GHG emissions (location- ... based) 191,550 | 175,667 | 171,924" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 6355052, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "Total Scope 3 GHG emissions 6,219,823 | 6,448,409 | 6,355,052", "note": "Excludes 4,359,058 tCO2e of indirect use-phase emissions of sold products (optional under the GHG Protocol; footnote 1)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 6448409, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "Total Scope 3 GHG emissions 6,219,823 | 6,448,409 | 6,355,052" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 4743254, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "1. Purchased goods and services 4,280,798 | 4,797,911 | 4,743,254" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 164303, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "2. Capital goods 250,328 | 185,717 | 164,303" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 98577, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "3. Fuel- and energy-related activities 90,030 | 96,010 | 98,577" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 335678, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "4. Upstream transport and distribution 511,164 | 360,970 | 335,678" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 22397, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "5. Waste generated in operations 36,731 | 18,327 | 22,397" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 95309, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "6. Business travel 147,002 | 92,417 | 95,309" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 95313, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "7. Employee commuting 110,912 | 94,294 | 95,313" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 68733, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "distribution 75,690 | 73,816 | 68,733", "note": "Row label '9. Downstream transportation and distribution' wraps across two lines." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 237445, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "11. Use of sold products | 193,166 | 225,111 | 237,445", "note": "Direct use-phase emissions only; indirect use-phase (4,359,058 tCO2e in 2025) is not included." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 437594, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "12. End-of-life treatment of sold products 425,608 | 454,391 | 437,594" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 56449, "unit": "tCO2e", "page": "PDF p.213", "reportedWording": "15. Investing activities 98,393 | 49,445 | 56,449" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1006756, "unit": "MWh", "page": "PDF p.212", "reportedWording": "TOTAL ENERGY CONSUMPTION (CALCULATED AS THE SUM OF LINES 6 AND 11) 1,001,631 | 100% | 1,006,756 | 100%", "note": "96% from renewable sources per the same table." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1001631, "unit": "MWh", "page": "PDF p.212", "reportedWording": "TOTAL ENERGY CONSUMPTION (CALCULATED AS THE SUM OF LINES 6 AND 11) 1,001,631 | 100% | 1,006,756 | 100%" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF pp.212-214", "note": "No percentage of electricity from renewable sources is printed. Only energy-mix shares (renewable 96% of total energy) and purchased renewable power in kWh (551,613,983) appear in E1-5/E1-6 tables; total electricity is not given." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF p.229", "note": "E3-4 table (PDF p.229) gives total water consumption, water at risk and recycled/reused water; no total withdrawal volume." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 954075, "unit": "m3", "page": "PDF p.229", "reportedWording": "Total water consumption 972,374 | 954,075", "note": "Printed as cu.m; indicator calculated on the Group factory scope (footnote 1)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 972374, "unit": "m3", "page": "PDF p.229", "reportedWording": "Total water consumption 972,374 | 954,075" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 155655, "unit": "t", "page": "PDF p.238", "reportedWording": "TOTAL WASTE 164,938 | 23,373 | 141,565 | 155,655 | 24,863 | 130,793", "note": "Includes 24,863 t hazardous and 130,793 t non-hazardous." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 164938, "unit": "t", "page": "PDF p.238", "reportedWording": "TOTAL WASTE 164,938 | 23,373 | 141,565 | 155,655 | 24,863 | 130,793" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 96.1, "unit": "%", "status": "derived", "page": "PDF p.238", "note": "Derived: recovered waste 149,529 t (reuse, recycling, energy recovery) divided by total waste 155,655 t = 96.1%. Includes energy recovery (46,600 t)." },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.180-181", "note": "Deforestation policy and monitoring described, but no share of volumes assessed deforestation-free is printed in the sections read." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.53", "note": "Only the change vs 2019 (-37%, target -50% by 2030) is given, not tonnes." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_found", "page": "PDF p.238", "note": "Only 'Percentage of recyclable content in packaging' (59%) is printed, covering all packaging rather than plastic packaging designed for recycling; not recorded as the metric." }
+  ],
+  "targets": [
+    { "id": "loreal-s12-2030", "category": "emissions", "type": "absolute", "description": "By 2030, reduce Scopes 1 and 2 carbon emissions by 57% compared to 2019.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 57, "unit": "% reduction" }, "latest": { "year": 2025, "value": 58, "unit": "% reduction" }, "validation": "sbti_validated", "source": "loreal-urd-2025", "page": "PDF p.212", "note": "Report states progress against 'reduction targets validated by the SBTi' (PDF p.212); transition plan pathway validated by the SBTi in 2024 (PDF p.180)." },
+    { "id": "loreal-s3-2030", "category": "emissions", "type": "absolute", "description": "By 2030, reduce Scope 3 emissions (purchased goods and services, upstream transportation and distribution, business travel) by 28% compared to 2019.", "scopes": ["3"], "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 28, "unit": "% reduction" }, "latest": { "year": 2025, "value": -5, "unit": "% change" }, "validation": "sbti_validated", "source": "loreal-urd-2025", "page": "PDF p.212", "note": "Scope 3 is up 5% vs 2019 in 2025. Validation per the report's statement on SBTi-validated reduction targets." },
+    { "id": "loreal-all-2050", "category": "emissions", "type": "absolute", "description": "By 2050, reduce Scopes 1, 2 and 3 carbon emissions by 90% compared to 2019.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019 }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "validation": "not_stated", "source": "loreal-urd-2025", "page": "PDF p.212" },
+    { "id": "loreal-renewable-2030", "category": "energy", "type": "absolute", "description": "By 2030, 100% renewable energy on operated sites and stores.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 100, "unit": "%" }, "validation": "not_stated", "source": "loreal-urd-2025", "page": "PDF p.212" },
+    { "id": "loreal-virgin-plastic-2030", "category": "materials", "type": "absolute", "description": "By 2030, reduce the use of virgin plastic for product packaging by 50% in absolute terms compared to 2019.", "baseline": { "year": 2019 }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 37, "unit": "% reduction" }, "validation": "not_stated", "source": "loreal-urd-2025", "page": "PDF p.53" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "source": "loreal-urd-2025", "page": "PDF p.285" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Renewable share of electricity is not printed; the report gives energy-mix shares and renewable power purchased in kWh only.", "source": "loreal-urd-2025", "page": "PDF pp.212-214" },
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "Total water withdrawal volume is not tabulated; only consumption is given, calculated on the Group factory scope.", "source": "loreal-urd-2025", "page": "PDF p.229" },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "kind": "ambiguous", "description": "Report gives percentage of recyclable content in all packaging (59%), not plastic packaging designed for recycling.", "source": "loreal-urd-2025", "page": "PDF p.238" }
+  ],
+  "comparabilityNotes": ["Scope 3 excludes indirect use-phase emissions of sold products (4,359,058 tCO2e in 2025), which are optional under the GHG Protocol; category 11 covers direct use only.", "Reporting boundary is entities under operational control; some acquired entities are excluded from certain metrics (PDF p.263). Water consumption is calculated on the Group factory scope only.", "Energy is reported in MWh and is 96% renewable by energy mix, but this is not a renewable-electricity share."]
+}

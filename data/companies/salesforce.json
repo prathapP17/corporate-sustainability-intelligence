@@ -1,0 +1,121 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "legalName": "Salesforce, Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "CRM" }
+    ],
+    "hq": {
+      "city": "San Francisco",
+      "country": "United States",
+      "lat": 37.77,
+      "lon": -122.42
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Application Software",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "01-31",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 31 January and is labelled by the year in which it ends. FY26 = 1 February 2025 to 31 January 2026 (Stakeholder Impact Report PDF p.8; EY review report Note 1, PDF p.4)."
+    },
+    "website": "https://www.salesforce.com",
+    "sustainabilityPage": "https://www.salesforce.com/stakeholder-impact-report"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Metrics Tables of the FY26 Stakeholder Impact Report (PDF pp.50-54). Consolidation approach, Scope 3 category relevance and assurance scope from the EY Independent Accountants' Review Report on the Consolidated Statements of Environmental Metrics (PDF pp.1-7, 15). Listing (NYSE: CRM) and San Francisco headquarters confirmed on SEC EDGAR company record.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "salesforce-sir-fy26",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Ernst & Young LLP",
+      "scope": "Review engagement (AICPA AT-C 105/210) on the Consolidated Statements of Environmental Metrics for FY26: Scope 1, Scope 2 (LBM, MBM), Scope 3 (LBM, MBM), carbon credits and renewable electricity share."
+    }
+  },
+  "sources": [
+    { "id": "salesforce-sir-fy26", "organisation": "Salesforce, Inc.", "title": "FY26 Stakeholder Impact Report (fiscal year ended 31 January 2026)", "type": "sustainability_report", "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "56 pages. Printed page numbers match PDF page numbers. Metrics Tables on pp.47-54 give FY26, FY25 and FY24 columns; emissions rounded to the nearest 1,000 tCO2e." },
+    { "id": "salesforce-ey-env-fy26", "organisation": "Salesforce, Inc. / Ernst & Young LLP", "title": "Independent Accountants' Review Report and Consolidated Statements of Environmental Metrics, FY26", "type": "assurance_statement", "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/reports/fy26-ey-independent-accountants-report-environmental-metrics.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "EY report dated 13 May 2026 (PDF pp.1-2); statements and notes printed from page 1 on PDF p.3 (offset 2). Emissions in thousands of tCO2e." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "sustainability_report", "source": "salesforce-sir-fy26", "assurance": { "level": "limited", "provider": "Ernst & Young LLP", "scope": "Limited assurance (review) on FY26 Scope 1, 2 and 3 emissions (location- and market-based), carbon credits and renewable electricity share. Energy, PUE and water are outside the reviewed statements; recast prior years not reviewed (SIR PDF pp.50-52, 56; EY PDF pp.1-3)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 9000, "unit": "tCO2e", "page": "PDF p.50", "reportedWording": "Scope 1 | 9,000 | 6,000 | 3,000" },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 6000, "unit": "tCO2e", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 1 | 9,000 | 6,000 | 3,000", "note": "Prior-year column, recast for methodology changes and not subject to limited assurance (footnote 5)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 3000, "unit": "tCO2e", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 1 | 9,000 | 6,000 | 3,000", "note": "Prior-year column, recast for methodology changes and not subject to limited assurance (footnote 5)." },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "disclosed", "value": 54000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.50", "reportedWording": "Scope 2 (market-based methodology | 54,000 | 78,000 | 75,000" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 78000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 2 (market-based methodology | 54,000 | 78,000 | 75,000", "note": "Recast prior-year value, not assured (footnote 5)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 75000, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 2 (market-based methodology | 54,000 | 78,000 | 75,000", "note": "Recast prior-year value, not assured (footnote 5)." },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "disclosed", "value": 221000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.50", "reportedWording": "Scope 2 (location-based methodology) | 221,000 | 293,000 | 315,000" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 293000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 2 (location-based methodology) | 221,000 | 293,000 | 315,000", "note": "Recast prior-year value, not assured (footnote 5)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 315000, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.50", "assurance": { "level": "none" }, "reportedWording": "Scope 2 (location-based methodology) | 221,000 | 293,000 | 315,000", "note": "Recast prior-year value, not assured (footnote 5)." },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 945000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Total scope 3 emissions (market-based methodology | 945,000 | 964,000 | 987,000", "note": "Market-based Scope 3 (Salesforce applies the market-based method to Scope 3 as well). Location-based total is 1,305,000 tCO2e (PDF p.51)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 964000, "unit": "tCO2e", "page": "PDF p.52", "assurance": { "level": "none" }, "reportedWording": "Total scope 3 emissions (market-based methodology | 945,000 | 964,000 | 987,000", "note": "Market-based; recast prior-year value, not assured (footnote 5). Location-based 1,289,000 (PDF p.51)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 987000, "unit": "tCO2e", "page": "PDF p.52", "assurance": { "level": "none" }, "reportedWording": "Total scope 3 emissions (market-based methodology | 945,000 | 964,000 | 987,000", "note": "Market-based; recast prior-year value, not assured (footnote 5). Location-based 1,256,000 (PDF p.51)." },
+    { "metric": "ghg_scope3_c1", "year": 2026, "state": "disclosed", "value": 507000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Purchased goods and services | 507,000 | 501,000 | 555,000", "note": "Market-based. Location-based 833,000 (PDF p.51)." },
+    { "metric": "ghg_scope3_c2", "year": 2026, "state": "disclosed", "value": 113000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Capital goods | 113,000 | 136,000 | 119,000", "note": "Market-based. Location-based 116,000 (PDF p.51)." },
+    { "metric": "ghg_scope3_c3", "year": 2026, "state": "disclosed", "value": 27000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Fuel and energy-related activities | 27,000 | 32,000 | 35,000", "note": "Market-based. Location-based 58,000 (PDF p.51)." },
+    { "metric": "ghg_scope3_c4", "year": 2026, "state": "disclosed", "value": 2000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Upstream transportation and distribution | 2,000 | 2,000 | 1,000" },
+    { "metric": "ghg_scope3_c5", "year": 2026, "state": "not_disclosed", "source": "salesforce-ey-env-fy26", "page": "PDF p.6", "reportedWording": "Emissions from this category are immaterial and therefore not relevant and not disclosed.", "note": "Category 5 (waste generated in operations) declared immaterial in Note 2 of the EY-reviewed statements." },
+    { "metric": "ghg_scope3_c6", "year": 2026, "state": "disclosed", "value": 130000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Business travel | 130,000 | 148,000 | 145,000" },
+    { "metric": "ghg_scope3_c7", "year": 2026, "state": "disclosed", "value": 38000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Employee commuting | 38,000 | 38,000 | 19,000", "note": "Commuting line only. 'Work from home' (17,000 tCO2e) is printed on a separate line; Salesforce's Category 7 definition includes work from home (EY PDF p.6). See data gaps." },
+    { "metric": "ghg_scope3_c8", "year": 2026, "state": "disclosed", "value": 6000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Upstream leased assets | 6,000 | 1,000 | 0" },
+    { "metric": "ghg_scope3_c9", "year": 2026, "state": "not_disclosed", "source": "salesforce-ey-env-fy26", "page": "PDF p.7", "reportedWording": "This category has been identified as non-applicable as the Company does not produce any", "note": "Category 9 declared not applicable (no physical products)." },
+    { "metric": "ghg_scope3_c10", "year": 2026, "state": "not_disclosed", "source": "salesforce-ey-env-fy26", "page": "PDF p.7", "reportedWording": "This category has been identified as non-applicable as the Company does not produce any", "note": "Category 10 declared not applicable (no physical products requiring processing)." },
+    { "metric": "ghg_scope3_c11", "year": 2026, "state": "disclosed", "value": 37000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Use of sold products | 37,000 | 30,000 | 39,000", "note": "Electricity used by customers' end-user devices when accessing Salesforce SaaS products (EY PDF p.7)." },
+    { "metric": "ghg_scope3_c12", "year": 2026, "state": "not_disclosed", "source": "salesforce-ey-env-fy26", "page": "PDF p.7", "reportedWording": "Emissions from this category are immaterial and therefore not relevant and not disclosed.", "note": "Category 12 declared immaterial." },
+    { "metric": "ghg_scope3_c13", "year": 2026, "state": "disclosed", "value": 5000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Downstream leased assets | 5,000 | 6,000 | 12,000" },
+    { "metric": "ghg_scope3_c14", "year": 2026, "state": "disclosed", "value": 1000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Franchises | 1,000 | 0 | 0" },
+    { "metric": "ghg_scope3_c15", "year": 2026, "state": "disclosed", "value": 62000, "unit": "tCO2e", "page": "PDF p.52", "reportedWording": "Investments | 62,000 | 51,000 | 49,000" },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 765000, "unit": "MWh", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Total energy consumption (MWh) | 765,000 | 954,000 | 945,000", "note": "Offices 14%, data centers 81%, other 5%. Not part of the EY-reviewed statements; the report says data are not assured unless otherwise stated (PDF p.56)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 954000, "unit": "MWh", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Total energy consumption (MWh) | 765,000 | 954,000 | 945,000" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 945000, "unit": "MWh", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Total energy consumption (MWh) | 765,000 | 954,000 | 945,000" },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.53", "reportedWording": "Percentage of total global electricity procured | 100% | 100% | 100%", "note": "Renewable electricity procured (including RECs, green tariffs and VPPAs, regardless of market) divided by total global electricity use of 702,000 MWh (footnote 8). Reviewed by EY (EY PDF p.3, Note 6)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Percentage of total global electricity procured | 100% | 100% | 100%" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 100, "unit": "%", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Percentage of total global electricity procured | 100% | 100% | 100%" },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 473000, "unit": "kL", "page": "PDF p.54", "consolidation": "not_stated", "assurance": { "level": "none" }, "reportedWording": "Total water withdrawal (kL) | 473,000 | 474,000 | 579,000", "note": "21% in regions with extremely high and 25% in high baseline water stress (WRI Aqueduct). Not part of the EY-reviewed statements." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 474000, "unit": "kL", "page": "PDF p.54", "consolidation": "not_stated", "assurance": { "level": "none" }, "reportedWording": "Total water withdrawal (kL) | 473,000 | 474,000 | 579,000", "note": "FY25 restated in the FY26 report for methodology, data accuracy and reported data (footnote 9)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 579000, "unit": "kL", "page": "PDF p.54", "consolidation": "not_stated", "assurance": { "level": "none" }, "reportedWording": "Total water withdrawal (kL) | 473,000 | 474,000 | 579,000" },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 115000, "unit": "kL", "page": "PDF p.54", "consolidation": "not_stated", "assurance": { "level": "none" }, "reportedWording": "Total water consumption (kL) | 115,000", "note": "First disclosed in FY26 (footnote 11)." },
+    { "metric": "waste_total", "year": 2026, "state": "not_found", "page": "PDF pp.50-54", "note": "No waste quantity in the Planet metrics tables (pp.50-54) or in the EY-reviewed statements; the narrative only mentions audits to establish waste-reduction baselines in offices (p.36)." },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "not_found", "page": "PDF pp.50-54", "note": "No diversion or landfill rate in the metrics tables (pp.50-54) or elsewhere in the report." },
+    { "metric": "sw_datacenter_pue", "year": 2026, "state": "disclosed", "value": 1.43, "unit": "ratio", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Average power usage effectiveness (PUE) | 1.43 | 1.43 | 1.42", "note": "Average PUE, mapped to SASB TC-SI-130a.1 in the table. Salesforce owns no data center facilities; first-party infrastructure is leased colocation space (p.35). Not assured." },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "disclosed", "value": 1.43, "unit": "ratio", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Average power usage effectiveness (PUE) | 1.43 | 1.43 | 1.42" },
+    { "metric": "sw_datacenter_pue", "year": 2024, "state": "disclosed", "value": 1.42, "unit": "ratio", "page": "PDF p.53", "assurance": { "level": "none" }, "reportedWording": "Average power usage effectiveness (PUE) | 1.43 | 1.43 | 1.42" }
+  ],
+  "targets": [
+    { "id": "salesforce-fy31-scope12", "category": "emissions", "type": "absolute", "description": "Near-term science-based target: 67% absolute reduction in Scope 1 and 2 (market-based) emissions by FY31 from an FY19 base year.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 187000, "unit": "tCO2e" }, "target": { "year": 2031, "value": 67, "unit": "% reduction" }, "latest": { "year": 2026, "value": 66, "unit": "% reduction" }, "validation": "not_stated", "source": "salesforce-sir-fy26", "page": "PDF p.34; table p.50", "note": "Report calls it 'Near-term 2030 (FY31)'; FY31 ends 31 January 2031. Targets are described as in line with the SBTi Corporate Net-Zero Standard (p.33) and refreshed in alignment with SBTi requirements (EY PDF p.7), but SBTi validation is not stated." },
+    { "id": "salesforce-fy31-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Near-term science-based target: 68% reduction in Scope 3 market-based emissions intensity (per dollar of gross profit) by FY31 from FY19.", "scopes": ["3"], "baseline": { "year": 2019, "value": 89.41, "unit": "tCO2e / $M gross profit" }, "target": { "year": 2031, "value": 68, "unit": "% reduction" }, "latest": { "year": 2026, "value": 67, "unit": "% reduction" }, "validation": "not_stated", "source": "salesforce-sir-fy26", "page": "PDF p.34; table p.50", "note": "FY26 intensity 29.30. SBTi validation not stated." },
+    { "id": "salesforce-fy41-scope12", "category": "emissions", "type": "absolute", "description": "Long-term science-based target: 90% absolute reduction in Scope 1 and 2 (market-based) emissions by FY41 from FY19.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 187000, "unit": "tCO2e" }, "target": { "year": 2041, "value": 90, "unit": "% reduction" }, "latest": { "year": 2026, "value": 66, "unit": "% reduction" }, "validation": "not_stated", "source": "salesforce-sir-fy26", "page": "PDF p.34; table p.50", "note": "Report calls it 'Long-term 2040 (FY41)'. SBTi validation not stated." },
+    { "id": "salesforce-fy41-scope3-intensity", "category": "emissions", "type": "intensity", "description": "Long-term science-based target: 97% reduction in Scope 3 market-based emissions intensity by FY41 from FY19.", "scopes": ["3"], "baseline": { "year": 2019, "value": 89.41, "unit": "tCO2e / $M gross profit" }, "target": { "year": 2041, "value": 97, "unit": "% reduction" }, "latest": { "year": 2026, "value": 67, "unit": "% reduction" }, "validation": "not_stated", "source": "salesforce-sir-fy26", "page": "PDF p.34; table p.50" },
+    { "id": "salesforce-fy31-watersheds", "category": "water", "type": "increase_to", "description": "Improve water availability and quality at 100% of watersheds surrounding priority locations by FY31.", "target": { "year": 2031, "value": 100, "unit": "% of priority watersheds" }, "latest": { "year": 2026, "value": 23, "unit": "%" }, "validation": "not_stated", "source": "salesforce-sir-fy26", "page": "PDF p.41; table p.54" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Disclosures informed by GRI Standards; GRI codes mapped in the metrics tables.", "source": "salesforce-sir-fy26", "page": "PDF p.8; pp.47-54" },
+    { "name": "SASB", "detail": "SASB Standards (via ISSB); TC-SI codes mapped in the metrics tables.", "source": "salesforce-sir-fy26", "page": "PDF p.8; pp.48-54" },
+    { "name": "ISSB", "detail": "Disclosures informed by IFRS Sustainability Disclosure Standards issued by the ISSB.", "source": "salesforce-sir-fy26", "page": "PDF p.8" },
+    { "name": "TCFD", "detail": "Disclosures informed by the TCFD framework.", "source": "salesforce-sir-fy26", "page": "PDF p.8" }
+  ],
+  "initiatives": [
+    { "name": "iMasons Climate Accord", "detail": "Industry group participation on data center decarbonization.", "source": "salesforce-sir-fy26", "page": "PDF p.35" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_total", "year": 2026, "kind": "missing", "description": "No operational waste quantity is reported in the metrics tables or EY-reviewed statements; Scope 3 Category 5 is declared immaterial.", "source": "salesforce-sir-fy26", "page": "PDF pp.36, 50-54" },
+    { "metric": "waste_diversion_rate", "year": 2026, "kind": "missing", "description": "No waste diversion or landfill rate is reported.", "source": "salesforce-sir-fy26", "page": "PDF pp.50-54" },
+    { "metric": "ghg_scope3_c7", "year": 2026, "kind": "ambiguous", "description": "Employee commuting (38,000) and work from home (17,000) are printed on separate lines although Salesforce's Category 7 definition includes work-from-home emissions; only the commuting line is recorded as Category 7.", "source": "salesforce-sir-fy26", "page": "PDF p.52; EY PDF p.6" },
+    { "kind": "boundary_mismatch", "year": 2026, "description": "Informatica, acquired in FY26, is excluded from the FY26 reporting boundary and will be included from FY27 (acquisitions are added in the year after acquisition).", "source": "salesforce-sir-fy26", "page": "PDF p.50; EY PDF p.5" },
+    { "metric": "sw_datacenter_pue", "year": 2026, "kind": "ambiguous", "description": "The PUE covers Salesforce's first-party (leased colocation) data centers; most infrastructure now runs on third-party public cloud (Hyperforce), whose energy is not in Salesforce's energy total or PUE. PUE, energy and water are not assured.", "source": "salesforce-sir-fy26", "page": "PDF pp.35, 53, 56" }
+  ],
+  "comparabilityNotes": ["Salesforce reports Scope 3 under both location- and market-based methods; the Scope 3 total and categories recorded here are market-based (location-based total 1,305,000 tCO2e for FY26, PDF p.51).", "FY24 and FY25 emission values are recast for methodology changes in the FY26 report and were not re-assured; FY25 water withdrawal is restated.", "Third-party public-cloud (Hyperforce) infrastructure sits in Scope 3 rather than Scope 2, so Scope 2, energy and PUE cover only offices and the shrinking first-party colocation footprint.", "The 100% renewable electricity share relies on RECs, green tariffs and VPPAs counted regardless of the market where electricity is consumed; net emissions of zero are after carbon credits. All figures here are gross emissions before credits."]
+}

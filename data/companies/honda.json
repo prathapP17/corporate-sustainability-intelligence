@@ -1,0 +1,110 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "honda",
+    "name": "Honda Motor",
+    "legalName": "Honda Motor Co., Ltd.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "7267" },
+      { "exchange": "NYSE", "ticker": "HMC" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.66,
+      "lon": 139.75
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Automobile and Motorcycle Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "end_year",
+      "note": "Honda labels its April–March year by the year it ends: the ESG Report 2026 tables are headed 'FYE Mar. 31, 2026' / 'Fiscal Year Ended March 31, 2026' (= 1 April 2025 to 31 March 2026), stored as 2026. This differs from Toyota, whose Data Book labels the same period '2025' (start_year); both cover the same twelve months."
+    },
+    "website": "https://global.honda/en/",
+    "sustainabilityPage": "https://global.honda/en/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Honda ESG Report 2026 (published June 2026), Environment > Metrics and Targets: GHG pp.32-34, energy p.35, water pp.51-52, waste p.67 (PDF pages); assurance scope p.198. No electrified/BEV unit sales are printed in this report; the integrated report and IR materials were not downloaded (outside the authorised document scope).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "honda-esg-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Not listed in the assurance scope (PDF p.198)"
+    }
+  },
+  "sources": [
+    { "id": "honda-esg-2026", "organisation": "Honda Motor Co., Ltd.", "title": "Honda ESG Report 2026", "type": "sustainability_report", "url": "https://global.honda/en/sustainability/report/pdf/2026/honda-SR-2026-en-all.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "Fiscal year ended 31 March 2026. Printed page = PDF page − 1 (printed p.31 = PDF p.32); internal cross-references (➡ p.N) use printed pages. Citations use PDF pages. GHG in million t-CO2e (Scope 1/2 to three significant digits, Scope 3 to two decimals); energy in TJ; water in million m3; waste in thousand t." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "sustainability_report", "source": "honda-esg-2026", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd.", "scope": "Scope 1, Scope 2 (market- and location-based), Scope 3 category 11, direct/indirect/total energy, water withdrawal and discharge, waste generated, FYE 31 March 2026 (PDF pp.198-199)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 0.892, "unit": "MtCO2e", "page": "PDF p.32", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Direct emissions | All businesses | Scope 1 | 0.936 | 0.882 | 0.892" },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 0.882, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "disclosed", "value": 1.04, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.32", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Scope 2 (market-based) | 1.26 | 1.10 | 1.04" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 1.1, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.32" },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "disclosed", "value": 1.64, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.32", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Scope 2 (location-based) | 1.82 | 1.74 | 1.64" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 1.74, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 230.45, "unit": "MtCO2e", "page": "PDF p.32", "reportedWording": "Total of Scope 3 | 210.32 | 224.97 | 230.45", "note": "Categories 8 and 14 shown as '-'. Only category 11 is assured. Category 11 coverage was extended from about 90% to nearly 100% of global sales and its usage assumptions moved to the IEA MoMo model (PDF p.31)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 224.97, "unit": "MtCO2e", "page": "PDF p.32", "note": "Restated in the 2026 report: categories 1, 3, 4, 5, 9, 10, 11, 12, 13 and 15 recalculated for prior years (PDF p.34)." },
+    { "metric": "ghg_scope3_c1", "year": 2026, "state": "disclosed", "value": 41.13, "unit": "MtCO2e", "page": "PDF p.32", "note": "Motorcycle, automobile and power products businesses." },
+    { "metric": "ghg_scope3_c2", "year": 2026, "state": "disclosed", "value": 2.17, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c3", "year": 2026, "state": "disclosed", "value": 0.59, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c4", "year": 2026, "state": "disclosed", "value": 4.03, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c5", "year": 2026, "state": "disclosed", "value": 0.08, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c6", "year": 2026, "state": "disclosed", "value": 0.29, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c7", "year": 2026, "state": "disclosed", "value": 0.15, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c8", "year": 2026, "state": "not_disclosed", "page": "PDF p.32", "note": "Shown as '-' (no applicable business listed)." },
+    { "metric": "ghg_scope3_c9", "year": 2026, "state": "disclosed", "value": 0.56, "unit": "MtCO2e", "page": "PDF p.32", "note": "Automobile business only." },
+    { "metric": "ghg_scope3_c10", "year": 2026, "state": "disclosed", "value": 0.02, "unit": "MtCO2e", "page": "PDF p.32", "note": "Power products business only." },
+    { "metric": "ghg_scope3_c11", "year": 2026, "state": "disclosed", "value": 176.74, "unit": "MtCO2e", "page": "PDF p.32", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Use of sold products | Scope 3, category 11 | 159.39 | 172.68 | 176.74", "note": "Motorcycle, automobile, power products and aircraft businesses." },
+    { "metric": "ghg_scope3_c12", "year": 2026, "state": "disclosed", "value": 4.32, "unit": "MtCO2e", "page": "PDF p.32" },
+    { "metric": "ghg_scope3_c13", "year": 2026, "state": "disclosed", "value": 0, "unit": "MtCO2e", "page": "PDF p.32", "reportedWording": "Leased assets (downstream) | Motorcycle business | Scope 3, category 13 | 0.00 | 0.00 | 0.00", "note": "Printed as 0.00 (rounded to two decimals of a million tonnes; not necessarily zero)." },
+    { "metric": "ghg_scope3_c14", "year": 2026, "state": "not_disclosed", "page": "PDF p.32", "note": "Shown as '-' (no applicable business listed)." },
+    { "metric": "ghg_scope3_c15", "year": 2026, "state": "disclosed", "value": 0.35, "unit": "MtCO2e", "page": "PDF p.32", "note": "Investees with an equity share of 5% or more (PDF p.34)." },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 31200, "unit": "TJ", "page": "PDF p.35", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "(Total) | 32,100 | 31,200 | 31,200", "note": "Direct 16,200 TJ + indirect 15,000 TJ (purchased electricity, steam and hot water)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 31200, "unit": "TJ", "page": "PDF p.35" },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "not_found", "page": "PDF pp.25, 35", "note": "No percentage of electricity from renewables is printed. Renewable electricity is given only in GWh, and total electricity consumption is not printed separately (indirect energy 15,000 TJ includes steam and hot water), so no share can be derived." },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 19.5, "unit": "million m3", "page": "PDF p.51", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "Third-party water | 11.3 | 11.6 | 10.9 ... Total | 20.5 | 20.4 | 19.5" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 20.4, "unit": "million m3", "page": "PDF p.51" },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 8.87, "unit": "million m3", "page": "PDF p.52", "reportedWording": "Water consumption | 7.58 | 8.94 | 8.87", "note": "Withdrawal minus discharge. Not in the assurance scope." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 8.94, "unit": "million m3", "page": "PDF p.52" },
+    { "metric": "waste_total", "year": 2026, "state": "disclosed", "value": 910, "unit": "kt", "page": "PDF p.67", "assurance": { "level": "limited", "provider": "KPMG AZSA Sustainability Co., Ltd." }, "reportedWording": "China | 92.0 | 67.2 | 56.8 ... Total | 972 | 928 | 910", "note": "Industrial waste + general business waste + valuable materials." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 928, "unit": "kt", "page": "PDF p.67" },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "not_found", "page": "PDF p.67", "note": "Only waste generated by region is printed; no recycled/disposed split. GRI 306-4 (waste diverted from disposal) is marked '-' in the GRI index (PDF p.203)." },
+    { "metric": "au_bev_sales", "year": 2026, "state": "not_found", "page": "PDF pp.20-31", "note": "No BEV unit sales are printed in the ESG Report 2026 (Climate Change section and data tables searched). Honda has dropped the electrified-products sales ratio as a management indicator (PDF p.21)." },
+    { "metric": "au_electrified_sales", "year": 2026, "state": "not_found", "page": "PDF pp.20-31", "note": "No electrified-vehicle unit sales or sales ratio printed in the ESG Report 2026. The report says Honda has moved away from the sales ratio of electrified products as a management indicator (PDF p.21)." }
+  ],
+  "targets": [
+    { "id": "honda-s12-2031", "category": "emissions", "type": "absolute", "description": "Reduce total CO2 emissions from corporate activities (Scope 1 and Scope 2 market-based) 46% by FYE March 2031 vs FYE March 2020.", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2031, "value": 46, "unit": "% reduction" }, "validation": "self_declared", "source": "honda-esg-2026", "page": "PDF p.30", "note": "Calculated with the SBTi cross-sector absolute contraction approach; the report does not say it is SBTi-validated. Progress appears only as unlabelled chart values and is not recorded." },
+    { "id": "honda-cat11-intensity-2031", "category": "emissions", "type": "intensity", "description": "Reduce product-use CO2 emissions intensity (Scope 3 category 11) by FYE March 2031 vs FYE March 2020: motorcycles 15.0%, automobiles 13.6%, power products 13.4%.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2031, "value": 13.6, "unit": "% reduction (automobiles)" }, "validation": "self_declared", "source": "honda-esg-2026", "page": "PDF pp.21, 29", "note": "Revised down from 34.0% / 27.2% / 28.2% (PDF p.21). Set with reference to the SBTi Sectoral Decarbonization Approach; not stated as validated." },
+    { "id": "honda-water-2031", "category": "water", "type": "absolute", "description": "Reduce industrial water withdrawal 12% by FYE March 2031 vs FYE March 2020.", "baseline": { "year": 2020 }, "target": { "year": 2031, "value": 12, "unit": "% reduction" }, "validation": "self_declared", "source": "honda-esg-2026", "page": "PDF p.21" },
+    { "id": "honda-waste-2031", "category": "waste", "type": "absolute", "description": "Reduce industrial waste sent to incineration and landfill 20% by FYE March 2031 vs FYE March 2020.", "baseline": { "year": 2020 }, "target": { "year": 2031, "value": 20, "unit": "% reduction" }, "validation": "self_declared", "source": "honda-esg-2026", "page": "PDF pp.21, 67" },
+    { "id": "honda-cn-2050", "category": "emissions", "type": "net_zero", "description": "Carbon neutrality across all products and corporate activities involving Honda by 2050.", "target": { "year": 2050 }, "validation": "self_declared", "source": "honda-esg-2026", "page": "PDF p.18" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "honda-esg-2026", "page": "PDF pp.4, 203" },
+    { "name": "TCFD", "source": "honda-esg-2026", "page": "PDF pp.4, 40" },
+    { "name": "SSBJ", "detail": "Listed as a reference guideline", "source": "honda-esg-2026", "page": "PDF p.4" },
+    { "name": "ESRS", "detail": "Listed as a reference guideline", "source": "honda-esg-2026", "page": "PDF p.4" },
+    { "name": "TNFD", "detail": "Listed as a reference guideline", "source": "honda-esg-2026", "page": "PDF p.4" }
+  ],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2026, "kind": "ambiguous", "description": "Renewable electricity is reported as 2,830 GWh on p.25 ('including self-consumption and procurement') but 1,950 GWh ('Amount of renewable electricity utilized') plus 134 GWh self-consumed on p.35. The figures are not reconciled, and no total electricity consumption is printed, so no share is recorded. A person should check which figure is the group total.", "source": "honda-esg-2026", "page": "PDF pp.25, 35" },
+    { "metric": "au_electrified_sales", "year": 2026, "kind": "missing", "description": "No BEV or electrified unit sales in the ESG Report 2026. Honda's integrated report (Honda Report) or Form 20-F may give powertrain sales; not downloaded because only the ESG report or regulator filing was in scope and they were not searched.", "source": "honda-esg-2026" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Prior-year Scope 3 (categories 1, 3, 4, 5, 9, 10, 11, 12, 13, 15) restated after scope and method changes in FYE March 2026. The 2025 value recorded is the restated figure from the 2026 report.", "source": "honda-esg-2026", "page": "PDF p.34" },
+    { "kind": "ambiguous", "description": "'Total CO2 emissions from corporate activities' (2.45 Mt-CO2e for FYE March 2026, target-tracking table, p.30) differs from Scope 1 + Scope 2 market-based (1.93 Mt-CO2e, p.32), although the target is defined on Scope 1 and 2 (market-based). The report does not explain the difference; a person should check it.", "source": "honda-esg-2026", "page": "PDF pp.30, 32" }
+  ],
+  "comparabilityNotes": ["Honda labels its April–March year by the year it ends: '2026' = April 2025 to March 2026, the same period Toyota stores as 2025.", "Honda has a large motorcycle business (and power products, marine and aircraft) alongside automobiles. Scope 3, energy, water and waste cover all businesses, so intensity and Scope 3 category 11 comparisons with car-only peers are not like-for-like.", "GHG is published in million t-CO2e rounded to three significant digits (Scope 1/2) or two decimals (Scope 3), so small categories show as 0.00.", "Scope 3 category 11 method changed in FYE March 2026 (near-100% sales coverage, IEA MoMo assumptions); prior years were restated in the same report."]
+}

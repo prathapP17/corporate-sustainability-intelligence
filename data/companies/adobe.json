@@ -1,0 +1,110 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "adobe",
+    "name": "Adobe",
+    "legalName": "Adobe Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "ADBE" }
+    ],
+    "hq": {
+      "city": "San Jose",
+      "country": "United States",
+      "lat": 37.34,
+      "lon": -121.89
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Application Software",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "11-28",
+      "labelConvention": "end_year",
+      "note": "52/53-week fiscal year ending on the Friday closest to 30 November. FY2025 = 30 Nov 2024 to 28 Nov 2025 (GHG verification opinion p.2; CDP 2026 response 1.4, PDF p.4). FY2024 = 2 Dec 2023 to 29 Nov 2024 (CSR Metrics and Indicators 2024, PDF p.2)."
+    },
+    "website": "https://www.adobe.com",
+    "sustainabilityPage": "https://www.adobe.com/corporate-responsibility/corporate-responsibility-reports.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "FY2025 values from the Apex FY2025 GHG verification opinion (Scope 1, 2, 3 categories, % renewable electricity) and Adobe's own 2026 CDP Climate Change questionnaire response published on adobe.com (energy, water, Scope 3 total, targets). No FY2025 CSR metrics table was published on Adobe's reports page as of 2026-12-03, so FY2024 values (including waste) come from the CSR Metrics and Indicators 2024 data tables (PDF pp.12-15).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "adobe-cdp-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Apex Companies, LLC",
+      "scope": "ISO 14064-3 limited-assurance verification of FY2025 Scope 1, Scope 2 (location and market), Scope 3 categories 1, 2, 3, 4, 6, 7 and percent renewable electricity."
+    }
+  },
+  "sources": [
+    { "id": "adobe-ghg-verification-fy2025", "organisation": "Apex Companies, LLC for Adobe Inc.", "title": "Verification Opinion Declaration: Greenhouse Gas Emissions and Renewable Electricity, FY2025", "type": "assurance_statement", "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-fy2025-ghg-verification-opinion.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "4 pages, dated 15 June 2026. Published on Adobe's corporate responsibility reports page. curl got an Akamai 403; copy obtained with WebFetch." },
+    { "id": "adobe-cdp-2026", "organisation": "Adobe Inc.", "title": "CDP Corporate Questionnaire 2026 (Adobe response, FY2025 data)", "type": "other", "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-2026-cdp-final.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Adobe's own CDP response export, published on adobe.com. 278 pages; printed page = PDF page - 1. Numbers are unformatted (e.g. 205191.18). Reporting year ends 11/28/2025. curl got an Akamai 403; copy obtained with WebFetch." },
+    { "id": "adobe-csr-2024", "organisation": "Adobe Inc.", "title": "Adobe Corporate Social Responsibility Metrics and Indicators 2024", "type": "esg_data_book", "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-csr-report-2024.pdf", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "GRI/SASB data tables with FY2024, FY2023, FY2022 columns; environmental tables on PDF pp.12-15. curl got an Akamai 403; copy obtained with WebFetch." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "other", "source": "adobe-cdp-2026", "assurance": { "level": "limited", "provider": "Apex Companies, LLC", "scope": "Scope 1, 2, Scope 3 categories 1, 2, 3, 4, 6, 7 and percent renewable electricity (ISO 14064-3). Energy and water are not covered." } },
+    { "year": 2024, "type": "esg_data_book", "source": "adobe-csr-2024", "assurance": { "level": "not_stated", "scope": "Data tables mark Scope 1, 2 and 3 as 'Third party verified' (PDF p.12) without naming the provider or level; the FY2024 verification statement was not reviewed." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 7421, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Scope 1: 7,421 metric tons of CO2 equivalent", "note": "Same value in CDP 2026 response 7.6 (PDF p.102)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 7218, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated", "scope": "Marked 'Third party verified'." }, "reportedWording": "Scope 1 GHG emissions [tonnes CO2e] | 7,218" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 56105, "unit": "tCO2e", "scope2Method": "location", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Scope 2 (Location-Based): 56,105 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 63296, "unit": "tCO2e", "scope2Method": "location", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated", "scope": "Marked 'Third party verified'." }, "reportedWording": "Scope 2 GHG emissions, location-based [tonnes CO2e] | 63,296" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 3119, "unit": "tCO2e", "scope2Method": "market", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Scope 2 (Market-Based): 3,119 metric tons of CO2 equivalent", "note": "Fall from FY2024 reflects reaching 100% renewable electricity in FY2025, including unbundled RECs (CDP 7.54.1, PDF p.246)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 19602, "unit": "tCO2e", "scope2Method": "market", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated", "scope": "Marked 'Third party verified'." }, "reportedWording": "Scope 2 GHG emissions, market-based [tonnes CO2e] | 19,602" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 530830, "unit": "tCO2e", "page": "PDF p.237", "reportedWording": "Total Scope 3 emissions in reporting year covered by target (metric tons CO2e) | 530830.000", "note": "Printed in CDP 7.53.1 for target Abs 4, which covers global Scope 1, 2 and 3 'with no exclusions' (PDF p.237). It equals the six verified categories (1, 2, 3, 4, 6, 7); CDP 7.8 marks all other categories as not relevant (PDF pp.106-112). Same category set as the FY2024 CSR total." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 496591, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated", "scope": "Marked 'Third party verified'." }, "reportedWording": "Scope 3 GHG emissions [tonnes CO2e] | 496,591", "note": "Categories 1, 2, 3, 4, 6, 7." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 446829, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Purchased Goods & Services: 446,829 metric tons of CO2 equivalent", "note": "Verified value, also used in CDP 7.53.1 (PDF p.236). CDP 7.8 gives 447,575 (PDF p.103)." },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 19140, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Capital Goods: 19,140 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 9534, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Fuel- and Energy-Related Activities: 9,534 metric tons of CO2 equivalent", "note": "Excludes upstream electricity generation for US and UK facilities and well-to-tank emissions from mobile fuels." },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 555, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Upstream Transportation and Distribution: 555 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 42127, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Business Travel: 42,127 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 12645, "unit": "tCO2e", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Employee Commuting: 12,645 metric tons of CO2 equivalent" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 409284, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 1 GHG emissions, purchased goods & services [tonnes CO2e] | 409,284" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 14548, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 2 GHG emissions, capital goods [tonnes CO2e] | 14,548" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 10984, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 3 GHG emissions, FERA [tonnes CO2e] | 10,984" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 472, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 4 GHG emissions, upstream transportation & distribution [tonnes CO2e] | 472" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 49260, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 6 GHG emissions, business travel [tonnes CO2e] | 49,260" },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 12043, "unit": "tCO2e", "source": "adobe-csr-2024", "page": "PDF p.12", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Category 7 GHG emissions, employee commuting [tonnes CO2e] | 12,043" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 205191.18, "unit": "MWh", "page": "PDF p.148", "assurance": { "level": "not_stated", "scope": "Energy is not in the scope of the Apex verification." }, "reportedWording": "Total (renewable + non-renewable) MWh | 205191.18", "note": "CDP 7.30.1 'Total energy consumption' row (starts PDF p.147): fuel 28,647.57 + purchased electricity 175,948.64 + self-generated renewable 593.82 MWh." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 228700, "unit": "MWh", "source": "adobe-csr-2024", "page": "PDF p.13", "consolidation": "not_stated", "assurance": { "level": "not_stated" }, "reportedWording": "Total energy consumption [MWh] | 228,700" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 100, "unit": "%", "source": "adobe-ghg-verification-fy2025", "page": "PDF p.1", "reportedWording": "Percent Renewable Electricity: 100% of total electricity consumption", "note": "Includes unbundled RECs (17%) and other instruments (CDP 7.54.1.22, PDF p.246). CDP 7.30.1 classifies 148,082.81 of 175,948.64 MWh purchased electricity as renewable (PDF p.147), which would be about 84%." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 373.2, "unit": "ML", "page": "PDF p.262", "coverage": "17 of 65 facilities with primary water data (major offices and the owned data center); other facilities excluded (CDP 9.1.1, PDF p.256)", "assurance": { "level": "not_stated", "scope": "Water is not in the scope of the Apex verification." }, "reportedWording": "Total withdrawals | (9.2.2.1) Volume (megaliters) | 373.2" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 363413, "unit": "m3", "source": "adobe-csr-2024", "page": "PDF p.15", "consolidation": "not_stated", "coverage": "U.S. & India owned and/or managed facilities", "assurance": { "level": "not_stated" }, "reportedWording": "Total water withdrawn – U.S. & India owned and/or managed facilities [Cubic Meters] | 363,413" },
+    { "metric": "water_consumption", "year": 2025, "state": "not_disclosed", "page": "PDF p.264", "note": "CDP 9.2.2 enters 0 for total consumption but states Adobe does not monitor water consumption volume (PDF pp.264-265); not recorded as zero." },
+    { "metric": "waste_total", "year": 2025, "state": "not_found", "note": "No FY2025 waste figure in the 2026 CDP response or the verification opinion; Adobe's reports page listed no FY2025 CSR metrics table as of 2026-12-03. FY2024 value below." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 2035, "unit": "t", "source": "adobe-csr-2024", "page": "PDF p.15", "consolidation": "not_stated", "coverage": "Operational waste from Adobe-owned buildings and buildings with a long-term lease", "assurance": { "level": "not_stated" }, "reportedWording": "Total waste generated [metric tons] | 2,035" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "note": "No FY2025 diversion rate in the 2026 CDP response (the 'approximately 85%' at PDF p.97 is base-year methodology text)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 83, "unit": "%", "source": "adobe-csr-2024", "page": "PDF p.15", "consolidation": "not_stated", "coverage": "Operational waste from Adobe-owned buildings and buildings with a long-term lease", "assurance": { "level": "not_stated" }, "reportedWording": "Waste Diversion Rate [% of total] | 83%" },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "not_found", "note": "No PUE in the 2026 CDP response (searched 'PUE', 'power usage') or the verification opinion." },
+    { "metric": "sw_datacenter_pue", "year": 2024, "state": "not_found", "source": "adobe-csr-2024", "note": "The CSR 2024 data-centre table (PDF p.14) gives Hillsboro and colocation emissions and electricity but no PUE." }
+  ],
+  "targets": [
+    { "id": "adobe-s12-42pct-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 (market-based) GHG emissions 42% by FY2030 from a FY2022 base year (CDP target Abs 1). CDP reports it as achieved in FY2025.", "scopes": ["1", "2"], "baseline": { "year": 2022, "value": 29504, "unit": "tCO2e" }, "target": { "year": 2030, "value": 42, "unit": "%" }, "latest": { "year": 2025, "value": 10540, "unit": "tCO2e" }, "validation": "sbti_validated", "source": "adobe-cdp-2026", "page": "PDF pp.219-223" },
+    { "id": "adobe-s3-intensity-52pct-2030", "category": "emissions", "type": "intensity", "description": "Reduce Scope 3 emissions 52% per $ million gross profit by FY2030 from a FY2022 base year (CDP target Int 1).", "scopes": ["3"], "baseline": { "year": 2022 }, "target": { "year": 2030, "value": 52, "unit": "%" }, "validation": "sbti_validated", "source": "adobe-cdp-2026", "page": "PDF pp.238-243" },
+    { "id": "adobe-s123-90pct-2050", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1, 2 and 3 GHG emissions 90% by FY2050 from a FY2022 base year (CDP target Abs 4, long-term SBT).", "scopes": ["1", "2", "3"], "baseline": { "year": 2022, "value": 485870, "unit": "tCO2e" }, "target": { "year": 2050, "value": 90, "unit": "%" }, "latest": { "year": 2025, "value": 541370, "unit": "tCO2e" }, "validation": "sbti_validated", "source": "adobe-cdp-2026", "page": "PDF pp.231-238" },
+    { "id": "adobe-net-zero-2050", "category": "emissions", "type": "net_zero", "description": "Net-zero across Scopes 1, 2 and 3 by FY2050 (CDP target NZ1), linked to targets Abs 1, Abs 4 and Int 1.", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "sbti_validated", "source": "adobe-cdp-2026", "page": "PDF pp.247-249" },
+    { "id": "adobe-re100-2025", "category": "energy", "type": "increase_to", "description": "100% renewable electricity for owned and leased workplaces and managed colocation data centres by FY2025 (RE100); reported as achieved.", "baseline": { "year": 2018, "value": 9.4, "unit": "%" }, "target": { "year": 2025, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 100, "unit": "%" }, "validation": "not_stated", "source": "adobe-cdp-2026", "page": "PDF pp.244-246" }
+  ],
+  "frameworks": [
+    { "name": "CDP", "detail": "CDP Climate Change questionnaire 2026 response published on adobe.com", "source": "adobe-cdp-2026", "page": "PDF p.1" },
+    { "name": "GRI", "detail": "Data tables indexed to GRI disclosures", "source": "adobe-csr-2024", "page": "PDF p.12" },
+    { "name": "SASB", "detail": "Data tables indexed to SASB TC-SI-130a.1 and 130a.2", "source": "adobe-csr-2024", "page": "PDF p.13" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c1", "year": 2025, "kind": "ambiguous", "description": "Category 1 is 446,829 tCO2e in the verification opinion and CDP 7.53.1 (PDF p.236) but 447,575 tCO2e in CDP 7.8 (PDF p.103). The verified value is used.", "source": "adobe-cdp-2026", "page": "PDF p.103" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "ambiguous", "description": "No standalone FY2025 Scope 3 total in CDP 7.8 or the verification opinion; the 530,830 tCO2e total is the 'Total Scope 3 emissions in reporting year covered by target' for the Abs 4 target, which Adobe says covers all Scope 3 with no exclusions. A reviewer should confirm.", "source": "adobe-cdp-2026", "page": "PDF p.237" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The verified 100% includes unbundled RECs; CDP 7.30.1 counts 148,082.81 of 175,948.64 MWh purchased electricity as renewable (about 84%).", "source": "adobe-cdp-2026", "page": "PDF p.147" },
+    { "metric": "renewable_electricity_share", "year": 2024, "kind": "missing", "description": "CSR 2024 prints renewable electricity only as a share of total energy consumption (74%), not of electricity, so no FY2024 value is recorded.", "source": "adobe-csr-2024", "page": "PDF p.13" },
+    { "metric": "waste_total", "year": 2025, "kind": "missing", "description": "No FY2025 waste data in the documents available on 2026-12-03 (CDP 2026 response, FY2025 verification opinion). The FY2025 CSR metrics table, if published later, should be added.", "source": "adobe-cdp-2026" },
+    { "metric": "water_withdrawal", "kind": "boundary_mismatch", "description": "FY2025 water withdrawal (CDP) covers 17 of 65 facilities; FY2024 (CSR) covers U.S. & India owned and/or managed facilities. The two years may not be like-for-like.", "source": "adobe-cdp-2026", "page": "PDF p.256" }
+  ],
+  "comparabilityNotes": ["FY2025 values come from the CDP response and the Apex verification opinion; FY2024 values from the CSR 2024 data tables. No FY2025 CSR data table was available.", "Scope 3 covers categories 1, 2, 3, 4, 6 and 7 only; Adobe treats all other categories (including use of sold products) as not relevant.", "Market-based Scope 2 and the 100% renewable electricity figure rely partly on unbundled RECs.", "Water withdrawal covers only facilities with primary water data and is not an all-site figure."]
+}

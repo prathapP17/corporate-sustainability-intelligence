@@ -1,0 +1,111 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "legalName": "Volkswagen AG",
+    "listings": [
+      { "exchange": "XETRA", "ticker": "VOW" },
+      { "exchange": "XETRA", "ticker": "VOW3" }
+    ],
+    "hq": {
+      "city": "Wolfsburg",
+      "country": "Germany",
+      "lat": 52.42,
+      "lon": 10.79
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year: the 2025 Sustainability Report covers fiscal year 1 January to 31 December 2025."
+    },
+    "website": "https://www.volkswagen-group.com",
+    "sustainabilityPage": "https://www.volkswagen-group.com/en/sustainability-15772"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Sustainability Report 2025 (combined non-financial statement under ESRS, part of the Annual Report 2025): energy PDF p.60, Scope 1/2 PDF p.62, Scope 3 PDF p.63, total GHG PDF p.69, renewable electricity share PDF p.54, water PDF p.92, waste PDF p.120. BEV deliveries from the Annual Report 2025 web page 'Deliveries' (Group Management Report). Listings (VOW ordinary, VOW3 preferred) from the Annual Report 2025 'Share key figures' web page. Assurance from the auditor's report on the Sustainability Report (EY, limited assurance).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "vw-sr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "EY GmbH & Co. KG Wirtschaftsprüfungsgesellschaft",
+      "scope": "Sustainability statement as a whole, ISAE 3000 (Revised), fiscal year 2025"
+    }
+  },
+  "sources": [
+    { "id": "vw-sr-2025", "organisation": "Volkswagen AG", "title": "Sustainability Report 2025 (combined non-financial statement of the Volkswagen Group and Volkswagen AG, Annual Report 2025)", "type": "annual_report", "url": "https://annualreport2025.volkswagen-group.com/_assets/downloads/esrs-sustainability-report-vw-ar25.pdf", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "243-page extract of the Annual Report 2025. Printed page = PDF page + 210 (printed p.272 = PDF p.62). Citations use PDF pages. Tables show two columns per year: 'Volkswagen Group' (consolidated companies) and 'Companies with operational control' (mainly the Chinese vehicle and component joint ventures, PDF pp.2-3). Units printed as 'million tonnes of CO2e' are recorded as MtCO2e and 'million MWh' as TWh (label mapping, values unchanged)." },
+    { "id": "vw-ar-2025-deliveries", "organisation": "Volkswagen AG", "title": "Annual Report 2025, Group Management Report > Business Development > Deliveries (web page)", "type": "annual_report", "url": "https://annualreport2025.volkswagen-group.com/group-management-report/business-development/deliveries.html", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Read online; no local copy saved (download authorisation covered the sustainability report only)." },
+    { "id": "vw-assurance-2025", "organisation": "EY GmbH & Co. KG Wirtschaftsprüfungsgesellschaft", "title": "Auditor's report on the Sustainability Report 2025 (web page, Annual Report 2025 Notes)", "type": "assurance_statement", "url": "https://annualreport2025.volkswagen-group.com/notes/auditors-report-on-the-sustainability-report.html", "accessed": "2026-12-03", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Limited assurance (ISAE 3000 Revised) on the sustainability statement; reasonable assurance on EU Taxonomy disclosures and the Decarbonization Index (DCI) and base-year recalculation disclosures. Signed Hanover, 6 March 2026." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "vw-sr-2025", "assurance": { "level": "limited", "provider": "EY GmbH & Co. KG Wirtschaftsprüfungsgesellschaft", "scope": "Sustainability statement in the group management report, fiscal year 2025 (ISAE 3000 Revised); reasonable assurance only for EU Taxonomy and DCI/base-year recalculation disclosures. Source: vw-assurance-2025." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 2.7, "unit": "MtCO2e", "page": "p.272 (PDF p.62)", "reportedWording": "Total Scope 1 GHG emissions of Volkswagen | Group & companies with operational control | million tonnes of CO2e | 2.7 | 3.3", "note": "Volkswagen Group 2.4 + companies with operational control 0.3 Mt (printed total). Includes TRATON GROUP (0.2) and Everllence (0.05)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 3.3, "unit": "MtCO2e", "page": "p.272 (PDF p.62)" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 4, "unit": "MtCO2e", "scope2Method": "location", "page": "p.272 (PDF p.62)", "reportedWording": "Total Scope 2 GHG emissions (location-based) of Volks- | wagen Group & companies with operational control | million tonnes of CO2e | 4.0 | 4.2" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 4.2, "unit": "MtCO2e", "scope2Method": "location", "page": "p.272 (PDF p.62)" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 0.9, "unit": "MtCO2e", "scope2Method": "market", "page": "p.272 (PDF p.62)", "reportedWording": "Total Scope 2 GHG emissions (market-based) of Volks- | wagen Group & companies with operational control | million tonnes of CO2e | 0.9 | 1.1" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 1.1, "unit": "MtCO2e", "scope2Method": "market", "page": "p.272 (PDF p.62)" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 883.74, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "reportedWording": "Total | 883.74 | 824.00 (812.01)", "note": "Volkswagen Group including the Chinese joint ventures. MAN light commercial vehicles are counted in both the Passenger Cars and Commercial Vehicles business areas (double counting to be removed in the next report, PDF pp.62-63). Power Engineering (Everllence) rose from 50.16 to 178.71 Mt, mostly category 11." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 824, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "note": "Recalculated figure from the 2025 report; originally 812.01 Mt (in brackets)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 104.44, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 8.33, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 1.29, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 6.73, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "note": "Includes category 9 (downstream transportation and distribution)." },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 1.64, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.22, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.31, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0.18, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "p.273 (PDF p.63)", "note": "Printed as 'Included in Category 4'." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "note": "Commercial Vehicles only; for Passenger Cars and LCVs 'Included in Scope 1'; Power Engineering 'Not material'." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 752.57, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "note": "Well-to-wheel use-phase emissions; 85.2% of Scope 3." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 0.91, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 4.42, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 2.49, "unit": "MtCO2e", "page": "p.273 (PDF p.63)" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 0.01, "unit": "MtCO2e", "page": "p.273 (PDF p.63)", "note": "Reported for the Commercial Vehicles business area only (PDF p.62)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 24.3, "unit": "TWh", "page": "p.270 (PDF p.60)", "reportedWording": "Total energy consumption of Volkswagen Group & companies with | operational control | million MWh | 24.3 | 24.6", "note": "Printed as 24.3 million MWh. Volkswagen Group 19.2 + companies with operational control 5.1." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 24.6, "unit": "TWh", "page": "p.270 (PDF p.60)" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 74.5, "unit": "%", "boundary": "not_stated", "page": "p.264 (PDF p.54)", "reportedWording": "In 2025, around 74.5 (66.9)% of total global electricity consumption was accounted for by electricity from", "note": "Share of total global electricity consumption from renewable sources. The report does not say whether the companies with operational control (Chinese JVs) are included." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 66.9, "unit": "%", "boundary": "not_stated", "page": "p.264 (PDF p.54)" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 31.5, "unit": "million m3", "status": "derived", "page": "p.302 (PDF p.92)", "assurance": { "level": "none", "scope": "Footnote 2: provided voluntarily and not externally validated" }, "note": "Derived: Volkswagen Group 19.9 + companies with operational control 11.6 million m³ ('Total water withdrawals'); no combined total is printed." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 34.4, "unit": "million m3", "status": "derived", "page": "p.302 (PDF p.92)", "assurance": { "level": "none", "scope": "Footnote 2: provided voluntarily and not externally validated" }, "note": "Derived: Volkswagen Group 21.2 + companies with operational control 13.2 million m³." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 12.4, "unit": "million m3", "status": "derived", "page": "p.302 (PDF p.92)", "note": "Derived: Volkswagen Group 7.5 + companies with operational control 4.9 million m³ ('Total water consumption'); no combined total is printed." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 12.7, "unit": "million m3", "status": "derived", "page": "p.302 (PDF p.92)", "note": "Derived: 7.7 + 5.0 million m³; 2024 figures corrected in the 2025 report (footnote 1)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 3084812, "unit": "t", "status": "derived", "page": "p.330 (PDF p.120)", "note": "Derived: 'Total waste' Volkswagen Group 2,547,290 t + companies with operational control 537,522 t; no combined total is printed. Contains estimated values (footnote 1)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 2931416, "unit": "t", "status": "derived", "page": "p.330 (PDF p.120)", "note": "Derived: 2,357,654 + 573,762 t." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 92.8, "unit": "%", "status": "derived", "page": "p.330 (PDF p.120)", "note": "Derived: 'Total waste for recovery' (2,337,130 + 524,455 t) ÷ total waste (3,084,812 t) = 92.8%. Recovery includes preparation for reuse, recycling and other recovery operations; incineration is reported under disposal." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "disclosed", "value": 983120, "unit": "units", "source": "vw-ar-2025-deliveries", "page": "Deliveries web page, 'Volkswagen Group deliveries' text and table", "reportedWording": "we handed over 983,120 all-electric vehicles (including heavy commercial vehicles) to customers worldwide in the reporting year", "note": "Deliveries to customers (not sales), including heavy commercial vehicles; 10.9% (8.2%) of Group deliveries of 8,983,900 (also stated in the Sustainability Report, PDF p.9)." },
+    { "metric": "au_bev_sales", "year": 2024, "state": "disclosed", "value": 744571, "unit": "units", "source": "vw-ar-2025-deliveries", "page": "Deliveries web page, table 'Volkswagen Group deliveries'" },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "disclosed", "value": 1411100, "unit": "units", "status": "derived", "source": "vw-ar-2025-deliveries", "page": "Deliveries web page, 'Volkswagen Group deliveries' text", "note": "Derived: BEV deliveries 983,120 + plug-in hybrid deliveries 427,980. Consistent with the printed electrified share of 15.7% of 8,983,900 Group deliveries; the page does not print an absolute electrified total or say whether other hybrids are included." }
+  ],
+  "targets": [
+    { "id": "vw-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions in production 50.4% worldwide by 2030 vs 2018 (market-based).", "scopes": ["1", "2"], "baseline": { "year": 2018, "value": 9.03, "unit": "MtCO2e" }, "target": { "year": 2030, "value": 50.4, "unit": "% reduction" }, "latest": { "year": 2025, "value": 60, "unit": "% reduction" }, "validation": "sbti_validated", "source": "vw-sr-2025", "page": "p.257 (PDF p.47)", "note": "Report: in line with the SBTi 1.5°C pathway 'and was also validated by the SBTi'. Met ahead of time in 2024." },
+    { "id": "vw-cat11-2030", "category": "emissions", "type": "intensity", "description": "Reduce use-phase (Scope 3 category 11) CO2e emissions of passenger cars and light commercial vehicles 30% from 2018 to 2030 (baseline 191.5 gCO2e per vehicle-km).", "scopes": ["3"], "baseline": { "year": 2018, "value": 191.5, "unit": "gCO2e/vkm" }, "target": { "year": 2030, "value": 30, "unit": "% reduction" }, "validation": "sbti_validated", "source": "vw-sr-2025", "page": "p.258 (PDF p.48)", "note": "Report: the SBTi 'confirmed' the target as in line with limiting warming to 2°C (well below 1.5°C ambition)." },
+    { "id": "vw-netzero-2050", "category": "emissions", "type": "net_zero", "description": "Net carbon-neutral company by 2050; net carbon-neutral production (Scope 1 and 2) by 2040.", "target": { "year": 2050 }, "validation": "self_declared", "source": "vw-sr-2025", "page": "p.252 (PDF p.42)" },
+    { "id": "vw-re-purchased-2030", "category": "energy", "type": "increase_to", "description": "100% of externally purchased electricity for plants worldwide (except China) from renewable sources by 2030; China: 100% carbon-neutral electricity by 2030.", "baseline": { "year": 2020, "value": 90.9, "unit": "%" }, "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 95, "unit": "%" }, "validation": "self_declared", "source": "vw-sr-2025", "page": "p.258 (PDF p.48)" },
+    { "id": "vw-re-generation-2030", "category": "energy", "type": "increase_to", "description": "Generate 1.2 million MWh of renewable electricity per year at or near own production sites by 2030.", "baseline": { "year": 2020, "value": 200000, "unit": "MWh" }, "target": { "year": 2030, "value": 1200000, "unit": "MWh" }, "latest": { "year": 2025, "value": 608720, "unit": "MWh" }, "validation": "self_declared", "source": "vw-sr-2025", "page": "p.258 (PDF p.48)" },
+    { "id": "vw-water-2035", "category": "water", "type": "absolute", "description": "Reduce water withdrawal at production sites (excluding TRATON GROUP and Everllence) 30% on average by 2035 vs 2018; up to 40% at water-stress hot-spot sites.", "baseline": { "year": 2018, "value": 45.6, "unit": "million m3" }, "target": { "year": 2035, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 29.7, "unit": "million m3" }, "validation": "self_declared", "source": "vw-sr-2025", "page": "p.298 (PDF p.88)" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "detail": "ESRS applied in full as the framework for the combined non-financial statement (HGB s.315c).", "source": "vw-sr-2025", "page": "p.212 (PDF p.2)" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "other", "description": "No combined water total is printed: water withdrawal, water consumption and waste are recorded as derived sums of the 'Volkswagen Group' and 'Companies with operational control' columns, so the boundary matches the printed combined GHG and energy totals. Water withdrawal data is voluntary and not externally validated (footnote 2).", "source": "vw-sr-2025", "page": "PDF pp.92, 120" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The 74.5% share of 'total global electricity consumption' does not state whether the companies with operational control (Chinese JVs) are included; the energy table gives no total electricity figure to check it against.", "source": "vw-sr-2025", "page": "PDF p.54" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Scope 3 counts MAN light commercial vehicles in two business areas (double counting acknowledged, to be removed in the next report). The Power Engineering (Everllence) contribution rose from 50.16 to 178.71 Mt without a restatement of the prior year.", "source": "vw-sr-2025", "page": "PDF pp.62-63" }
+  ],
+  "comparabilityNotes": ["GHG, energy, water and waste combine the consolidated 'Volkswagen Group' with 'companies with operational control' (mainly the Chinese vehicle and component JVs). GHG and energy totals are printed; water and waste totals are derived sums of the two columns.", "Group figures include TRATON GROUP (trucks and buses) and Everllence (power engineering), which most car-maker peers do not have.", "Scope 1 and 2 are printed only to 0.1 MtCO2e precision.", "BEV and electrified figures are deliveries to customers including heavy commercial vehicles, not wholesale sales."]
+}

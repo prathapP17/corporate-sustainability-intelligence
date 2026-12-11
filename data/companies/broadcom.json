@@ -1,0 +1,99 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "legalName": "Broadcom Inc.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "AVGO" }
+    ],
+    "hq": {
+      "city": "Palo Alto",
+      "country": "United States",
+      "lat": 37.44,
+      "lon": -122.14
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Semiconductors",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"],
+      "classificationNote": "Broadcom designs and supplies semiconductor and infrastructure software solutions (including VMware, acquired November 2023). Classified under SASB Semiconductors (TC-SC) as the primary industry; the report also maps to the Software & IT Services (TC-SI) disclosure topics (p.58), which are not used for classification here."
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "11-02",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ended November 2, 2025 (referred to as 2025): 4 Nov 2024 to 2 Nov 2025 (report p.2; GRI 2-3 p.52). Environmental data covers this fiscal year."
+    },
+    "website": "https://www.broadcom.com",
+    "sustainabilityPage": "https://www.broadcom.com/company/corporate-responsibility"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the 2025 Corporate Responsibility Report (published April 2026): pp.13, 18-22 (environment chapter) and p.62-65 (Environmental Metrics appendix, methodology, assurance statement). Water is printed in plain gallons, which has no accepted unit label, so no value is recorded (data gap).",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "broadcom-crr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "broadcom-crr-2025", "organisation": "Broadcom Inc.", "title": "2025 Corporate Responsibility Report (fiscal year ended 2 November 2025)", "type": "sustainability_report", "url": "https://docs.broadcom.com/doc/corporate-responsibility-report", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF page numbers. Energy printed in kWh, fuel/emissions in tCO2e, waste in short tons, water in gallons." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "broadcom-crr-2025", "assurance": { "level": "limited", "provider": "Apex Companies LLC", "scope": "Scope 1 and Scope 2 GHG emissions only; energy and Scope 3 not third-party verified (p.65)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 44167, "unit": "tCO2e", "page": "PDF p.19", "assurance": { "level": "limited", "provider": "Apex Companies LLC", "scope": "Scope 1 and 2 GHG emissions" }, "reportedWording": "Total Scope 1 Emissions | 44,167" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 53649, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 1 Emissions | 44,167 | 53,649 | 58,764" },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 58764, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Scope 1 Emissions | 44,167 | 53,649 | 58,764" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 135985, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.19", "assurance": { "level": "limited", "provider": "Apex Companies LLC", "scope": "Scope 1 and 2 GHG emissions" }, "reportedWording": "Total Scope 2 Emissions (market-based) | 135,985" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 166752, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.62", "reportedWording": "Scope 2 Emissions (market-based) | 135,985 | 166,752 | 140,005" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 140005, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.62", "reportedWording": "Scope 2 Emissions (market-based) | 135,985 | 166,752 | 140,005" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 204014, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.19", "assurance": { "level": "limited", "provider": "Apex Companies LLC", "scope": "Scope 1 and 2 GHG emissions" }, "reportedWording": "Total Scope 2 Emissions (location-based) | 204,014" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 247381, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.62", "reportedWording": "Scope 2 Emissions (location-based) | 204,014 | 247,381 | 186,061" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 186061, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.62", "reportedWording": "Scope 2 Emissions (location-based) | 204,014 | 247,381 | 186,061" },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "disclosed", "value": 16440, "unit": "tCO2e", "page": "PDF p.19", "assurance": { "level": "limited", "provider": "Apex Companies LLC", "scope": "Scope 1 and 2 GHG emissions" }, "reportedWording": "PFCs and Process Gas | 16,440", "note": "Scope 1 line 'PFCs and Process Gas' (includes other process gases)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 2909646, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Total Reported Scope 3 Emissions | 2,909,646", "note": "Printed total of the categories Broadcom has calculated; categories 11, 13 and 14 are not reported, so the total is partial." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 2410880, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Total Reported Scope 3 Emissions | 2,909,646 | 2,410,880 | 1,847,962", "note": "Partial total of calculated categories." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 1847962, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Total Reported Scope 3 Emissions | 2,909,646 | 2,410,880 | 1,847,962", "note": "Partial total; several categories 'Not calculated' in 2023, so not comparable with 2025." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2716442, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 1: Purchased Goods and Services | 2,716,442" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 51813, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 2: Capital Goods | 51,813" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 27646, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 3: Fuel- and Energy-Related Activities | 27,646" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 34730, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 4: Upstream Transportation and Distribution | 34,730" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 6653, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 5: Waste Generated in Operations | 6,653" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 17123, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 6: Business Travel | 17,123" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 21436, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 7: Employee Commuting | 21,436" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 827, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 8: Upstream Leased Assets | 827" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 16463, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 9: Downstream Transportation and Distribution | 16,463" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 13812, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 10: Processing of Sold Products | 13,812" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 764, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 12: End-of-life Treatment of Sold Products | 764" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 1936, "unit": "tCO2e", "page": "PDF p.62", "reportedWording": "Category 15: Investments | 1,936" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 640515091, "unit": "kWh", "page": "PDF p.18", "reportedWording": "Total Energy Consumption | 640,515,091", "note": "Electricity 507,830,959 + natural gas 120,231,448 + other fuels 12,452,685 kWh. Not third-party verified (p.65)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 42, "unit": "%", "page": "PDF p.13", "reportedWording": "42% | ... Of total electricity consumption | ... from renewable energy sources", "note": "Highlight panel: '42% of total electricity consumption from renewable energy sources in 2025'; the text extraction interleaves the panel columns." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 527014144, "unit": "gallons", "page": "PDF p.64", "reportedWording": "Total Water Withdrawn* | 527,014,144 | 554,647,230 | 515,791,697", "note": "Printed in gallons (US); partly estimated from facility averages per the report's footnote." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 554647230, "unit": "gallons", "page": "PDF p.64", "reportedWording": "Total Water Withdrawn* | 527,014,144 | 554,647,230 | 515,791,697", "note": "Printed in gallons (US); partly estimated from facility averages per the report's footnote." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 515791697, "unit": "gallons", "page": "PDF p.64", "reportedWording": "Total Water Withdrawn* | 527,014,144 | 554,647,230 | 515,791,697", "note": "Printed in gallons (US); partly estimated from facility averages per the report's footnote." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 14709, "unit": "short tons", "page": "PDF p.22", "reportedWording": "Total Waste Generated | 14,709", "note": "Non-hazardous waste, global offices and manufacturing facilities (estimated in part). Hazardous/industrial process waste (5,083 short tons) and e-scrap (1,477) are shown separately and not added." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 48, "unit": "%", "page": "PDF p.22", "reportedWording": "Diversion Rate | 48%", "note": "Based on waste with known disposal methods (footnote 1)." }
+  ],
+  "targets": [
+    { "id": "broadcom-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and Scope 2 GHG emissions by 38% by 2030 from the 2021 baseline, inclusive of VMware's GHG emissions.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 38, "unit": "% reduction" }, "latest": { "year": 2025, "value": 40, "unit": "% reduction" }, "validation": "not_stated", "source": "broadcom-crr-2025", "page": "PDF p.14", "note": "Report calls it a science-based commitment in line with 1.5 degrees C but does not state SBTi validation. Latest reduction of 40% vs 2021 is on market-based Scope 1+2 (p.13)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "GRI Content Index in the Appendix", "source": "broadcom-crr-2025", "page": "PDF p.2" },
+    { "name": "SASB", "detail": "SASB Content Index incl. Semiconductors (TC-SC) and Software & IT Services (TC-SI)", "source": "broadcom-crr-2025", "page": "PDF p.58" },
+    { "name": "TCFD", "detail": "TCFD Index; first TCFD-aligned climate scenario analysis covering fiscal 2025", "source": "broadcom-crr-2025", "page": "PDF p.2" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "ghg_scope3_c11", "year": 2025, "kind": "missing", "description": "Categories 11 (use of sold products), 13 and 14 are not in the Scope 3 table, which lists only calculated categories; reported Scope 3 total is therefore partial.", "source": "broadcom-crr-2025", "page": "PDF p.62" },
+    { "kind": "other", "description": "Report states Broadcom has not committed to a Net Zero goal at this time.", "source": "broadcom-crr-2025", "page": "PDF p.14" }
+  ],
+  "comparabilityNotes": ["Fiscal year ends around 1 November; 2025 = 4 Nov 2024 to 2 Nov 2025. 2023 data predates the VMware acquisition (closed 22 Nov 2023) in part, so year-on-year comparisons may be affected.", "Only Scope 1 and 2 are limited-assured (Apex); energy, Scope 3, water and waste are not verified, and water and waste are partly estimated from square-footage factors.", "Reported Scope 3 total is partial (categories 11, 13, 14 absent; several categories 'Not calculated' before 2024). Scope 3 categories 1, 2 and 8 are spend-based."]
+}

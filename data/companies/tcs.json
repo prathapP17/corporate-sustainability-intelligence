@@ -1,0 +1,105 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "tcs",
+    "name": "Tata Consultancy Services",
+    "legalName": "Tata Consultancy Services Limited",
+    "listings": [
+      { "exchange": "NSE", "ticker": "TCS" }
+    ],
+    "hq": {
+      "city": "Mumbai",
+      "country": "India",
+      "lat": 18.93,
+      "lon": 72.83
+    },
+    "region": "South Asia",
+    "industry": {
+      "gics": "IT Consulting & Other Services",
+      "sasb": "Software & IT Services (TC-SI)",
+      "sasbCodes": ["TC-SI"]
+    },
+    "peerGroup": "software_it",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "end_year",
+      "note": "Indian fiscal year April–March. The report calls 1 April 2025 – 31 March 2026 'FY 2026' / '2025-26'; stored as 2026."
+    },
+    "website": "https://www.tcs.com",
+    "sustainabilityPage": "https://www.tcs.com/investor-relations/esg/environment"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the BRSR section (Principle 6, PDF pp.133-143) of the Integrated Annual Report 2025-26, which states the BRSR is prepared on a consolidated basis (PDF p.106, item 13). Assurance scope from KPMG statements (PDF pp.153-156, 353-357). The separate IFRS S2 climate-related disclosures FY2025-26 could not be saved locally (tcs.com returns HTTP 403 to curl and WebFetch) and was not used.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "tcs-iar-fy2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "reasonable",
+      "provider": "KPMG Assurance and Consulting Services LLP",
+      "scope": "BRSR Core indicators: energy, water, Scope 1, Scope 2, waste (PDF p.156, Appendix I)"
+    }
+  },
+  "sources": [
+    { "id": "tcs-iar-fy2026", "organisation": "Tata Consultancy Services Limited", "title": "Integrated Annual Report 2025-26 (including the Business Responsibility and Sustainability Report)", "type": "integrated_report", "url": "https://www.ar.tcs.com/files/TCS_Annual_Report_2025-26.pdf", "accessed": "2026-12-03", "reportingYear": 2026, "verificationClass": "primary_document", "notes": "PDF pages in the front section are two-page spreads; from the statutory reports onward PDF page = printed page - 30. Citations use PDF page numbers. Indian number grouping (lakh/crore), e.g. 5,73,872 = 573,872. Energy is printed in megajoules (MJ)." }
+  ],
+  "reports": [
+    { "year": 2026, "type": "integrated_report", "source": "tcs-iar-fy2026", "assurance": { "level": "reasonable", "provider": "KPMG Assurance and Consulting Services LLP", "scope": "Reasonable: BRSR Core (energy, water withdrawal/consumption/discharge, Scope 1, Scope 2, waste). Limited: Scope 3 (P6 L2), water-stress data and GRI 302/303/305/306 indicators (PDF pp.153-157, 353-357)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2026, "state": "disclosed", "value": 22631, "unit": "tCO2e", "page": "p.165 (PDF p.135), P6 Q7", "reportedWording": "Total Scope 1 emissions (Break-up of the GHG into CO , CH , Metric tonnes of CO | 22,631.0 | 20,494.8", "note": "Includes HFC 14,769.0 tCO2e." },
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 20494.8, "unit": "tCO2e", "page": "p.165 (PDF p.135), P6 Q7", "reportedWording": "Total Scope 1 emissions (Break-up of the GHG into CO , CH , Metric tonnes of CO | 22,631.0 | 20,494.8", "note": "Prior-year column of the FY 2026 BRSR." },
+    { "metric": "ghg_scope2_market", "year": 2026, "state": "not_found", "page": "p.166 (PDF p.136), P6 Q7", "note": "The BRSR table gives 'Total Scope 2 emissions' 53,971.0 tCO2e without naming the method; only the location-based figure is labelled. Not recorded as market-based (see data gaps)." },
+    { "metric": "ghg_scope2_location", "year": 2026, "state": "disclosed", "value": 318184, "unit": "tCO2e", "scope2Method": "location", "page": "p.166 (PDF p.136), note to P6 Q7", "reportedWording": "For FY 2026, the total Scope 2 emission (location based) is 3,18,184 tCO e." },
+    { "metric": "ghg_scope3_total", "year": 2026, "state": "disclosed", "value": 573872, "unit": "tCO2e", "page": "p.173 (PDF p.143), P6 leadership Q2", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Total Scope 3 emissions (Break-up of the GHG into CO , | Metric tonnes of CO | 5,73,872 | 5,23,810", "note": "Covers categories 1-7 only." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 523810, "unit": "tCO2e", "page": "p.173 (PDF p.143), P6 leadership Q2", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Total Scope 3 emissions (Break-up of the GHG into CO , | Metric tonnes of CO | 5,73,872 | 5,23,810", "note": "Prior-year column; calculated with the SBTi-aligned methodology applied to both years (footnote 83)." },
+    { "metric": "ghg_scope3_c1", "year": 2026, "state": "disclosed", "value": 72060, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 1 – Purchased goods & services | tCO e | 72,060 | 76,719" },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 76719, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 1 – Purchased goods & services | tCO e | 72,060 | 76,719" },
+    { "metric": "ghg_scope3_c2", "year": 2026, "state": "disclosed", "value": 23147, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 2 – Capital goods | tCO e | 23,147 | 36,796" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 36796, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 2 – Capital goods | tCO e | 23,147 | 36,796" },
+    { "metric": "ghg_scope3_c3", "year": 2026, "state": "disclosed", "value": 84974, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 3 – Fuel and energy related activities (not | tCO e | 84,974 | 30,056", "note": "Nearly triple the FY 2025 value; the report gives no explanation." },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 30056, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 3 – Fuel and energy related activities (not | tCO e | 84,974 | 30,056" },
+    { "metric": "ghg_scope3_c4", "year": 2026, "state": "disclosed", "value": 9092, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 4 – Upstream transportation and distribution | tCO e | 9,092 | 4,276" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 4276, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 4 – Upstream transportation and distribution | tCO e | 9,092 | 4,276" },
+    { "metric": "ghg_scope3_c5", "year": 2026, "state": "disclosed", "value": 1096, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 5 – Waste generated in operations | tCO e | 1,096 | 1,303" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 1303, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 5 – Waste generated in operations | tCO e | 1,096 | 1,303" },
+    { "metric": "ghg_scope3_c6", "year": 2026, "state": "disclosed", "value": 80541, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 6 – Business travel | tCO e | 80,541 | 1,10,405" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 110405, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 6 – Business travel | tCO e | 80,541 | 1,10,405" },
+    { "metric": "ghg_scope3_c7", "year": 2026, "state": "disclosed", "value": 302962, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 7 – Employee commuting | tCO e | 3,02,962 | 2,64,255" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 264255, "unit": "tCO2e", "page": "p.173 (PDF p.143)", "assurance": { "level": "limited", "provider": "KPMG Assurance and Consulting Services LLP" }, "reportedWording": "Category 7 – Employee commuting | tCO e | 3,02,962 | 2,64,255" },
+    { "metric": "energy_total", "year": 2026, "state": "disclosed", "value": 1884760270, "unit": "MJ", "page": "p.163 (PDF p.133), P6 Q1", "reportedWording": "Total energy consumed (A+B+C+D+E+F) | 1,88,47,60,270 | 1,94,09,26,732", "note": "Megajoules as printed (Indian digit grouping: 1,88,47,60,270 = 1,884,760,270 MJ ≈ 523,544 MWh)." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 1940926732, "unit": "MJ", "page": "p.163 (PDF p.133), P6 Q1", "reportedWording": "Total energy consumed (A+B+C+D+E+F) | 1,88,47,60,270 | 1,94,09,26,732", "note": "Prior-year column of the FY 2025-26 BRSR." },
+    { "metric": "renewable_electricity_share", "year": 2026, "state": "disclosed", "value": 84.5, "unit": "%", "page": "p.163 (PDF p.133), P6 Q1", "reportedWording": "The renewable electricity attributed to 84.5% of total electricity consumption during the year", "note": "Share of electricity. Renewable energy as a share of total energy is separately 79%. Renewable sources include PPAs, green tariffs, rooftop solar and Energy Attribute Certificates." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 84.7, "unit": "%", "status": "derived", "page": "p.163 (PDF p.133), P6 Q1", "note": "Derived: renewable electricity (A) 1,53,74,95,415 MJ ÷ (A + non-renewable electricity (D) 27,75,27,478 MJ) = 84.7%." },
+    { "metric": "water_withdrawal", "year": 2026, "state": "disclosed", "value": 3447423, "unit": "kL", "page": "p.164 (PDF p.134), P6 Q3", "reportedWording": "Total volume of water withdrawal (i + ii + iii + iv + v (in KL)) | 34,47,423 | 34,88,269" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 3488269, "unit": "kL", "page": "p.164 (PDF p.134), P6 Q3", "reportedWording": "Total volume of water withdrawal (i + ii + iii + iv + v (in KL)) | 34,47,423 | 34,88,269" },
+    { "metric": "water_consumption", "year": 2026, "state": "disclosed", "value": 2832920, "unit": "kL", "page": "p.164 (PDF p.134), P6 Q3", "reportedWording": "Total volume of water consumption (in KL) | 28,32,920 | 28,71,784" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 2871784, "unit": "kL", "page": "p.164 (PDF p.134), P6 Q3", "reportedWording": "Total volume of water consumption (in KL) | 28,32,920 | 28,71,784" },
+    { "metric": "waste_total", "year": 2026, "state": "disclosed", "value": 8809, "unit": "t", "page": "p.169 (PDF p.139), P6 Q9", "reportedWording": "Total (A+B + C + D + E + F + G + H) | 8,809.0 | 9,983.0", "note": "Includes construction and demolition waste (900.0 t) and garden waste (1,276.0 t)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 9983, "unit": "t", "page": "p.169 (PDF p.139), P6 Q9", "reportedWording": "Total (A+B + C + D + E + F + G + H) | 8,809.0 | 9,983.0" },
+    { "metric": "waste_diversion_rate", "year": 2026, "state": "disclosed", "value": 76.4, "unit": "%", "status": "derived", "page": "pp.169-170 (PDF pp.139-140), P6 Q9", "note": "Derived: waste recycled and re-used (table total 6,729.0 t; the chart on the same page shows 6,728.0 t) ÷ total waste generated 8,809.0 t = 76.4%." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 58.8, "unit": "%", "status": "derived", "page": "pp.169-170 (PDF pp.139-140), P6 Q9", "note": "Derived: waste recycled and re-used 5,874.7 t ÷ total waste generated 9,983.0 t = 58.8%." },
+    { "metric": "sw_datacenter_pue", "year": 2026, "state": "disclosed", "value": 1.58, "unit": "ratio", "page": "p.167 (PDF p.137)", "assurance": { "level": "not_stated" }, "reportedWording": "TCS’ data centres have a weighted average PUE of 1.58 (FY 2026) compared to PUE of 1.59 (FY 2025)", "coverage": "Two main data centres (weighted average); 54 equipment rooms have a separate weighted average PUE of 1.82", "note": "PUE is not listed among the assured BRSR Core or GRI indicators." },
+    { "metric": "sw_datacenter_pue", "year": 2025, "state": "disclosed", "value": 1.59, "unit": "ratio", "page": "p.167 (PDF p.137)", "assurance": { "level": "not_stated" }, "reportedWording": "TCS’ data centres have a weighted average PUE of 1.58 (FY 2026) compared to PUE of 1.59 (FY 2025)", "coverage": "Two main data centres (weighted average)" }
+  ],
+  "targets": [
+    { "id": "tcs-sbti-scope12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions 90% by FY 2030 from a FY 2016 base year.", "scopes": ["1", "2"], "baseline": { "year": 2016 }, "target": { "year": 2030, "value": 90, "unit": "% reduction" }, "latest": { "year": 2026, "value": 84, "unit": "% reduction" }, "validation": "sbti_validated", "source": "tcs-iar-fy2026", "page": "PDF p.136; 'SBTi-approved near term targets' PDF p.45; progress PDF p.31", "note": "The report states SBTi classified the Scope 1 and 2 target as in line with a 1.5°C trajectory (PDF p.136)." },
+    { "id": "tcs-sbti-scope3-2034", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 emissions 35% by FY 2034 from a FY 2020 base year.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2034, "value": 35, "unit": "% reduction" }, "latest": { "year": 2026, "value": 26, "unit": "% reduction" }, "validation": "sbti_validated", "source": "tcs-iar-fy2026", "page": "PDF p.136; 'SBTi-approved near term targets' PDF p.45; progress PDF p.31" },
+    { "id": "tcs-zwl-2030", "category": "waste", "type": "qualitative", "description": "Achieve Zero Waste to Landfill (ZWL) for all TCS campuses by 2030.", "target": { "year": 2030 }, "latest": { "year": 2026, "value": 9, "unit": "campuses ZWL-certified" }, "validation": "not_stated", "source": "tcs-iar-fy2026", "page": "PDF p.138; PDF p.31" }
+  ],
+  "frameworks": [
+    { "name": "BRSR", "detail": "SEBI BRSR on a consolidated basis; BRSR Core reasonable assurance by KPMG", "source": "tcs-iar-fy2026", "page": "PDF p.106" },
+    { "name": "GRI", "detail": "With reference to the GRI Standards (GRI content index)", "source": "tcs-iar-fy2026", "page": "PDF p.350" },
+    { "name": "ISSB", "detail": "Separate IFRS S2 climate-related disclosures report referenced for climate risks and opportunities", "source": "tcs-iar-fy2026", "page": "PDF p.67" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope2_market", "year": 2026, "kind": "ambiguous", "description": "BRSR 'Total Scope 2 emissions' (FY 2026 53,971.0; FY 2025 55,599.0 tCO2e) is not labelled with a method; only a separate location-based figure (3,18,184 tCO2e) is labelled. The unlabelled figure is likely market-based given 84.5% renewable electricity incl. EACs, but the report does not say so. Needs a human check against the IFRS S2 FY2025-26 report.", "source": "tcs-iar-fy2026", "page": "PDF p.136" },
+    { "kind": "blocked_source", "description": "The IFRS S2 climate-related disclosures FY2025-26 (https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/corporate-sustainability/tcs-ifrs-s2-climate-related-disclosures-fy2025-26.pdf) returns HTTP 403 to curl and WebFetch; it opens in a browser but could not be saved locally, so it was not used. It may state the Scope 2 method and consolidation approach." },
+    { "metric": "ghg_scope3_total", "year": 2026, "kind": "other", "description": "Scope 3 covers categories 1-7 only; downstream categories are not reported. Category 3 rose from 30,056 to 84,974 tCO2e without explanation.", "source": "tcs-iar-fy2026", "page": "PDF p.143" },
+    { "metric": "waste_diversion_rate", "year": 2026, "kind": "ambiguous", "description": "Recycled and re-used waste is 6,729.0 t in the table but 6,728.0 t in the chart on the same page; the table figure is used.", "source": "tcs-iar-fy2026", "page": "PDF p.140" }
+  ],
+  "comparabilityNotes": ["The BRSR is stated to be prepared on a consolidated basis (PDF p.106); the consolidation approach (operational or financial control) is not stated.", "Scope 2 market-based is not recorded because the BRSR does not label the method of its main Scope 2 figure; only location-based Scope 2 is recorded.", "Energy is reported in MJ only and is not recorded; renewable electricity share is the printed 84.5% (FY 2026).", "Scope 3 covers categories 1-7 only, calculated with the SBTi-aligned methodology applied to both FY 2025 and FY 2026.", "Waste total includes construction and demolition and garden waste.", "PUE is for TCS' two main data centres only."]
+}

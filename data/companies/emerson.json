@@ -1,0 +1,109 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "emerson",
+    "name": "Emerson",
+    "legalName": "Emerson Electric Co.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "EMR" }
+    ],
+    "hq": {
+      "city": "St. Louis",
+      "country": "United States",
+      "lat": 38.63,
+      "lon": -90.2
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Electrical Equipment / industrial automation",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "09-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 30 September. The '2025 Sustainability Report' covers fiscal 2025 (1 October 2024 to 30 September 2025) (data table intro, PDF p.114; assurance reporting period, PDF p.125)."
+    },
+    "website": "https://www.emerson.com",
+    "sustainabilityPage": "https://ir.emerson.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values read from the Emerson 2025 Sustainability Report (published May 2026, fiscal 2025): 2025 Sustainability Data tables (PDF pp.114-120), Scope 3 methodology notes (PDF p.119), SASB index (PDF p.107), goals page (PDF p.20) and ERM CVS assurance statement (PDF p.125). The accompanying 'Sustainability Data 2025' workbook (sheet Planet) was downloaded and used only to cross-check unrounded waste figures; research-check cannot open it (exceljs error on a merged cell), so values are cited from the PDF. HQ and NYSE ticker EMR from the report (PDF pp.8-9, 95).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "emerson-sr-fy25",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Outside the ERM CVS limited assurance, which covers only FY2025 Scope 1 and Scope 2 (location- and market-based) GHG emissions and does not extend to earlier periods or other information (PDF p.125)."
+    }
+  },
+  "sources": [
+    { "id": "emerson-sr-fy25", "organisation": "Emerson Electric Co.", "title": "2025 Emerson Sustainability Report (fiscal 2025)", "type": "sustainability_report", "url": "https://ir.emerson.com/_assets/_ae584e4fea48b57c8094093131ffb22f/emerson/db/1060/9800/document/Emerson+2025+Sustainability+Report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers match PDF page numbers. Data tables PDF pp.114-124; assurance statement PDF p.125. Negative values printed in parentheses." },
+    { "id": "emerson-data-fy25", "organisation": "Emerson Electric Co.", "title": "Sustainability Data 2025 (accompanying sustainability metric workbook)", "type": "esg_data_book", "url": "https://ir.emerson.com/_assets/_ae584e4fea48b57c8094093131ffb22f/emerson/db/1060/9802/document/Sustainability+Data+2025.xlsx", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Same metrics as the PDF data tables, unrounded. Column F = 2025, H = 2024, I = 2023, J = base year. Percentages stored as fractions." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "emerson-sr-fy25", "assurance": { "level": "limited", "provider": "ERM Certification & Verification Services Incorporated (ERM CVS)", "scope": "Limited assurance (ISAE 3000 Revised) of FY2025 Scope 1 GHG and Scope 2 GHG (location- and market-based) emissions only (PDF p.125)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 66622, "unit": "tCO2e", "consolidation": "operational_control", "page": "PDF p.115", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 1 | GHG emissions total* | mtCO2e | 66,622", "note": "'mtCO2e' = metric tons CO2e. Scope 1 and 2 cover all sites within operational control incl. non-manufacturing, mobile and fugitive refrigerant emissions (PDF p.22)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 66736, "unit": "tCO2e", "consolidation": "operational_control", "page": "PDF p.115", "reportedWording": "Scope 1 | GHG emissions total* | mtCO2e | 66,622 | 66,736", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 114215, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.115", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 2 | GHG emissions total (market-based)* | mtCO2e | 114,215" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 129013, "unit": "tCO2e", "scope2Method": "market", "consolidation": "operational_control", "page": "PDF p.115", "reportedWording": "Scope 2 | GHG emissions total (market-based)* | mtCO2e | 114,215 | 129,013" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 232697, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "PDF p.115", "assurance": { "level": "limited", "provider": "ERM CVS" }, "reportedWording": "Scope 2 | GHG emissions total (location-based)* | mtCO2e | 232,697" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 241257, "unit": "tCO2e", "scope2Method": "location", "consolidation": "operational_control", "page": "PDF p.115", "reportedWording": "Scope 2 | GHG emissions total (location-based)* | mtCO2e | 232,697 | 241,257" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 7148130, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "Scope 3 | GHG emissions total | mtCO2e | 7,148,130", "note": "Reported categories 1-7, 9, 11, 12 and 15; category 10 stated negligible and 13-14 not applicable; category 8 not listed (PDF p.119). Scope 3 figures rounded up by the company." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 7427600, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "Scope 3 | GHG emissions total | mtCO2e | 7,148,130 | 7,427,600", "note": "Restated: prior years were recalculated with the revised fiscal 2025 Scope 3 methodology (PDF p.119)." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2519400, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions purchased goods & services (Category 1) | mtCO2e | 2,519,400" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 200950, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions capital goods (Category 2) | mtCO2e | 200,950" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 63230, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions upstream fuel & energy related activities (Category 3) | mtCO2e | 63,230" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 306860, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions upstream transportation & distribution (Category 4) | mtCO2e | 306,860" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 15640, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions waste in operations (Category 5) | mtCO2e | 15,640" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 72230, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions business travel (Category 6) | mtCO2e | 72,230" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 104220, "unit": "tCO2e", "page": "PDF p.117", "reportedWording": "GHG emissions employee commuting (Category 7) | mtCO2e | 104,220" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 128500, "unit": "tCO2e", "page": "PDF p.118", "reportedWording": "GHG emissions downstream transportation & distribution (Category 9) | mtCO2e | 128,500" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 3713000, "unit": "tCO2e", "page": "PDF p.118", "reportedWording": "GHG emissions use of sold products (Category 11) | mtCO2e | 3,713,000" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 21980, "unit": "tCO2e", "page": "PDF p.118", "reportedWording": "GHG emissions end-of-life treatment (Category 12) | mtCO2e | 21,980" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2120, "unit": "tCO2e", "page": "PDF p.118", "reportedWording": "GHG emissions investments (Category 15) | mtCO2e | 2,120" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 896970, "unit": "MWh", "page": "PDF p.116", "reportedWording": "Total energy consumption | MWh | 896,970", "note": "Equals stationary (199,017) + mobile (89,603) + electricity (599,266) + purchased hot water (8,317) + purchased steam (767) MWh." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 903258, "unit": "MWh", "page": "PDF p.116", "reportedWording": "Total energy consumption | MWh | 896,970 | 903,258" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 56, "unit": "%", "page": "PDF p.117", "reportedWording": "% renewable electricity | % | 56%", "note": "Total renewable electricity 334,516 MWh (contracted 321,347 + on-site 13,169) of total electricity use 599,266 MWh (PDF pp.116-117)." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 52, "unit": "%", "page": "PDF p.117", "reportedWording": "% renewable electricity | % | 56% | 52%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 1262, "unit": "ML", "page": "PDF p.107", "reportedWording": "1,262 megaliters withdrawn", "note": "Given only in the SASB index (RT-CH-140a.1), which refers to the CDP Report. The same 1,262 megalitres appears as fiscal 2025 'water purchased' on the Nature page chart (PDF p.35). Not in the data tables; see data gaps." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1232, "unit": "ML", "page": "PDF p.120", "reportedWording": "Water consumption | megaliters | 1,232", "note": "GRI 303-5 row of the data table. Nearly equal to withdrawal (1,262 ML), so the company's definition may differ from GRI consumption (withdrawal minus discharge); see data gaps." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 1344, "unit": "ML", "page": "PDF p.120", "reportedWording": "Water consumption | megaliters | 1,232 | 1,344" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 57, "unit": "kt", "coverage": "Manufacturing waste only", "page": "PDF p.120", "reportedWording": "Total manufacturing waste | kilotons | 57", "note": "Hazardous 3 + non-hazardous 55 kilotons, rounded as printed. The accompanying workbook gives 57.4 (hazardous 2.7 + non-hazardous 54.7) kilotons (Sustainability Data 2025, Planet!F118:F120). 'kilotons' read as thousand metric tonnes (SASB index unit column 'Metric tons (t)', PDF p.107)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 58, "unit": "kt", "coverage": "Manufacturing waste only", "page": "PDF p.120", "reportedWording": "Total manufacturing waste | kilotons | 57 | 58", "note": "Prior-year column; workbook gives 57.6 kilotons (Planet!H118)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 70, "unit": "%", "coverage": "Non-hazardous manufacturing waste only", "page": "PDF p.120", "reportedWording": "Non-hazardous diversion rate % | % | 70%", "note": "Share of non-hazardous manufacturing waste diverted from landfill and incineration (38.6 of 54.7 kilotons in the workbook). Hazardous waste is not included." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 64, "unit": "%", "coverage": "Non-hazardous manufacturing waste only", "page": "PDF p.120", "reportedWording": "Non-hazardous diversion rate % | % | 70% | 64%" }
+  ],
+  "targets": [
+    { "id": "emerson-2030-net-zero-operations", "category": "emissions", "type": "absolute", "description": "Net Zero Operations: 90% absolute reduction in Scope 1 and 2 emissions by 2030 from a 2021 base year.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 49, "unit": "% reduction" }, "validation": "sbti_validated", "source": "emerson-sr-fy25", "page": "PDF pp.20-21", "note": "'In fiscal 2022, the Science Based Targets initiative (SBTi) approved our near-term 2030 emissions goals' (PDF p.20)." },
+    { "id": "emerson-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions 25% by 2030 from a 2021 base year.", "scopes": ["3"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "latest": { "year": 2025, "value": 18, "unit": "% reduction" }, "validation": "sbti_validated", "source": "emerson-sr-fy25", "page": "PDF p.20", "note": "Near-term 2030 goals stated as SBTi-approved (PDF p.20)." },
+    { "id": "emerson-2045-net-zero-value-chain", "category": "emissions", "type": "net_zero", "description": "Net Zero Value Chain by 2045: reduce Scope 1, 2 and 3 emissions 90% from a 2021 base year, with carbon neutralization of residual emissions.", "scopes": ["1", "2", "3"], "baseline": { "year": 2021 }, "target": { "year": 2045, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 20, "unit": "% reduction" }, "validation": "sbti_validated", "source": "emerson-sr-fy25", "page": "PDF pp.20, 27, 113", "note": "SBTi approved the long-term net-zero targets (PDF p.20; 2023 approval per TCFD index, PDF p.113)." },
+    { "id": "emerson-2030-renewable-electricity", "category": "energy", "type": "increase_to", "description": "Procure 100% of electricity from renewable sources by 2030.", "target": { "year": 2030, "value": 100, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 56, "unit": "% renewable electricity" }, "validation": "not_stated", "source": "emerson-sr-fy25", "page": "PDF pp.20-21" },
+    { "id": "emerson-2030-energy-intensity", "category": "energy", "type": "intensity", "description": "Reduce energy intensity (energy per sales) 35% by 2030 from a 2021 base year.", "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 27, "unit": "% reduction" }, "validation": "not_stated", "source": "emerson-sr-fy25", "page": "PDF pp.20-21" },
+    { "id": "emerson-2032-zero-waste", "category": "waste", "type": "increase_to", "description": "Zero Waste to Landfill: divert 90% of non-hazardous waste from landfill and incineration at manufacturing facilities, where compatible with local conditions and regulations.", "baseline": { "year": 2022 }, "target": { "year": 2032, "value": 90, "unit": "% diverted" }, "latest": { "year": 2025, "value": 70, "unit": "% diverted" }, "validation": "not_stated", "source": "emerson-sr-fy25", "page": "PDF p.20", "note": "Target year 2032 read from the goals page layout, where the 2032 row holds the waste and water goals." },
+    { "id": "emerson-2032-water", "category": "water", "type": "absolute", "description": "Reduce water purchased (described as water consumption on p.35) at manufacturing facilities 10% by 2032 from a 2022 base year.", "baseline": { "year": 2022 }, "target": { "year": 2032, "value": 10, "unit": "% reduction" }, "latest": { "year": 2025, "value": 12, "unit": "% reduction" }, "validation": "not_stated", "source": "emerson-sr-fy25", "page": "PDF pp.20, 35", "note": "Company states the goal was surpassed in 2025 and an enhanced goal is being designed (PDF p.35)." }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "GRI index referencing selected GRI Standards disclosures.", "source": "emerson-sr-fy25", "page": "PDF p.95" },
+    { "name": "SASB", "detail": "SASB index aligned with Electrical & Electronic Equipment, plus selected metrics from other industries.", "source": "emerson-sr-fy25", "page": "PDF p.107" },
+    { "name": "TCFD", "detail": "TCFD index.", "source": "emerson-sr-fy25", "page": "PDF p.109" },
+    { "name": "CDP", "detail": "GHG boundaries and methods are referred to Emerson's CDP Climate questionnaire.", "source": "emerson-sr-fy25", "page": "PDF pp.21, 114" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change", "detail": "2025 CDP Climate Change A List", "source": "emerson-sr-fy25", "page": "PDF p.9" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "ambiguous", "description": "Water withdrawal (1,262 ML) is stated only in the SASB index, referring to the CDP Report; the data tables give only 'Water consumption' (1,232 ML, GRI 303-5), and the Nature page charts 1,262 ML as 'water purchased'. The CDP reporting period behind 1,262 ML is not stated; a human should check it is fiscal 2025.", "source": "emerson-sr-fy25", "page": "PDF pp.35, 107, 120" },
+    { "metric": "water_consumption", "year": 2025, "kind": "ambiguous", "description": "Reported 'water consumption' (1,232 ML) is close to withdrawal (1,262 ML) and the water goal uses 'water purchased' and 'water consumption' interchangeably; the definition may not match GRI 303-5 consumption (withdrawal minus discharge).", "source": "emerson-sr-fy25", "page": "PDF pp.20, 35, 120" },
+    { "metric": "waste_total", "year": 2025, "kind": "other", "description": "Waste covers manufacturing waste only. Hazardous waste is 2.7 kilotons in the workbook (Planet!F119) but '2.8 kilotons' in the SASB index (PDF p.107).", "source": "emerson-data-fy25", "page": "Planet!F119; PDF p.107" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "kind": "missing", "description": "Category 8 (upstream leased assets) is not listed in the Scope 3 table or notes; category 10 is stated negligible and categories 13 and 14 not applicable.", "source": "emerson-sr-fy25", "page": "PDF pp.117-119" }
+  ],
+  "comparabilityNotes": ["Fiscal year ends 30 September; FY2025 = October 2024 to September 2025.", "Scope 3 was recalculated with a revised methodology in fiscal 2025 and prior years (incl. the 2021 base year) were restated; Scope 3 figures are rounded up by the company (PDF p.119).", "Only FY2025 Scope 1 and Scope 2 are externally assured (ERM CVS, limited); energy, water, waste and Scope 3 are unassured.", "Waste figures and the diversion rate cover manufacturing waste only; the diversion rate covers non-hazardous waste only."]
+}

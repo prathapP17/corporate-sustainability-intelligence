@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "xiaomi",
+    "name": "Xiaomi",
+    "legalName": "Xiaomi Corporation",
+    "listings": [
+      { "exchange": "HKEX", "ticker": "1810" },
+      { "exchange": "HKEX", "ticker": "81810" }
+    ],
+    "hq": {
+      "city": "Beijing",
+      "country": "China",
+      "lat": 39.9,
+      "lon": 116.41
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Technology Hardware, Storage & Peripherals (smartphones, AIoT devices) with a smart electric vehicle business",
+      "sasb": "Hardware (TC-HW)",
+      "sasbCodes": ["TC-HW"],
+      "classificationNote": "Kept as Hardware (TC-HW). Xiaomi also makes electric vehicles: the 'smart EV, AI and other new initiatives' segment had revenue of RMB106.1 billion of RMB457.3 billion in 2025 (PDF p.10) and 411,082 vehicle deliveries (PDF p.11). In the 2025 data table this segment accounts for most Scope 1 emissions (38,913.10 of 49,633.07 tCO2e) and energy use (506,069.95 of 761,685.55 MWh) (PDF pp.242-243). Automobiles (TR-AU) is material for that segment; a reviewer should confirm the classification."
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The ESG report covers 1 January to 31 December 2025 ('2025' or 'the Reporting Period', PDF p.112)."
+    },
+    "website": "https://www.mi.com",
+    "sustainabilityPage": "https://ir.mi.com/environmental-social-governance"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Environmental, Social and Governance Report (printed pp.110-261, PDF pp.112-263) inside the 2025 Annual Report filed on HKEXnews: Key Environmental Indicators table (PDF pp.242-243), climate metrics and targets (PDF pp.232-233), waste targets (PDF p.239), product indicators (PDF p.247). The key indicator table is printed rotated and was read with the rotation-aware extractor. Xiaomi's IR site (ir.mi.com) returned HTTP 403 to automated requests, so the standalone report, the attached assurance statement and the September 2026 Scope 3 web disclosure could not be read.",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "xiaomi-ar-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "SGS-CSTC Standards Technical Services Co., Ltd.",
+      "scope": "Report states a 'moderate-level assurance' under AA1000 Assurance Standard v3 (PDF p.112), recorded here as limited. The Independent Assurance Statement it refers to is not in the HKEX filing, so the indicators covered are not known."
+    }
+  },
+  "sources": [
+    { "id": "xiaomi-ar-2025", "organisation": "Xiaomi Corporation", "title": "Xiaomi Corporation 2025 Annual Report, including the Environmental, Social and Governance Report (printed pp.110-261)", "type": "annual_report", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800526.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "HKEXnews filing of 28 April 2026 (English). PDF page = printed page + 2 (printed p.110 = PDF p.112). The Key Environmental Indicators table (printed pp.240-241, PDF pp.242-243) is rotated 90 degrees; its columns are 2025 Total, 2025 Smartphone x AIoT, 2025 Smart EV, AI and Other New Initiatives, then the same for 2024, then 2023 Total. The extracted text joins adjacent cells without separators. Numbers use comma thousands separators and two decimals." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "xiaomi-ar-2025", "assurance": { "level": "limited", "provider": "SGS-CSTC Standards Technical Services Co., Ltd.", "scope": "AA1000AS v3 'moderate-level' assurance of the ESG report (PDF p.112). Assurance statement not included in the filing; indicator coverage not stated." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 49633.07, "unit": "tCO2e", "page": "PDF p.243", "reportedWording": "Scope 1 emissions | 49,633.07", "note": "Natural gas and gasoline combustion plus fugitive emissions from refrigerants, fire extinguishers and wastewater treatment (footnote 38, PDF p.233). Smart EV, AI and other new initiatives segment 38,913.10; smartphone x AIoT 10,719.97. Also stated in the text on PDF p.233." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 31295.64, "unit": "tCO2e", "page": "PDF p.243", "reportedWording": "Scope 1 emissions | 31,295.64", "note": "2024 total column of the 2025 report's table." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 12252.52, "unit": "tCO2e", "page": "PDF p.243", "reportedWording": "Scope 1 emissions | 12,252.52", "note": "2023 total column of the 2025 report's table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_found", "scope2Method": "market", "page": "PDF pp.232-233, 242-243", "note": "Only a location-based Scope 2 figure is printed (Key Environmental Indicators, PDF p.243, and text PDF p.233). No market-based figure found, although the company bought 41,148.00 MWh of green electricity in 2025 (PDF p.242)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 283253.01, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.243", "reportedWording": "Scope 2 emissions | (location-based) | 283,253.01", "note": "Purchased electricity and purchased heat (footnote 39, PDF p.233)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 178419.13, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.243", "reportedWording": "Scope 2 emissions | (location-based) | 178,419.13" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 104470.04, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.243", "reportedWording": "Scope 2 emissions | (location-based) | 104,470.04" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_disclosed", "page": "PDF p.243; p.233", "reportedWording": "Scope 3 emissions | Expected to be disclosed in September 2026.", "note": "The 2025 column says 'Expected to be disclosed in September 2026'; the text (PDF p.233, footnote 40) says complete value-chain data will be published on the 'Climate Resilience' page of Xiaomi's ESG website. That page was not read (ir.mi.com refuses automated requests)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 10578043.35, "unit": "tCO2e", "page": "PDF p.243", "reportedWording": "Scope 3 emissions | 10,578,043.35", "note": "Printed as a group total only (no segment split, no category breakdown). Categories included are not stated in this report." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 9888747.85, "unit": "tCO2e", "page": "PDF p.243", "reportedWording": "Scope 3 emissions | 9,888,747.85", "note": "Categories included are not stated in this report." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 761685.55, "unit": "MWh", "page": "PDF p.242", "reportedWording": "Consumption | MWh | 761,685.55 | 255,615.59 | 506,069.95", "note": "Row 'Total Comprehensive Energy Consumption', 2025 total column (direct 189,856.56 + indirect 571,828.99 MWh). Smartphone x AIoT 255,615.59; smart EV, AI and other new initiatives 506,069.95." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 446773.73, "unit": "MWh", "page": "PDF p.242", "reportedWording": "Consumption | MWh | 761,685.55 | 255,615.59 | 506,069.95 | 446,773.73", "note": "2024 total column of the 2025 report's table. Includes 1,999.37 MWh EV Factory photovoltaic electricity that the 2025 report adds as a supplementary 2024 figure (footnote 44)." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 211171.84, "unit": "MWh", "page": "PDF p.242", "reportedWording": "Total Comprehensive Energy | Consumption | MWh | 761,685.55 | ... | 211,171.84", "note": "2023 total column (direct 19,418.57 + indirect 191,753.27 MWh)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 11.9, "unit": "%", "status": "derived", "page": "PDF p.242", "note": "Derived, no percentage is printed: renewable energy (purchased green electricity 41,148.00 + photovoltaic electricity 13,559.76 = 54,707.76 MWh) / total electricity (54,707.76 + purchased electricity 405,947.64 = 460,655.40 MWh) = 11.88%." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 2.2, "unit": "%", "status": "derived", "page": "PDF p.242", "note": "Derived: renewable 5,662.20 MWh (green electricity 3,662.83 + photovoltaic 1,999.37, the latter a supplementary figure per footnote 44) / (5,662.20 + purchased electricity 249,945.11 MWh) = 2.22%." },
+    { "metric": "renewable_electricity_share", "year": 2023, "state": "disclosed", "value": 0.3, "unit": "%", "status": "derived", "page": "PDF p.242", "note": "Derived: renewable 372.00 MWh (purchased green electricity) / (372.00 + purchased electricity 121,764.81 MWh) = 0.30%." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 2223562.75, "unit": "tonnes", "page": "PDF p.243", "reportedWording": "Water Withdrawal | tonne (Mt) | 2,223,562.75", "note": "Printed unit 'tonne (Mt)', recorded in tonnes as printed (water convention 1 tonne = 1 m3). Fresh water 1,994,708.75 + reclaimed water 228,854.00. Water discharge 1,641,187.26." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 1260854.62, "unit": "tonnes", "page": "PDF p.243", "reportedWording": "Water Withdrawal | tonne (Mt) | ... | 1,260,854.62", "note": "2024 total column (fresh water 1,045,853.62 + reclaimed water 215,001.00). Printed unit tonne, recorded in tonnes as printed (1 t = 1 m3)." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 687453.75, "unit": "tonnes", "page": "PDF p.243", "reportedWording": "Water Withdrawal | tonne (Mt) | ... | 687,453.75", "note": "2023 total column (fresh water 523,100.75 + reclaimed water 164,353.00). Printed unit tonne, recorded in tonnes as printed (1 t = 1 m3)." },
+    { "metric": "water_consumption", "year": 2025, "state": "not_found", "page": "PDF pp.242-244", "note": "The table's 'Fresh Water Consumption' row (1,994,708.75 t) is the freshwater part of withdrawal (fresh + reclaimed = withdrawal), not consumption in the GRI 303-5 sense. No withdrawal-minus-discharge figure is printed." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 58280.39, "unit": "t", "status": "derived", "page": "PDF p.243", "note": "No total is printed. Derived: non-hazardous waste 53,630.80 + hazardous waste 4,649.59 tonnes." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 23609.03, "unit": "t", "status": "derived", "page": "PDF p.243", "note": "Derived: non-hazardous 21,858.51 + hazardous 1,750.52 tonnes." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 7270.61, "unit": "t", "status": "derived", "page": "PDF p.243", "note": "Derived: non-hazardous 7,174.83 + hazardous 95.78 tonnes." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.239, 243", "note": "No group diversion rate. Only the Xiaomi Smart Factory reports a waste diversion rate (99.38% against a >99% target, PDF p.239)." },
+    { "metric": "hw_ewaste_collected", "year": 2025, "state": "disclosed", "value": 23640.97, "unit": "t", "page": "PDF p.247", "assurance": { "level": "not_stated" }, "reportedWording": "Total E-Waste Recycled | 23,640.97" },
+    { "metric": "hw_ewaste_collected", "year": 2024, "state": "disclosed", "value": 19698.15, "unit": "t", "page": "PDF p.247", "assurance": { "level": "not_stated" }, "reportedWording": "Total E-Waste Recycled | 23,640.97 19,698.15" },
+    { "metric": "hw_ewaste_collected", "year": 2023, "state": "disclosed", "value": 12260, "unit": "t", "page": "PDF p.247", "assurance": { "level": "not_stated" }, "reportedWording": "Total E-Waste Recycled | 23,640.97 19,698.15 12,260.00" },
+    { "metric": "hw_recycled_material_share", "year": 2025, "state": "not_found", "page": "PDF p.247", "note": "No product-wide recycled or renewable share. The table gives recycled shares for metals only (total metals 22.48%, excluding battery cells) and plastics (1.01%) separately." }
+  ],
+  "targets": [
+    { "id": "xiaomi-2030-ops-emissions", "category": "emissions", "type": "absolute", "description": "By no later than 2030, reduce emissions from existing business segments (smartphone, IoT and lifestyle products, internet services and others) to 30% of the base-year (2021) level.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 30, "unit": "% of base-year emissions" }, "validation": "self_declared", "source": "xiaomi-ar-2025", "page": "PDF pp.232-233", "note": "Targets 'primarily cover Scope 1 and Scope 2 emissions within our operational boundary' (PDF p.232). Smart EV and other new businesses are excluded; their targets will be set later (PDF p.233). Progress: emissions of existing businesses about 16% below 2021 (PDF p.233). Approved internally, not third-party verified or SBTi-validated (PDF p.233)." },
+    { "id": "xiaomi-2035-re-electricity", "category": "energy", "type": "increase_to", "description": "By 2035, achieve 100% renewable electricity use in own operations.", "target": { "year": 2035, "value": 100, "unit": "% renewable electricity" }, "validation": "self_declared", "source": "xiaomi-ar-2025", "page": "PDF p.232" },
+    { "id": "xiaomi-2040-carbon-neutral-ops", "category": "emissions", "type": "net_zero", "description": "By 2040, achieve carbon neutrality in own operations for existing business segments.", "scopes": ["1", "2"], "target": { "year": 2040 }, "validation": "self_declared", "source": "xiaomi-ar-2025", "page": "PDF p.232", "note": "Worded as 'carbon neutrality', not net zero. Scope coverage inferred from the statement that current targets primarily cover Scope 1 and 2 (PDF p.232)." },
+    { "id": "xiaomi-2040-renewable-energy", "category": "energy", "type": "increase_to", "description": "By 2040, use 100% clean heat and 100% renewable energy in own operations.", "target": { "year": 2040, "value": 100, "unit": "% renewable energy" }, "validation": "self_declared", "source": "xiaomi-ar-2025", "page": "PDF p.232" },
+    { "id": "xiaomi-2025-smart-factory-wdr", "category": "waste", "type": "increase_to", "description": "Xiaomi Smart Factory: waste diversion rate above 99% (2025 target).", "target": { "year": 2025, "value": 99, "unit": "% waste diverted" }, "latest": { "year": 2025, "value": 99.38, "unit": "% waste diverted" }, "validation": "not_stated", "source": "xiaomi-ar-2025", "page": "PDF p.239", "note": "Single-factory target, not group-wide." }
+  ],
+  "frameworks": [
+    { "name": "ISSB", "detail": "Prepared under the HKEX ESG Reporting Code (Appendix C2), 'with reference to' IFRS S1 and IFRS S2.", "source": "xiaomi-ar-2025", "page": "PDF p.112" },
+    { "name": "TCFD", "detail": "Climate risk management 'in accordance with TCFD and IFRS S1/S2'; refers to a separate 2024 TCFD Report.", "source": "xiaomi-ar-2025", "page": "PDF p.231" },
+    { "name": "CDP", "detail": "Responded to the 2025 CDP climate change and water security questionnaires (score B on both).", "source": "xiaomi-ar-2025", "page": "PDF p.18" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change 2025: B", "detail": "Also B on CDP Water Security 2025.", "source": "xiaomi-ar-2025", "page": "PDF p.18" },
+    { "name": "EcoVadis Gold Medal (March 2026, score 81)", "source": "xiaomi-ar-2025", "page": "PDF p.18" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "2025 Scope 3 was deferred to a September 2026 web disclosure ('Climate Resilience' page). Xiaomi's IR site refused automated requests (HTTP 403), so it was not read. No Scope 3 category breakdown is given for any year.", "source": "xiaomi-ar-2025", "page": "PDF pp.233, 243" },
+    { "metric": "ghg_scope2_market", "year": 2025, "kind": "missing", "description": "Only location-based Scope 2 is reported; no market-based figure.", "source": "xiaomi-ar-2025", "page": "PDF p.243" },
+    { "kind": "blocked_source", "description": "The Independent Assurance Statement (SGS-CSTC, AA1000AS v3 moderate) is said to be attached but is not in the HKEX filing; the standalone report on ir.mi.com returned HTTP 403. Assured indicators are unknown.", "source": "xiaomi-ar-2025", "page": "PDF p.112" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "Group diversion rate not reported; only Xiaomi Smart Factory (99.38%).", "source": "xiaomi-ar-2025", "page": "PDF p.239" }
+  ],
+  "comparabilityNotes": ["Xiaomi's footprint includes a fast-growing EV manufacturing business: in 2025 the smart EV, AI and other new initiatives segment accounts for about 78% of Scope 1 and 66% of energy use (PDF pp.242-243). Year-on-year increases largely reflect the EV factory ramp-up, and operational intensities are not like-for-like with pure consumer-electronics peers.", "Scope 2 is location-based only; renewable electricity purchases (green electricity and rooftop PV) are not reflected in a market-based figure.", "Scope 3 for 2023-2024 is a single total without category breakdown; 2025 Scope 3 is not in the report. The table's 'total greenhouse gas emissions' includes Scope 3 for 2023-2024 but not for 2025.", "Water figures are printed and recorded in tonnes (1 t = 1 m3 by convention).", "GHG figures use IPCC AR6 GWP100 values (footnote 30, PDF p.227).", "The 2024 energy figures include 1,999.37 MWh of EV Factory photovoltaic electricity added as a supplementary figure in the 2025 report (footnote 44, PDF p.242)."]
+}

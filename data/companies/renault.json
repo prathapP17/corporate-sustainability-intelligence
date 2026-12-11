@@ -1,0 +1,119 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "renault",
+    "name": "Renault Group",
+    "legalName": "Renault SA",
+    "listings": [
+      { "exchange": "Euronext Paris", "ticker": "RNO" }
+    ],
+    "hq": {
+      "city": "Boulogne-Billancourt",
+      "country": "France",
+      "lat": 48.84,
+      "lon": 2.24
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Automobile Manufacturers",
+      "sasb": "Automobiles (TR-AU)",
+      "sasbCodes": ["TR-AU"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year; the 2025 Universal Registration Document covers the year ended 31 December 2025."
+    },
+    "website": "https://www.renaultgroup.com",
+    "sustainabilityPage": "https://www.renaultgroup.com/en/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Renault Group 2025 Universal Registration Document, Sustainability statement (ESRS): energy PDF p.138, GHG PDF pp.139-140, water PDF p.158, waste PDF p.177, targets PDF p.134. Printed page = PDF page + 2.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "renault-urd-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "KPMG S.A. and Forvis Mazars S.A. (statutory auditors)"
+    }
+  },
+  "sources": [
+    { "id": "renault-urd-2025", "organisation": "Renault SA", "title": "Renault Group Universal Registration Document 2025 (English, accessibility version)", "type": "annual_report", "url": "https://assets.renaultgroup.com/uploads/2026/05/Renault_URD_2025_EN.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page = PDF page + 2 (e.g. printed p.142 = PDF p.140). Citations use PDF pages. Numbers use comma thousands separators. Sustainability statement is chapter 2.2; certification report is section 2.6 (PDF pp.286-292)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "annual_report", "source": "renault-urd-2025", "assurance": { "level": "limited", "provider": "KPMG S.A. and Forvis Mazars S.A. (statutory auditors)", "scope": "Limited assurance on the sustainability information in section 2.2 (ESRS compliance, Article L.233-28-4, EU Taxonomy Article 8), certification report PDF pp.286-292" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 379100, "unit": "tCO2e", "page": "PDF p.140", "reportedWording": "Gross Scope 1 GHG emissions 379,100 406,440 745 407,185" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 406440, "unit": "tCO2e", "page": "PDF p.140", "note": "Consolidated Group column; 745 tCO2e from joint-controlled entities is shown separately (total 407,185)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 141702, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.140", "reportedWording": "Gross market-based scope 2 GHG emissions 781,447 141,702 289,750" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 289750, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.140" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 437894, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.140", "reportedWording": "Gross location-based scope 2 GHG emissions 919,214 437,894 504,850" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 504850, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 106834026, "unit": "tCO2e", "page": "PDF p.140", "reportedWording": "Gross scope 3 GHG emissions 172,432,633 106,834,026 107,414,952", "note": "Base year 2019: 172,432,633 tCO2e. The 2024 comparative is printed as 107,414,952 here and 107,410,856 in the targets table (PDF p.134)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 107414952, "unit": "tCO2e", "page": "PDF p.140", "note": "Comparative as printed in the E1-6 table; the targets table (PDF p.134) prints 107,410,856." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 20003758, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 16310804, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 699153, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 807282, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 85076, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c3", "year": 2024, "state": "disclosed", "value": 86881, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 488501, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 449456, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 78260, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c5", "year": 2024, "state": "disclosed", "value": 52378, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 30353, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c6", "year": 2024, "state": "disclosed", "value": 34164, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 97488, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c7", "year": 2024, "state": "disclosed", "value": 91127, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 424327, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c9", "year": 2024, "state": "disclosed", "value": 451925, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 80345022, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c11", "year": 2024, "state": "disclosed", "value": 83890767, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 1476278, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c12", "year": 2024, "state": "disclosed", "value": 1577847, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 257997, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c14", "year": 2024, "state": "disclosed", "value": 265512, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 2847814, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c15", "year": 2024, "state": "disclosed", "value": 3396809, "unit": "tCO2e", "page": "PDF p.140" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.140", "note": "Non-applicable: no leased assets upstream (PDF p.139)." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.140", "note": "Non-applicable: no downstream processing of sold products (PDF p.139)." },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "not_disclosed", "page": "PDF p.140", "note": "Shown as '-' in the Scope 3 table." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 3541354, "unit": "MWh", "page": "PDF p.138", "reportedWording": "Total energy consumption 3,541,354 3,808,396 9,001 3,817,397", "note": "Printed as MWh LHV. 2025 is a single TOTAL column." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 3808396, "unit": "MWh", "page": "PDF p.138", "note": "Consolidated Group column; including joint-controlled entities (RNTBCI at 51%) the 2024 total is 3,817,397 MWh." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.138", "note": "The report prints the renewable share of total energy (26%) and MWh by source, but no percentage of electricity; purchased fossil-source line combines electricity, heat, steam and cooling, so no electricity-only share can be derived (energy table PDF p.138; contractual instruments 40% of market-based scope 2, PDF p.141 is not a renewable electricity share)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_found", "page": "PDF p.158", "note": "Searched the water section (E3-4, PDF p.158): only total water consumption, water recycled and external water supply per vehicle (3.2 m3/vehicle) are printed; no total withdrawal volume." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 2177654, "unit": "m3", "page": "PDF p.158", "reportedWording": "Total water consumption 2,177,654 2,378,353", "note": "Includes surface water and groundwater; rainwater excluded." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2378353, "unit": "m3", "page": "PDF p.158", "note": "2024 corrected in the 2025 report to exclude rainwater volumes (restated)." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 646913, "unit": "t", "page": "PDF p.177", "reportedWording": "Total waste generated 646,913 38,850 151,860 456,203 637,476", "note": "Printed 'In tons'; recorded as t. Excludes construction waste of 57,223 t (footnote 1); includes the Chennai factory." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 637476, "unit": "t", "page": "PDF p.177", "note": "Excludes construction waste of 58,348 t (footnote 2)." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 97.7, "unit": "%", "status": "derived", "page": "PDF p.177", "note": "Derived: waste diverted from disposal 632,067 t / total waste generated 646,913 t = 97.7%. Diverted includes recycling and recovery by other operations. Report prints non-recycled waste share 7%." },
+    { "metric": "au_bev_sales", "year": 2025, "state": "not_found", "page": "PDF p.32", "note": "No worldwide BEV unit count in the sustainability statement or business review (searched pp.9-11, 29-34, 138-141, 435). Only Europe passenger-car figures (c. 194,000 electric vehicles, PDF p.435) and mix percentages (EV mix 17.9% of PC+LCV) are printed; not recorded to avoid mixing boundaries." },
+    { "metric": "au_electrified_sales", "year": 2025, "state": "not_found", "page": "PDF p.32", "note": "No worldwide electrified unit count with a defined boundary; the report gives mixes (electrified mix 48.7% of PC+LCV, PDF p.32) and '+605,000 Renault and Dacia electrified vehicles sold' (PDF p.10) without a stated boundary." }
+  ],
+  "targets": [
+    { "id": "renault-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce combined Scope 1 and 2 market-based emissions by 62.5% by 2030 vs 2019 (535,000 tCO2e).", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 1428867, "unit": "tCO2e" }, "target": { "year": 2030, "value": 62.5, "unit": "% reduction" }, "latest": { "year": 2025, "value": 520802, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134", "note": "Report says a review of its SBTi targets was initiated at end-2025 (PDF p.128); no current SBTi validation stated." },
+    { "id": "renault-s3-2030", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions by 27.5% by 2030 vs 2019 (125,000,000 tCO2e).", "scopes": ["3"], "baseline": { "year": 2019, "value": 172432633, "unit": "tCO2e" }, "target": { "year": 2030, "value": 27.5, "unit": "% reduction" }, "latest": { "year": 2025, "value": 106834026, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134" },
+    { "id": "renault-s12-2035", "category": "emissions", "type": "absolute", "description": "Reduce combined Scope 1 and 2 market-based emissions by 72% by 2035 vs 2019.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 1428867, "unit": "tCO2e" }, "target": { "year": 2035, "value": 72, "unit": "% reduction" }, "latest": { "year": 2025, "value": 520802, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134" },
+    { "id": "renault-s3-2035", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 emissions by 40% by 2035 vs 2019.", "scopes": ["3"], "baseline": { "year": 2019, "value": 172432633, "unit": "tCO2e" }, "target": { "year": 2035, "value": 40, "unit": "% reduction" }, "latest": { "year": 2025, "value": 106834026, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134" },
+    { "id": "renault-neutral-eu-2040", "category": "emissions", "type": "net_zero", "description": "Contribute to carbon neutrality in Europe (Scopes 1, 2 and 3) by 2040: 90% reduction vs 2019 plus permanent carbon capture of the remaining 10%.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019, "value": 98858482, "unit": "tCO2e" }, "target": { "year": 2040, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 65451389, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134" },
+    { "id": "renault-neutral-world-2050", "category": "emissions", "type": "net_zero", "description": "Contribute to carbon neutrality worldwide (Scopes 1, 2 and 3) by 2050: 90% reduction vs 2019 plus permanent carbon capture of the remaining 10%.", "scopes": ["1", "2", "3"], "baseline": { "year": 2019, "value": 173861504, "unit": "tCO2e" }, "target": { "year": 2050, "value": 90, "unit": "% reduction" }, "latest": { "year": 2025, "value": 107354829, "unit": "tCO2e" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.134" },
+    { "id": "renault-water-2030", "category": "water", "type": "intensity", "description": "Reduce external water supply per vehicle produced to 3.0 m3/vehicle by 2030 (baseline 2021: 4.8 m3/vehicle).", "baseline": { "year": 2021, "value": 4.8, "unit": "m3/vehicle" }, "target": { "year": 2030, "value": 3, "unit": "m3/vehicle" }, "latest": { "year": 2025, "value": 3.2, "unit": "m3/vehicle" }, "validation": "self_declared", "source": "renault-urd-2025", "page": "PDF p.158" }
+  ],
+  "frameworks": [
+    { "name": "ESRS", "source": "renault-urd-2025", "page": "PDF p.83" },
+    { "name": "TCFD", "source": "renault-urd-2025", "page": "PDF p.119" }
+  ],
+  "dataGaps": [
+    { "metric": "water_withdrawal", "year": 2025, "kind": "missing", "description": "No total water withdrawal volume printed; only water consumption, recycled water and external supply per vehicle.", "source": "renault-urd-2025", "page": "PDF p.158" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "missing", "description": "Only renewable share of total energy (26%) is printed; no electricity-only percentage.", "source": "renault-urd-2025", "page": "PDF p.138" },
+    { "metric": "au_bev_sales", "year": 2025, "kind": "missing", "description": "No worldwide BEV unit sales in the report; only Europe passenger-car figure (c. 194,000) and mix percentages.", "source": "renault-urd-2025", "page": "PDF p.435" },
+    { "metric": "au_electrified_sales", "year": 2025, "kind": "ambiguous", "description": "'+605,000 Renault and Dacia electrified vehicles sold in 2025' has no stated geographic boundary; not recorded.", "source": "renault-urd-2025", "page": "PDF p.10" }
+  ],
+  "comparabilityNotes": ["Scope 1 and 2 cover the consolidated group and entities under operational control; the 2024 total including joint-controlled entities (RNTBCI at 51%) is slightly higher.", "Water is total consumption (surface water and groundwater; rainwater excluded; 2024 restated), not withdrawal.", "Waste excludes construction waste (57,223 t in 2025).", "Renault describes its SBTi targets as under review since end-2025; targets are recorded as self-declared."]
+}

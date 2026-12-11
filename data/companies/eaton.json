@@ -1,0 +1,63 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "eaton",
+    "name": "Eaton",
+    "legalName": "Eaton Corporation plc",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "ETN" }
+    ],
+    "hq": {
+      "city": "Dublin",
+      "country": "Ireland",
+      "lat": 53.35,
+      "lon": -6.26
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Electrical Components & Equipment (intelligent power management)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar fiscal year: the Form 10-K covers 'the fiscal year ended December 31, 2025' (cover page). Eaton's sustainability report is labelled by the calendar year it covers ('Eaton 2025 Sustainability Report', published July 2026)."
+    },
+    "website": "https://www.eaton.com",
+    "sustainabilityPage": "https://www.eaton.com/us/en-us/company/sustainability.html"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. Eaton's 2025 Sustainability Report (https://www.eaton.com/content/dam/eaton/company/sustainability/eaton-sustainability-report-2025.pdf), the only report PDF linked from its Sustainability and Reports and disclosures pages, could not be saved locally: on 2026-12-03 and again on 2026-12-10 every eaton.com URL tried (sustainability pages, the report PDF, regional copies including eaton.com.cn) returned HTTP 403 to curl -L with a browser user-agent, and WebFetch also got HTTP 403. The built-in browser opens the eaton.com pages (where the PDF link was found) but cannot save the PDF. Profile facts (legal name, NYSE ticker, Dublin HQ, fiscal year) come from the Form 10-K for 2025 filed on SEC EDGAR (XHTML page 0, cover). The 10-K has only a qualitative environment paragraph and no emissions, energy, water or waste figures.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "eaton-10k-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "eaton-10k-2025", "organisation": "Eaton Corporation plc", "title": "Annual Report on Form 10-K for the fiscal year ended December 31, 2025", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Inline XBRL filing from SEC EDGAR (filed 2026-02-26). The text extractor produces a single page marker (XHTML page 0) for the whole filing. Used for profile facts only." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "scope2Method": "market", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "scope2Method": "location", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: Eaton's 2025 Sustainability Report could not be downloaded (HTTP 403 bot block on eaton.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for emissions, greenhouse, Scope, energy, water, waste)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "Eaton 2025 Sustainability Report (https://www.eaton.com/content/dam/eaton/company/sustainability/eaton-sustainability-report-2025.pdf), linked from https://www.eaton.com/us/en-us/company/sustainability/eaton-2025-sustainability-report.html and https://www.eaton.com/us/en-us/company/sustainability/reports-disclosures.html (no separate ESG data book or spreadsheet is linked there). On 2026-12-03 and 2026-12-10 curl -L with a browser user-agent and WebFetch both got HTTP 403 (Akamai-style 'Access Denied') for the PDF and for every eaton.com page, including regional copies. The pages open in the built-in browser, which cannot save the PDF. Needs a manual download into data/external/reports/eaton/ as eaton-sr-2025.pdf." },
+    { "year": 2025, "kind": "missing", "description": "The 2025 Form 10-K has only a qualitative environment paragraph ('Our comprehensive sustainability strategy is driven by our mission to improve the quality of life and the environment...') and no emissions, energy, water or waste figures, so it cannot replace the sustainability report.", "source": "eaton-10k-2025", "page": "XHTML page 0" }
+  ],
+  "comparabilityNotes": ["Eaton reports on a calendar year (January to December).", "Eaton is domiciled in Ireland (Dublin HQ per the 10-K) but files US 10-K reports and is listed on the NYSE; its business also spans aerospace and mobility, beyond SASB RT-EE."]
+}

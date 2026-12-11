@@ -1,0 +1,108 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "legalName": "Qualcomm Incorporated",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "QCOM" }
+    ],
+    "hq": {
+      "city": "San Diego",
+      "country": "United States",
+      "lat": 32.72,
+      "lon": -117.16
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Semiconductors (fabless)",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "09-28",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends on the last Sunday of September. FY2025 = 30 Sep 2024 to 28 Sep 2025 (GRI index statement of use, About This Report). Some data (e.g. supplier emissions) are calendar-year (PDF p.63; p.47 fn 34)."
+    },
+    "website": "https://www.qualcomm.com",
+    "sustainabilityPage": "https://www.qualcomm.com/company/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the Performance Summary data tables (PDF pp.46-49) of the Qualcomm Corporate Responsibility Report 2025 (FY2025). Targets from PDF pp.11 and 36; SASB index p.60. Total energy not printed (not_found).",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "qualcomm-crr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated",
+      "scope": "Report states energy, air quality and GHG emissions data are third party verified (PDF p.63); verifier, level and indicator list not stated in the report. Report as a whole not externally assured."
+    }
+  },
+  "sources": [
+    { "id": "qualcomm-crr-2025", "organisation": "Qualcomm Incorporated", "title": "Corporate Responsibility Report 2025 (fiscal year 2025)", "type": "sustainability_report", "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/qualcomm-2025-corporate-responsibility-report.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF page numbers. Numbers use comma thousands separators; 'NR' = not reported, 'NA' = not applicable." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "qualcomm-crr-2025", "assurance": { "level": "not_stated", "scope": "Energy, air quality and GHG data stated as third party verified; report as a whole not externally assured (PDF p.63)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 44871, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 1 — Direct GHG emissions by weight | CO2e metric tons | 44,871" },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 84465, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 1 — Direct GHG emissions by weight | CO2e metric tons | 44,871 | 84,465", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 80589, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 1 — Direct GHG emissions by weight | CO2e metric tons | 44,871 | 84,465 | 80,589", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 108765, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 2 — Indirect GHG emissions by weight, market based | CO2e metric tons | 108,765", "scope2Method": "market" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 111157, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 2 — Indirect GHG emissions by weight, market based | CO2e metric tons | 108,765 | 111,157", "scope2Method": "market", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 157293, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 2 — Indirect GHG emissions by weight, market based | CO2e metric tons | 108,765 | 111,157 | 157,293", "scope2Method": "market", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 311111, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 2 — Indirect GHG emissions by weight, location based | CO2e metric tons | 311,111", "scope2Method": "location" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 300408, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Total Scope 2 — Indirect GHG emissions by weight, location based | CO2e metric tons | 311,111 | 300,408", "scope2Method": "location", "note": "Prior-year column of the FY2025 table. FY2023 is 'NR' (not reported)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 4308319, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Total Scope 3 — Other indirect GHG emissions by weight | CO2e metric tons | 4,308,319", "note": "Supplier emissions data represent the previous calendar year (table footnote 34)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 3931224, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Total Scope 3 — Other indirect GHG emissions by weight | CO2e metric tons | 4,308,319 | 3,931,224", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 5067139, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Total Scope 3 — Other indirect GHG emissions by weight | CO2e metric tons | 4,308,319 | 3,931,224 | 5,067,139", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 3018731, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Purchased goods and services | CO2e metric tons | 3,018,731" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 18164, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Capital goods | CO2e metric tons | 18,164" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 95341, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Fuel- and energy-related activities (not included in Scope 1 or Scope 2) | CO2e metric tons | 95,341" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 26316, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Upstream transportation and distribution | CO2e metric tons | 26,316" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 1687, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Waste generated in operations | CO2e metric tons | 1,687" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 36302, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Business travel | CO2e metric tons | 36,302" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 73724, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Employee commuting | CO2e metric tons | 73,724" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 1311, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Downstream transportation and distribution | CO2e metric tons | 1,311" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 1036727, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "Use of sold products | CO2e metric tons | 1,036,727" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 15, "unit": "tCO2e", "page": "PDF p.47", "reportedWording": "End-of-life treatment of sold products | CO2e metric tons | 15" },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "disclosed", "value": 2639, "unit": "tCO2e", "page": "PDF p.46", "reportedWording": "Perfluorocarbons (PFCs) | CO2e metric tons | 2,639", "note": "Printed as the Scope 1 'Perfluorocarbons (PFCs)' gas line; the report does not state that it equals the SASB TC-SC-110a.1 'perfluorinated compounds' total (HFCs, SF6 and NF3 are separate lines)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_found", "page": "PDF pp.47-48", "note": "No total energy figure is printed. Energy is given in mixed units (natural gas MMBtu, fuels in gallons, electricity/heating/cooling/steam MWh); total energy is printed only for manufacturing (728,571 GJ), which is a partial boundary. Not summed." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 70.95, "unit": "%", "page": "PDF p.48", "reportedWording": "Renewable electricity: Power Purchase Agreements (purchased) | Megawatt hours | 321,572 | 282,361 | 226,681", "status": "derived", "note": "Derived: (PPA 321,572 + RECs 225,941) / (non-renewable purchased 224,178 + PPA 321,572 + RECs 225,941) MWh = 70.95%. Purchased electricity only; onsite generation (2,513 MWh) excluded; RECs counted as renewable as the report does. No percentage of total electricity is printed." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 67.61, "unit": "%", "page": "PDF p.48", "reportedWording": "Renewable electricity: Power Purchase Agreements (purchased) | Megawatt hours | 321,572 | 282,361 | 226,681", "status": "derived", "note": "Derived: (282,361 + 192,818) / (227,623 + 282,361 + 192,818) MWh = 67.61%." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 535, "unit": "million gallons", "page": "PDF p.49", "reportedWording": "Total water withdrawals | Million gallons | 535" },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 547, "unit": "million gallons", "page": "PDF p.49", "reportedWording": "Total water withdrawals | Million gallons | 535 | 547", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 154, "unit": "million gallons", "page": "PDF p.49", "reportedWording": "Water consumed | Million gallons | 154" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 170, "unit": "million gallons", "page": "PDF p.49", "reportedWording": "Water consumed | Million gallons | 154 | 170", "note": "Prior-year column of the FY2025 table." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 6967, "unit": "t", "page": "PDF pp.48-49", "reportedWording": "Total non-hazardous waste generated | Metric tons | 5,940", "status": "derived", "note": "Derived: non-hazardous waste generated 5,940 t (PDF p.48) + hazardous waste generated 1,027 t (PDF p.49). No overall total is printed; the two categories are reported as separate totals." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 8411, "unit": "t", "page": "PDF pp.48-49", "reportedWording": "Total non-hazardous waste generated | Metric tons | 5,940 | 7,275", "status": "derived", "note": "Derived: 7,275 + 1,136 t." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 50, "unit": "%", "page": "PDF p.49", "reportedWording": "Global operational waste — diversion rate | % | 50" },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 53, "unit": "%", "page": "PDF p.49", "reportedWording": "Global operational waste — diversion rate | % | 50 | 53", "note": "Prior-year column of the FY2025 table. Same table prints 'Global operational waste — landfill | % | 75' which does not complement 50% diversion; see data gaps." }
+  ],
+  "targets": [
+    { "id": "qualcomm-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and Scope 2 (market-based) GHG emissions by 50 percent by 2030 from a 2020 base year.", "scopes": ["1", "2"], "baseline": { "year": 2020, "value": 315526, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2025, "value": 51, "unit": "% of target achieved" }, "validation": "not_stated", "source": "qualcomm-crr-2025", "page": "PDF p.36; p.11", "note": "p.36 target table: 'Percent of target achieved as of FY25 | 51 percent'; base year emissions covered 315,526 mtCO2e. p.11 also reports a 51 percent reduction since 2020. The report refers to 'SBTi validated objectives' (p.36) without stating which targets." },
+    { "id": "qualcomm-2030-scope3", "category": "emissions", "type": "absolute", "description": "Reduce Scope 3 GHG emissions by 25 percent by 2030 from a 2020 base year.", "scopes": ["3"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 25, "unit": "% reduction" }, "validation": "not_stated", "source": "qualcomm-crr-2025", "page": "PDF p.11; p.36", "note": "The report refers to 'Science Based Targets initiative (SBTi) validated objectives' (p.36) without stating which targets are validated." },
+    { "id": "qualcomm-2040-net-zero", "category": "emissions", "type": "net_zero", "description": "Reach net-zero GHG emissions across the value chain by 2040.", "scopes": ["1", "2", "3"], "target": { "year": 2040 }, "validation": "not_stated", "source": "qualcomm-crr-2025", "page": "PDF p.36; p.11" },
+    { "id": "qualcomm-2025-scope12-30", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and Scope 2 GHG emissions by 30 percent by 2025 from a 2014 base year (achieved).", "scopes": ["1", "2"], "baseline": { "year": 2014 }, "target": { "year": 2025, "value": 30, "unit": "% reduction" }, "latest": { "year": 2025, "value": 58, "unit": "% reduction since 2014" }, "validation": "not_stated", "source": "qualcomm-crr-2025", "page": "PDF p.11; p.36" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported with reference to the GRI Standards; GRI Content Index", "source": "qualcomm-crr-2025", "page": "PDF p.55" },
+    { "name": "SASB", "detail": "SASB Index (Semiconductors, TC-SC)", "source": "qualcomm-crr-2025", "page": "PDF p.60" },
+    { "name": "TCFD", "detail": "TCFD index", "source": "qualcomm-crr-2025", "page": "PDF p.62" },
+    { "name": "CDP", "detail": "SASB index cites the 2025 CDP response (pp.29-33) for emissions reduction targets", "source": "qualcomm-crr-2025", "page": "PDF p.60" }
+  ],
+  "initiatives": [],
+  "dataGaps": [
+    { "metric": "energy_total", "year": 2025, "kind": "missing", "description": "No total energy consumption is printed; energy is in mixed units and only manufacturing total energy (728,571 GJ, 'Total energy consumed in manufacturing') is given. Not summed or substituted.", "source": "qualcomm-crr-2025", "page": "PDF pp.47-48" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Group renewable electricity share is derived from MWh lines; the report prints only 'Renewable energy used in manufacturing' (56%) as a percentage, which is a different boundary and basis.", "source": "qualcomm-crr-2025", "page": "PDF p.48" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "Same table prints 'Global operational waste — diversion rate' 50% and 'Global operational waste — landfill' 75%, which do not complement each other; basis of the landfill row not explained.", "source": "qualcomm-crr-2025", "page": "PDF p.49" },
+    { "metric": "waste_total", "year": 2025, "kind": "other", "description": "No overall waste total printed; the recorded value sums non-hazardous and hazardous totals (derived).", "source": "qualcomm-crr-2025", "page": "PDF pp.48-49" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Scope 3 categories 8, 10, 13, 14 and 15 are printed as 'NA' (not applicable); not recorded as zero.", "source": "qualcomm-crr-2025", "page": "PDF p.47" },
+    { "year": 2025, "kind": "missing", "description": "The report says energy, air quality and GHG data are third party verified, but does not name the verifier or assurance level; the separate GHG verification statement is a different document and was not downloaded.", "source": "qualcomm-crr-2025", "page": "PDF p.63" }
+  ],
+  "comparabilityNotes": ["Qualcomm is fabless but operates three small manufacturing sites; Scope 1 includes process gases (HFC, PFC, SF6, NF3) from them.", "Scope 3 supplier data represent the previous calendar year; prior-year End-of-Life category values were restated (fn 35, p.47).", "Water is reported in million gallons (unconverted); renewable electricity share counts purchased RECs and PPAs.", "Latest-year Scope 1 fell 47% year on year (84,465 to 44,871 t), largely from lower process-gas and natural gas use; cogeneration plant decommissioning is noted on p.40."]
+}

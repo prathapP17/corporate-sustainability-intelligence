@@ -1,12 +1,14 @@
 {
-  "$comment": "Budgets per page on a production build (npm run build && npm run perf). Sizes are compressed bytes transferred by the page itself (not link prefetches); time is the median server response over 3 loads.",
+  "$comment": "Budgets per page on a production build (npm run build && npm run perf). Sizes are compressed bytes transferred by the page itself (not link prefetches); time is the median server response over 3 loads. HTML budgets for pages that list every company (/, /compare, /targets, /transparency) were raised on 2026-12-11 when the dataset grew from 10 to 117 companies: their HTML scales with company count (JS and TTFB budgets unchanged).",
   "defaults": {
     "maxJsKb": 170,
     "maxHtmlKb": 80,
     "maxTtfbMs": 250
   },
   "pages": {
-    "/": {},
+    "/": {
+      "maxHtmlKb": 110
+    },
     "/companies": {},
     "/companies/apple": {
       "maxJsKb": 300
@@ -14,13 +16,19 @@
     "/companies/toyota": {
       "maxJsKb": 300
     },
-    "/compare": {},
+    "/compare": {
+      "maxHtmlKb": 120
+    },
     "/peers/consumer_staples": {},
     "/peers/tech_hardware_semis": {},
-    "/targets": {},
+    "/targets": {
+      "maxHtmlKb": 220
+    },
     "/scope3": {},
     "/industry": {},
-    "/transparency": {},
+    "/transparency": {
+      "maxHtmlKb": 100
+    },
     "/rankings": {},
     "/methodology": {},
     "/downloads": {},

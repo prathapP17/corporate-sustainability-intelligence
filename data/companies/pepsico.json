@@ -1,0 +1,64 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "pepsico",
+    "name": "PepsiCo",
+    "legalName": "PepsiCo, Inc.",
+    "listings": [
+      { "exchange": "Nasdaq", "ticker": "PEP" }
+    ],
+    "hq": {
+      "city": "Purchase, New York",
+      "country": "United States",
+      "lat": 41.04,
+      "lon": -73.71
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Beverages (snacks, convenient foods and beverages)",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"],
+      "classificationNote": "PepsiCo has a very large beverage business (Pepsi-Cola, Gatorade, Mountain Dew, etc.) alongside Frito-Lay and Quaker snacks and foods. It is classified under SASB Processed Foods (FB-PF) as the closest single industry; SASB Non-Alcoholic Beverages (FB-NB) is not in this benchmark's industry list."
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "The Form 10-K covers the 'fiscal year ended December 27, 2025' (cover page); PepsiCo's fiscal year ends on the last Saturday of December. The sustainability report's metric period was not read; calendar-year reporting is assumed only for the label."
+    },
+    "website": "https://www.pepsico.com",
+    "sustainabilityPage": "https://www.pepsico.com/sustainability"
+  },
+  "researchStatus": "profile_only",
+  "researchNotes": "Profile only. PepsiCo's 2025 ESG Summary (https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/esg-topics/ESG-Summary-2025.pdf) and its ESG Performance Metrics and Calculation Methodology file could not be saved: on 2026-12-10 every pepsico.com URL tried (report PDF, SASB index PDF, ESG topic pages) returned HTTP 403 to curl -L with a browser user-agent, and WebFetch also got HTTP 403. Profile facts (legal name, Nasdaq ticker PEP, Purchase NY HQ, fiscal year) come from the Form 10-K for the fiscal year ended 27 December 2025 on SEC EDGAR (XHTML page 0). The 10-K has only qualitative environmental text and no emissions, energy, water or waste figures.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "pepsico-10k-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "pepsico-10k-2025", "organisation": "PepsiCo, Inc.", "title": "Annual Report on Form 10-K for the fiscal year ended December 27, 2025", "type": "regulatory_filing", "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Inline XBRL filing from SEC EDGAR. The text extractor produces a single page marker (XHTML page 0) for the whole filing. Used for profile facts only." }
+  ],
+  "reports": [],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "not_assessed", "scope2Method": "market", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_assessed", "scope2Method": "location", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "energy_total", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." },
+    { "metric": "waste_total", "year": 2025, "state": "not_assessed", "note": "Not researched: PepsiCo's 2025 ESG Summary and ESG Performance Metrics file could not be downloaded (HTTP 403 bot block on pepsico.com for curl and WebFetch). The 2025 Form 10-K contains no environmental figures (searched for greenhouse, Scope, emissions, water withdrawal)." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "initiatives": [],
+  "dataGaps": [
+    { "year": 2025, "kind": "blocked_source", "description": "PepsiCo 2025 ESG Summary (https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/esg-topics/ESG-Summary-2025.pdf) and the 2025 ESG Performance Metrics and Calculation Methodology file (linked from https://www.pepsico.com/esg-topics/calculation-methodology; the metrics file holds the environmental data tables). On 2026-12-10 curl -L with a browser user-agent and WebFetch both got HTTP 403 for the PDF and for pepsico.com pages generally. Needs a manual download into data/external/reports/pepsico/ (suggested names pepsico-esg-summary-2025.pdf and pepsico-esg-metrics-2025.pdf)." },
+    { "year": 2025, "kind": "missing", "description": "The 2025 Form 10-K has only qualitative environmental text (environmental laws, climate risk) and no emissions, energy, water or waste figures, so it cannot replace the ESG report.", "source": "pepsico-10k-2025", "page": "XHTML page 0" }
+  ],
+  "comparabilityNotes": ["PepsiCo's fiscal year ends on the last Saturday of December (27 December 2025 for FY2025).", "PepsiCo spans snacks/foods and beverages; SASB FB-PF is used as the closest single industry, so beverage-specific metrics (FB-NB) are not covered."]
+}

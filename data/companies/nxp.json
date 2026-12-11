@@ -1,0 +1,124 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "nxp",
+    "name": "NXP Semiconductors",
+    "legalName": "NXP Semiconductors N.V.",
+    "listings": [
+      { "exchange": "NASDAQ", "ticker": "NXPI" }
+    ],
+    "hq": {
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "lat": 51.44,
+      "lon": 5.47
+    },
+    "region": "Europe",
+    "industry": {
+      "gics": "Semiconductors",
+      "sasb": "Semiconductors (TC-SC)",
+      "sasbCodes": ["TC-SC"]
+    },
+    "peerGroup": "tech_hardware_semis",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 Corporate Sustainability Report covers 1 January to 31 December 2025 (PDF p.10); the reporting period aligns with annual financial reporting (GRI 2-3, PDF p.77)."
+    },
+    "website": "https://www.nxp.com",
+    "sustainabilityPage": "https://www.nxp.com/company/about-nxp/sustainability:CORP_SOCIAL_RESP"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the EHS data appendix (PDF pp.53-61) of the 2025 Corporate Sustainability Report; assurance scope from the EY Independent Limited Assurance Statement 2025 (PDF pp.2-4); targets from PDF pp.11 and 90. The 2025 SASB Index was cross-checked (PDF p.2).",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "nxp-csr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "EY's limited assurance covers only FY2025 Scope 1 and Scope 2 GHG emissions; no other information in the report is assured (assurance statement PDF p.3)."
+    }
+  },
+  "sources": [
+    { "id": "nxp-csr-2025", "organisation": "NXP Semiconductors N.V.", "title": "Corporate Sustainability Report 2025", "type": "sustainability_report", "url": "https://cache.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2025.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Printed page numbers equal PDF page numbers. Downloaded from NXP's own document host cache.nxp.com; the www.nxp.com copy of the same path returned an HTTP 404 'Page not available' page to the scripted download. EHS data appendix PDF pp.53-62. Water figures are printed in m³ (extracted as 'm' with a separate superscript 3); waste figures in kg." },
+    { "id": "nxp-sasb-2025", "organisation": "NXP Semiconductors N.V.", "title": "2025 SASB Index", "type": "other", "url": "https://cache.nxp.com/docs/en/supporting-information/2025-SASB.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Separate SASB TC-SC index. Its figures match the CSR data tables (Scope 1 206,637 t; PFCs 121,774 t; energy 6,603,502 GJ; water withdrawn 11,148 thousand m³; hazardous waste 7,321 t)." },
+    { "id": "nxp-assurance-2025", "organisation": "EY Accountants B.V.", "title": "2025 Independent Limited Assurance Statement (FY25 Scope 1 and 2 GHG emissions)", "type": "assurance_statement", "url": "https://cache.nxp.com/docs/en/supporting-information/Independent-Assurance-Statement-2025.pdf", "accessed": "2026-11-25", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Limited assurance under Dutch Standard 3000A, signed Amsterdam, 30 March 2026. Covers Scope 1 and 2 (market- and location-based) on CSR pages 53 and 54; 2022-2024 comparatives not assured." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "nxp-csr-2025", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "FY2025 Scope 1 and Scope 2 (market- and location-based) GHG emissions only; intensity metrics and all other information not assured (assurance statement PDF pp.2-3; CSR PDF p.53)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 206637, "unit": "tCO2e", "page": "PDF p.54", "coverage": "Manufacturing sites (chemical processes and fuel combustion), plus leased vehicles in 'Other Scope 1 emissions' from 2025 (PDF p.54 notes 5 and 8)", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "FY25 Scope 1 and 2 GHG emissions (ISAE-equivalent Dutch Standard 3000A)" }, "reportedWording": "Total Scope 1 emissions | tCO2e | 538,751 | 370,696 | 254,936 | 206,637", "note": "Includes PFCs 121,774, CO2 47,106, N2O 17,771, HTFs 17,053 and other 2,933 tCO2e (PDF pp.53-54). Also stated in the SASB Index (TC-SC-110a.1)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 254936, "unit": "tCO2e", "page": "PDF p.54", "coverage": "Manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 1 emissions | tCO2e | 538,751 | 370,696 | 254,936", "note": "Prior-year column of the 2025 data table; 2022-2024 values are not assured (assurance statement PDF p.3)." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 370696, "unit": "tCO2e", "page": "PDF p.54", "coverage": "Manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 1 emissions | tCO2e | 538,751 | 370,696" },
+    { "metric": "ghg_scope1", "year": 2022, "state": "disclosed", "value": 538751, "unit": "tCO2e", "page": "PDF p.54", "coverage": "Manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 1 emissions | tCO2e | 538,751" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 423655, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "FY25 Scope 1 and 2 GHG emissions (market- and location-based)" }, "reportedWording": "Total Scope 2 (market-based) emissions | tCO2e | 640,503 | 530,582 | 462,051 | 423,655", "note": "Market-based uses supplier-specific factors and residual-mix factors; RECs (hydro, biomass, biogas) claimed at Nijmegen, Bangkok, Tianjin and Kuala Lumpur (PDF p.20)." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 462051, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 2 (market-based) emissions | tCO2e | 640,503 | 530,582 | 462,051" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 530582, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 2 (market-based) emissions | tCO2e | 640,503 | 530,582" },
+    { "metric": "ghg_scope2_market", "year": 2022, "state": "disclosed", "value": 640503, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 2 (market-based) emissions | tCO2e | 640,503" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 708581, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "FY25 Scope 1 and 2 GHG emissions (market- and location-based)" }, "reportedWording": "Total Scope 2 (location-based) emissions | tCO e | 753,961 | 708,581", "note": "Location-based figures are printed for 2024 and 2025 only. Also stated in the Climate chapter: '708,581 tCO e compared to 423,655' (PDF p.21)." },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 753961, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.54", "coverage": "All manufacturing sites and the largest non-manufacturing sites (PDF p.54 note 8)", "reportedWording": "Total Scope 2 (location-based) emissions | tCO e | 753,961" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 8446020, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Total Scope 3 emissions | tCO2e | 18,505,545 | 11,716,458 | 9,517,361 | 8,446,020", "note": "Categories 1-13 and 15 reported; category 14 'Not Applicable'. Category 11 (use of sold products) is 64.5% of the total (PDF p.22)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 9517361, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Total Scope 3 emissions | tCO2e | 18,505,545 | 11,716,458 | 9,517,361", "note": "Restated in the 2025 report: categories 1, 2, 5, 10, 11 and 12 were restated for 2022-2024 with additional data (PDF p.54 note 9)." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 11716458, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Total Scope 3 emissions | tCO2e | 18,505,545 | 11,716,458", "note": "Restated in the 2025 report (PDF p.54 note 9)." },
+    { "metric": "ghg_scope3_total", "year": 2022, "state": "disclosed", "value": 18505545, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Total Scope 3 emissions | tCO2e | 18,505,545", "note": "Restated in the 2025 report (PDF p.54 note 9). Scope 3 target base year." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 2590585, "unit": "tCO2e", "page": "PDF p.54", "reportedWording": "Category 1 — Purchased Goods and Services | tCO2e | 3,301,327 | 3,175,622 | 2,905,797 | 2,590,585" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 156320, "unit": "tCO2e", "page": "PDF p.54", "reportedWording": "Category 2 — Capital Goods | tCO2e | 299,200 | 238,759 | 245,242 | 156,320" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 92099, "unit": "tCO2e", "page": "PDF p.54", "reportedWording": "Category 3 — Fuel- and Energy-Related Activities | tCO2e | 93,645 | 89,852 | 92,106 | 92,099" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 9877, "unit": "tCO2e", "page": "PDF p.54", "reportedWording": "Category 4 — Upstream Transportation and Distribution | tCO e | 13,154 | 10,313 | 10,380 | 9,877" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 12417, "unit": "tCO2e", "page": "PDF p.54", "reportedWording": "Category 5 — Waste Generated in Operations | tCO2e | 9,762 | 10,475 | 14,175 | 12,417" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 14058, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 6 — Business Travel | tCO2e | 9,092 | 12,980 | 14,679 | 14,058" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 47902, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 7 — Employee Commuting | tCO2e | 63,079 | 64,805 | 51,296 | 47,902" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 6298, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 8 — Upstream Leased Assets | tCO2e | 6,441 | 6,768 | 6,245 | 6,298" },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 5600, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 9 — Downstream Transportation and Distribution | tCO2e | 13,306 | 10,583 | 7,213 | 5,600" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 51383, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 10 — Processing of Sold Products | tCO2e | 72,924 | 54,661 | 50,617 | 51,383" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 5449919, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 11 — Use of Sold Products | tCO2e | 14,619,455 | 8,037,858 | 6,115,541 | 5,449,919" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 2173, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 12 — End-of-life Treatment of Sold Products | tCO2e | 2,626 | 2,229 | 2,119 | 2,173" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 461, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 13 — Downstream Leased Assets | tCO2e | 649 | 674 | 692 | 461" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.55", "reportedWording": "Category 14 — Franchises | tCO2e | Not Applicable", "note": "Reported as 'Not Applicable' for all years." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 6930, "unit": "tCO2e", "page": "PDF p.55", "reportedWording": "Category 15 — Investments | tCO2e | 886 | 880 | 1,258 | 6,930" },
+    { "metric": "sc_pfc_emissions", "year": 2025, "state": "disclosed", "value": 121774, "unit": "tCO2e", "page": "PDF p.53", "coverage": "Manufacturing sites", "assurance": { "level": "limited", "provider": "EY Accountants B.V.", "scope": "Component of FY25 Scope 1 on CSR page 53, within the assured Scope 1 and 2 GHG emissions" }, "reportedWording": "PFCs | tCO2e | 408,563 | 282,709 | 179,907 | 121,774", "note": "NF3 is reported as part of PFCs (32,262 tCO2e in 2025, PDF p.53 note 4); SF6 from PFCs and HTFs is shown separately for illustration (24,827 tCO2e, PDF p.54). Same figure in the SASB Index TC-SC-110a.1." },
+    { "metric": "sc_pfc_emissions", "year": 2024, "state": "disclosed", "value": 179907, "unit": "tCO2e", "page": "PDF p.53", "coverage": "Manufacturing sites", "reportedWording": "PFCs | tCO2e | 408,563 | 282,709 | 179,907" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 6603502, "unit": "GJ", "page": "PDF p.57", "coverage": "Manufacturing sites only (PDF p.57 note 14)", "reportedWording": "Total energy consumption | GJ | 6,766,117 | 6,700,481 | 6,652,925 | 6,603,502", "note": "Electricity 5,761,846 GJ + fuel 841,656 GJ; heating, cooling and steam 0. Same figure in the SASB Index TC-SC-130a.1. A separate MWh table for manufacturing sites gives 1,838,286 MWh (PDF p.56); see data gaps." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 6652925, "unit": "GJ", "page": "PDF p.57", "coverage": "Manufacturing sites only (PDF p.57 note 14)", "reportedWording": "Total energy consumption | GJ | 6,766,117 | 6,700,481 | 6,652,925" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 47, "unit": "%", "page": "PDF p.57", "coverage": "Manufacturing sites only (PDF p.57 note 15)", "reportedWording": "Percentage of renewable electricity | % | 35% | 39% | 44% | 47%", "note": "Renewable electricity 757,462,323 kWh. The 41% in the SASB Index (TC-SC-130a.1) is the renewable share of total energy, not of electricity." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 44, "unit": "%", "page": "PDF p.57", "coverage": "Manufacturing sites only (PDF p.57 note 15)", "reportedWording": "Percentage of renewable electricity | % | 35% | 39% | 44%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 11147755, "unit": "m3", "page": "PDF p.58", "coverage": "Manufacturing sites", "reportedWording": "Total water withdrawal | m | 12,719,402 | 12,587,123 | 12,320,892 | 11,147,755", "note": "Unit printed as m³ (superscript lost in extraction). Groundwater 736,613 + third-party water 10,411,142 m³. 28% withdrawn in regions of high or extremely high baseline water stress (PDF p.59)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 12320892, "unit": "m3", "page": "PDF p.58", "coverage": "Manufacturing sites", "reportedWording": "Total water withdrawal | m | 12,719,402 | 12,587,123 | 12,320,892" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 3041030, "unit": "m3", "page": "PDF p.58", "coverage": "Manufacturing sites", "reportedWording": "Total water consumption | m | 3,944,367 | 3,690,676 | 2,883,692 | 3,041,030" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 2883692, "unit": "m3", "page": "PDF p.58", "coverage": "Manufacturing sites", "reportedWording": "Total water consumption | m | 3,944,367 | 3,690,676 | 2,883,692" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 20728600, "unit": "kg", "page": "PDF p.60", "coverage": "Predominantly manufacturing sites (PDF p.26)", "reportedWording": "Total waste | kg | 23,169,385 | 22,914,182 | 22,302,529 | 20,728,600", "note": "Includes 433,216 kg one-time waste; regular ongoing waste 20,295,384 kg." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 22302529, "unit": "kg", "page": "PDF p.60", "coverage": "Predominantly manufacturing sites (PDF p.26)", "reportedWording": "Total waste | kg | 23,169,385 | 22,914,182 | 22,302,529 | 20,728,600", "note": "Prior-year column of the 2025 EHS metrics table." },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 22914182, "unit": "kg", "page": "PDF p.60", "coverage": "Predominantly manufacturing sites (PDF p.26)", "reportedWording": "Total waste | kg | 23,169,385 | 22,914,182 | 22,302,529 | 20,728,600", "note": "Prior-year column of the 2025 EHS metrics table." },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 94, "unit": "%", "page": "PDF p.61", "coverage": "Regular (ongoing) waste, predominantly manufacturing sites; one-time waste excluded (PDF pp.26, 60)", "reportedWording": "Overall waste recycling rate | % | 83% | 86% | 89% | 94%", "note": "Reported as 'recycling rate'; it includes waste-to-energy (incineration with energy recovery). Excluding waste-to-energy the 2025 rate is 73% (PDF p.26)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 89, "unit": "%", "page": "PDF p.61", "coverage": "Regular (ongoing) waste, predominantly manufacturing sites", "reportedWording": "Overall waste recycling rate | % | 83% | 86% | 89%", "note": "Includes waste-to-energy (PDF p.26)." }
+  ],
+  "targets": [
+    { "id": "nxp-s12-2027", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 emissions by 35% by 2027 from a 2021 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2027, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 47, "unit": "% reduction" }, "validation": "self_declared", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.90", "note": "TCFD target table marks this target 'SBTi validated: No' (PDF p.90)." },
+    { "id": "nxp-s12-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 emissions by 55% by 2030 from a 2021 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2021 }, "target": { "year": 2030, "value": 55, "unit": "% reduction" }, "latest": { "year": 2025, "value": 47, "unit": "% reduction" }, "validation": "sbti_validated", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.90", "note": "TCFD target table: 'Yes (1.5°C pathway)' (PDF p.90)." },
+    { "id": "nxp-s3-2033", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 3 emissions by 35% by 2033 from a 2022 baseline.", "scopes": ["3"], "baseline": { "year": 2022 }, "target": { "year": 2033, "value": 35, "unit": "% reduction" }, "latest": { "year": 2025, "value": 54, "unit": "% reduction" }, "validation": "sbti_validated", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.90", "note": "Report states the target has been achieved but results may fluctuate (PDF p.21)." },
+    { "id": "nxp-carbon-neutral-2035", "category": "emissions", "type": "qualitative", "description": "Carbon neutrality for Scope 1 and 2 by 2035, reducing emissions where feasible and offsetting any remaining Scope 1 and 2 emissions.", "scopes": ["1", "2"], "target": { "year": 2035 }, "validation": "self_declared", "source": "nxp-csr-2025", "page": "PDF p.11", "note": "Carbon-neutrality ambition relying on offsets, not a net-zero target; the report states it has not received SBTi validation." },
+    { "id": "nxp-re-2027", "category": "energy", "type": "increase_to", "description": "Use 50% renewable electricity by 2027 (2021 baseline), through unbundled RECs, PPAs and self-generation.", "baseline": { "year": 2021 }, "target": { "year": 2027, "value": 50, "unit": "% renewable electricity" }, "latest": { "year": 2025, "value": 47, "unit": "% renewable electricity" }, "validation": "self_declared", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.90", "note": "Not validated by SBTi (PDF p.11 note 2)." },
+    { "id": "nxp-wastewater-2027", "category": "water", "type": "increase_to", "description": "Recycle 60% of wastewater by 2027 (2021 baseline).", "baseline": { "year": 2021 }, "target": { "year": 2027, "value": 60, "unit": "% wastewater recycled" }, "latest": { "year": 2025, "value": 61, "unit": "% wastewater recycled" }, "validation": "self_declared", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.90" },
+    { "id": "nxp-waste-2027", "category": "waste", "type": "increase_to", "description": "Recycle 90% of waste by 2027 (2021 baseline); the recycling rate includes waste-to-energy.", "baseline": { "year": 2021 }, "target": { "year": 2027, "value": 90, "unit": "% waste recycled" }, "latest": { "year": 2025, "value": 94, "unit": "% waste recycled" }, "validation": "not_stated", "source": "nxp-csr-2025", "page": "PDF p.11; PDF p.26" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Report developed 'with reference to' the GRI Standards; GRI content index included.", "source": "nxp-csr-2025", "page": "PDF p.10; PDF p.77" },
+    { "name": "SASB", "detail": "Report informed by SASB; separate 2025 SASB Index for the Semiconductors standard (TC-SC).", "source": "nxp-csr-2025", "page": "PDF p.10" },
+    { "name": "TCFD", "detail": "Report aligned with TCFD; TCFD sub-section in the appendices.", "source": "nxp-csr-2025", "page": "PDF p.10; PDF pp.89-90" },
+    { "name": "TNFD", "detail": "Biodiversity assessments follow the TNFD LEAP approach (assessments at 4 sites).", "source": "nxp-csr-2025", "page": "PDF p.27" }
+  ],
+  "initiatives": [
+    { "name": "UN Global Compact", "detail": "Active signatory; completed the Communication on Progress in 2025.", "source": "nxp-csr-2025", "page": "PDF p.10" }
+  ],
+  "dataGaps": [
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "ambiguous", "description": "The 94% 'overall waste recycling rate' counts waste-to-energy as recycled and covers regular waste only; excluding waste-to-energy the 2025 rate is 73%.", "source": "nxp-csr-2025", "page": "PDF p.26; PDF p.61" },
+    { "metric": "energy_total", "year": 2025, "kind": "boundary_mismatch", "description": "Energy, renewable-electricity share and water cover manufacturing sites only, whereas Scope 2 covers all manufacturing and the largest non-manufacturing sites (non-manufacturing electricity 48,104,738 kWh is reported separately).", "source": "nxp-csr-2025", "page": "PDF pp.54, 57-58" },
+    { "metric": "energy_total", "year": 2025, "kind": "ambiguous", "description": "Two manufacturing-site energy totals are printed: 6,603,502 GJ (PDF p.57, also in the SASB Index) and 1,838,286 MWh (PDF p.56, about 6,617,830 GJ). The GJ figure is recorded.", "source": "nxp-csr-2025", "page": "PDF pp.56-57" },
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "other", "description": "Total Scope 1, 2 and 3 for 2025 is 9,076,312 tCO2e in the EHS data table but 9,076,321 tCO2e in the TCFD metrics table (a 9 t discrepancy).", "source": "nxp-csr-2025", "page": "PDF p.53; PDF p.90" }
+  ],
+  "comparabilityNotes": ["Environmental data covers owned, controlled and leased manufacturing sites; only some metrics include non-manufacturing sites (PDF p.10). Scope 1, energy, renewable electricity and water are manufacturing-site figures; Scope 2 adds the largest non-manufacturing sites.", "Scope 2 market-based relies on unbundled RECs (hydro, biomass, biogas) at four sites; location-based 2025 is 708,581 vs market-based 423,655 tCO2e (PDF pp.20-21).", "Scope 3 categories 1, 2, 5, 10, 11 and 12 were restated for 2022-2024 in the 2025 report; prior-year Scope 3 values here are the restated figures (PDF p.54 note 9).", "Only FY2025 Scope 1 and 2 are externally assured (EY, limited); 2022-2024 comparatives and all other metrics are unassured.", "The waste 'recycling rate' includes waste-to-energy; excluding it the 2025 rate is 73%."]
+}

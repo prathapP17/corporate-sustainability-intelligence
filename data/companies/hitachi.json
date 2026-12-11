@@ -1,0 +1,91 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "hitachi",
+    "name": "Hitachi",
+    "legalName": "Hitachi, Ltd.",
+    "listings": [
+      { "exchange": "TSE", "ticker": "6501" }
+    ],
+    "hq": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.77
+    },
+    "region": "Asia-Pacific",
+    "industry": {
+      "gics": "Industrial and digital conglomerate (power grids, rail, digital systems, industrial equipment)",
+      "sasb": "Electrical & Electronic Equipment (RT-EE)",
+      "sasbCodes": ["RT-EE"],
+      "classificationNote": "Hitachi is a diversified conglomerate (digital systems and services, energy and power grids, mobility and rail, industrial and building systems). Classified under SASB Electrical & Electronic Equipment (RT-EE) as the closest industry; it spans several others, so industry-specific metrics cover only part of the group."
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "03-31",
+      "labelConvention": "start_year",
+      "note": "Hitachi labels its April-March year by the year it starts: the ESG Data Book 2026 reports 'fiscal 2025 (April 1, 2025, to March 31, 2026)' and its tables are headed FY2025; stored as 2025 (start_year), the same convention as Toyota and the opposite of Honda."
+    },
+    "website": "https://www.hitachi.com/en/",
+    "sustainabilityPage": "https://www.hitachi.com/en/sustainability/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the Hitachi ESG Data Book 2026 (published September 2026): overview and assurance PDF p.1, GHG value chain p.3, energy p.4, GHG p.5, waste p.6, water p.7 (PDF pages). The data book gives no targets, frameworks index or industry-specific metrics; the Sustainability Report 2026, Integrated Report 2026 and GRI/SASB indexes were not downloaded (outside the authorised document scope), so targets are not recorded.",
+  "lastReviewed": "2026-12-11",
+  "defaults": {
+    "source": "hitachi-esg-data-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "none",
+      "scope": "Not in the assurance scope (PDF p.1)"
+    }
+  },
+  "sources": [
+    { "id": "hitachi-esg-data-2026", "organisation": "Hitachi, Ltd.", "title": "Hitachi ESG Data Book 2026", "type": "esg_data_book", "url": "https://www.hitachi.com/content/dam/hitachi/global/en/sustainability/media/download/en_esg_data2026.pdf", "accessed": "2026-12-11", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Fiscal 2025 = 1 April 2025 to 31 March 2026. PDF page = printed page + 1 (printed 'Data Book | 2' = PDF p.3). GHG in Mt-CO2e (value chain table) and kt-CO2e (p.5); energy in GWh; water in million m3; waste in kt. Environmental boundary: Hitachi, Ltd. plus 606 consolidated subsidiaries (607 companies)." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "esg_data_book", "source": "hitachi-esg-data-2026", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC", "scope": "Energy inputs, Scope 1, Scope 2 (market-based), Scope 3 categories 1 and 11, total water withdrawal, water effluents discharged and water quality (BOD/COD); ISAE 3000 (Revised) and ISAE 3410 (PDF p.1)" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 0.3, "unit": "MtCO2e", "page": "PDF p.3", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" }, "reportedWording": "Direct emissions* | Hitachi Group | 0.30 | 0.14", "note": "Group figure aggregated for all manufacturing and non-manufacturing sites of categories A and B. The 'Of which, category A' row (0.29 Mt) is a subset and is not recorded. Equals energy-related direct CO2 (268 kt) plus non-energy GHGs (35.4 kt) on PDF p.5, rounded." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 0.16, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.3", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" }, "reportedWording": "Energy-related indirect emissions* | Hitachi Group | 0.16 | 0.07", "note": "Report states electricity CO2 is calculated with the market-based method (PDF pp.3, 5); assurance statement says Scope 2 is market-based (PDF p.1)." },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "not_found", "page": "PDF pp.3, 5", "note": "Only the market-based Scope 2 figure is printed in the ESG Data Book 2026 (PDF pp.1-5)." },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 209.18, "unit": "MtCO2e", "page": "PDF p.3", "reportedWording": "Scope 3 Total | Hitachi Group | 209.18 | 99.78", "note": "Only categories 1 and 11 are assured. Category 11 is 91.33% of all Scope 1, 2 and 3 emissions." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 15.09, "unit": "MtCO2e", "page": "PDF p.3", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" } },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 1.44, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 0.06, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 0.5, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0.02, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.05, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.11, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.3", "note": "Printed as 'Included in Scope 1 and 2'; no separate figure." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 0.01, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "disclosed", "value": 0.02, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 191.46, "unit": "MtCO2e", "page": "PDF p.3", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" } },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 0.22, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 0.02, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.3", "note": "Printed as 'N/A' (no franchises)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 0.18, "unit": "MtCO2e", "page": "PDF p.3" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 2948, "unit": "GWh", "page": "PDF p.4", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" }, "reportedWording": "Hitachi Group | GWh | 9,957 | 5,387 | 3,353 | 3,178 | 2,948", "note": "The row label ('Energy inputs' total) is not preserved in the text extraction; the figure equals the sum of the component rows on the same page (electricity 1,045 + non-renewable electricity 355 + biofuel 64 + city gas 89 + LPG/LNG 969 + other natural gas 286 + fuel oil 78 + steam/hot water/cold water 62 = 2,948 GWh)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 3178, "unit": "GWh", "page": "PDF p.4" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "not_found", "page": "PDF p.4", "note": "No renewable-electricity percentage is printed. The energy table's 'Renewable energy' heading is missing from the extracted text, so which rows are renewable could not be confirmed and no share is derived. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 9.46, "unit": "million m3", "page": "PDF p.7", "assurance": { "level": "limited", "provider": "Ernst & Young ShinNihon LLC" }, "reportedWording": "Total water withdrawal* | Hitachi Group | Million m | 26.03 | 14.23 | 10.59 | 9.20/(1.26) | 9.46 /(1.38)", "note": "All areas; 1.38 million m3 is from water-stressed areas. FY2025 covers all manufacturing sites; earlier years covered Category A sites only (PDF p.7 note *1)." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 9.2, "unit": "million m3", "page": "PDF p.7", "note": "Narrower boundary (Category A manufacturing sites)." },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1.17, "unit": "million m3", "page": "PDF p.8", "reportedWording": "Total consumption | All areas / (Areas with water stress) | Hitachi Group | Million m | 4.78 | 2.08 | 1.45 | 0.98 /(0.28) | 1.17 /(0.35)", "note": "Not in the assurance scope." },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 162, "unit": "kt", "page": "PDF p.6", "reportedWording": "Total waste and valuables generated | Total / (hazardous) | Hitachi Group | kt | 1,111 /(61) | 356 /(57) | 164 /(13) | 154 /(14) | 162 /(14)", "note": "'Waste and valuables generated', of which 14 kt hazardous (Basel Convention). Not in the assurance scope." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 154, "unit": "kt", "page": "PDF p.6" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF p.6", "note": "Waste is split into waste reduction, reuse, materials recycled, thermal recovery and landfill, but no diversion rate is printed; a rate was not derived because the categories overlap with 'valuables' and sum to the total only by inference." }
+  ],
+  "targets": [],
+  "frameworks": [],
+  "dataGaps": [
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "The energy table (PDF p.4) lost its 'Renewable energy' heading in extraction. The derived 74.6% assumes the electricity rows (total 1,045 GWh) are renewable and the 355 GWh 'Non-renewable energy' electricity row is the remainder. A person should check the PDF layout.", "source": "hitachi-esg-data-2026", "page": "PDF p.4" },
+    { "metric": "ghg_scope2_location", "year": 2025, "kind": "missing", "description": "No location-based Scope 2 figure in the data book.", "source": "hitachi-esg-data-2026", "page": "PDF pp.3, 5" },
+    { "kind": "missing", "description": "Targets, framework use (GRI, SASB, TCFD, SBTi) and RT-EE industry metrics are not in the ESG Data Book. The Sustainability Report 2026 and its GRI/SASB indexes (hitachi.com/en/sustainability/download/) were not downloaded because only the data book was in scope.", "source": "hitachi-esg-data-2026" },
+    { "metric": "energy_total", "year": 2025, "kind": "other", "description": "Boundaries differ across years: category A sites only until FY2022, categories A and B from FY2023; water FY2025 covers all manufacturing sites versus category A before. Deconsolidations (materials, construction machinery, auto parts, Hitachi Astemo) make multi-year trends non-comparable.", "source": "hitachi-esg-data-2026", "page": "PDF pp.4, 7" }
+  ],
+  "comparabilityNotes": ["Hitachi labels its April-March year by the year it starts: FY2025 = April 2025 to March 2026 (start_year, like Toyota; Honda uses the end year).", "Hitachi is a conglomerate; peer comparison with pure automakers or electrical-equipment makers is not like-for-like. Scope 3 is dominated by category 11 (use of sold products, 91% of the value chain total).", "Scope 1 and 2 are small (0.46 Mt) after the deconsolidation of several businesses; Scope 2 is market-based only.", "Environmental boundaries (category A, B, C sites) changed between years; prior-year values use narrower boundaries."]
+}

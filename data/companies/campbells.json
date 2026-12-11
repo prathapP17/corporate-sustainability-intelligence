@@ -1,0 +1,102 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "campbells",
+    "name": "The Campbell's Company",
+    "legalName": "The Campbell's Company",
+    "listings": [
+      { "exchange": "Nasdaq", "ticker": "CPB" }
+    ],
+    "hq": {
+      "city": "Camden",
+      "country": "United States",
+      "lat": 39.93,
+      "lon": -75.12
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Packaged Foods & Meats",
+      "sasb": "Processed Foods (FB-PF)",
+      "sasbCodes": ["FB-PF"]
+    },
+    "peerGroup": "consumer_staples",
+    "fiscalYear": {
+      "end": "08-03",
+      "labelConvention": "end_year",
+      "note": "Fiscal 2025 spans July 29, 2024 through August 3, 2025 (report 'About this report'); environmental data cover the same fiscal year and include legacy Sovos Brands."
+    },
+    "website": "https://www.thecampbellscompany.com",
+    "sustainabilityPage": "https://www.thecampbellscompany.com/our-impact/"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values from the 2026 Corporate Responsibility Disclosure Document (data tables, PDF pp.4-6; fiscal 2025) and the FY2025 SASB Index (PDF p.2, energy in GJ). Goals and targets from the 2026 Corporate Responsibility Report (PDF pp.4, 13). Limited assurance statement itself not obtained; scope taken from the GRI index.",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "campbells-data-2026",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported"
+  },
+  "sources": [
+    { "id": "campbells-data-2026", "organisation": "The Campbell's Company", "title": "2026 Corporate Responsibility Disclosure Document (Data Tables)", "type": "esg_data_book", "url": "https://thecampbellscompany.com/2026CorporateResponsibilityData", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "PDF pages equal printed pages. Two-column tables; baseline column comes first, then FY2023-FY2025 (verified by column position and by sums)." },
+    { "id": "campbells-sasb-fy2025", "organisation": "The Campbell's Company", "title": "2026 SASB Index (FY2025)", "type": "sustainability_report", "url": "https://www.thecampbellscompany.com/wp-content/uploads/2026/04/The-Campbells-Company-FY2025-SASB-Index.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Energy given in GJ here; the data tables give mmbtu." },
+    { "id": "campbells-gri-fy2025", "organisation": "The Campbell's Company", "title": "2026 GRI Index (FY2025)", "type": "sustainability_report", "url": "https://www.thecampbellscompany.com/wp-content/uploads/2026/05/GRI-Updated.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Used for assurance scope and company details." },
+    { "id": "campbells-crr-2026", "organisation": "The Campbell's Company", "title": "2026 Corporate Responsibility Report", "type": "sustainability_report", "url": "https://www.thecampbellscompany.com/resources/2026-corporate-responsibility-report/", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "Narrative report for fiscal 2025; PDF pages equal sequence in file." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "campbells-data-2026", "assurance": { "level": "limited", "scope": "Scope 1 and 2 GHG emissions, water withdrawal, water discharge and waste by disposal method (ISO 14064-3 guidance); provider not named in documents obtained" } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 455068, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "471,188 | 446,423 | 465,711 | 455,068", "assurance": { "level": "limited", "scope": "Scope 1 and 2 GHG emissions (data tables p.5 note; GRI 2-5)" } },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 465711, "unit": "tCO2e", "page": "PDF p.5" },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 47608, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.5", "reportedWording": "207,251 | 195,493 | 64,461 | 47,608", "assurance": { "level": "limited", "scope": "Scope 1 and 2 GHG emissions (data tables p.5 note; GRI 2-5)" } },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 64461, "unit": "tCO2e", "scope2Method": "market", "page": "PDF p.5" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 201667, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.5", "reportedWording": "209,665 | 205,797 | 201,667", "assurance": { "level": "limited", "scope": "Scope 1 and 2 GHG emissions (data tables p.5 note; GRI 2-5)" } },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 205797, "unit": "tCO2e", "scope2Method": "location", "page": "PDF p.5" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 5500374, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Total indirect (Scope 3) emissions | 6,066,396 | 5,500,374", "assurance": { "level": "none", "scope": "Scope 3 data are unassured (data tables p.5 note 3)" }, "note": "Second column is FY2025; first is the FY2020 baseline (6,066,396, old methodology). FY2025 uses a new AI-enabled methodology and only two months of Sovos data for categories 1, 2, 4 and 9." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 3818669, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Scope 3: Category 1 — Purchased Goods and Services | 4,403,812 | 3,818,669" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 60614, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Scope 3: Category 2 — Capital Goods | 13,362 | 60,614" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 98650, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Fuel- and Energy-related Activities | 102,522 | 98,650" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 511637, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Upstream Transportation and Distribution | 665,401 | 511,637" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 37557, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Waste Generated in Operations | 144,253 | 37,557" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 8133, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Scope 3: Category 6 — Business Travel | 5,986 | 8,133" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 56323, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Employee Commuting | 23,395 | 56,323" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "Marked 'Not calculated' in the data table." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "disclosed", "value": 408947, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Downstream Transportation and Distribution | 435,845 | 408,947" },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "Marked 'Not calculated' in the data table." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "Marked 'Not calculated' in the data table." },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 452214, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "End-of-Life Treatment of Sold Products | 230,598 | 452,214" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 47628, "unit": "tCO2e", "page": "PDF p.5", "reportedWording": "Downstream Leased Assets | 41,222 | 47,628" },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "Marked 'Not calculated' in the data table." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "not_disclosed", "page": "PDF p.5", "note": "Marked 'Not calculated' in the data table." },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 10923868, "unit": "GJ", "source": "campbells-sasb-fy2025", "page": "PDF p.2", "reportedWording": "Total Amount of Energy Consumed | 10,923,868 GJ", "note": "Data tables p.4 print the same total as 10,353,827 mmbtu (no accepted unit label, so the SASB-index GJ figure is used); prior years only in mmbtu." },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 72, "unit": "%", "page": "PDF p.4", "reportedWording": "Percent renewable of total electricity use | 8% | 62% | 72%" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 62, "unit": "%", "page": "PDF p.4" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 20700666, "unit": "m3", "page": "PDF p.6", "reportedWording": "22,800,911 | 24,275,874 | 22,457,617 | 20,700,666", "assurance": { "level": "limited", "scope": "Water withdrawal, discharge and waste by disposal method (GRI 2-5)" }, "note": "Columns: FY2017 baseline, FY2023, FY2024, FY2025; the FY2025 value is the last column." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 22457617, "unit": "m3", "page": "PDF p.6" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 1494410, "unit": "m3", "page": "PDF p.6", "reportedWording": "3,090,384 | 3,788,175 | 1,494,410" },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 3788175, "unit": "m3", "page": "PDF p.6" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 230960, "unit": "t", "page": "PDF p.6", "reportedWording": "213,364 | 216,272 | 230,960", "assurance": { "level": "limited", "scope": "Water withdrawal, discharge and waste by disposal method (GRI 2-5)" }, "note": "Waste volume estimates were replaced by weights for most streams (prospective), so the inventory is not comparable with the FY2017 baseline." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 216272, "unit": "t", "page": "PDF p.6" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "disclosed", "value": 86, "unit": "%", "page": "PDF p.6", "reportedWording": "Landfill diversion rate (%) | 79% | 85% | 86%", "note": "Diversion from landfill; includes recycling, controlled combustion, digestion and land application (note 6)." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "disclosed", "value": 85, "unit": "%", "page": "PDF p.6" },
+    { "metric": "fb_deforestation_free_share", "year": 2025, "state": "not_found", "page": "PDF pp.2-6", "note": "No deforestation-free percentage in the data tables or SASB index; sustainable agriculture engagement shares are reported for potatoes, tomatoes and wheat instead." },
+    { "metric": "fb_recyclable_packaging_share", "year": 2025, "state": "not_found", "page": "PDF p.6", "note": "Only 'Recyclability of portfolio, by weight' 95% for all packaging is printed, not a share of plastic packaging; recorded as a gap." },
+    { "metric": "fb_virgin_plastic_packaging", "year": 2025, "state": "not_found", "page": "PDF p.6", "note": "No virgin plastic weight; the data tables give post-consumer recycled content by packaging type (plastic 4%, PET bottles 15.2%)." }
+  ],
+  "targets": [
+    { "id": "campbells-ghg-2030", "category": "emissions", "type": "absolute", "description": "Reduce absolute Scope 1 and 2 GHG emissions 42% by fiscal 2030 from a FY2020 base year, and reduce absolute Scope 3 emissions from purchased goods and services and upstream transportation and distribution 25% within the same timeframe.", "scopes": ["1", "2", "3"], "baseline": { "year": 2020, "value": 678439, "unit": "tCO2e" }, "target": { "year": 2030, "value": 42, "unit": "% reduction" }, "latest": { "year": 2025, "value": 26, "unit": "% reduction" }, "validation": "not_stated", "source": "campbells-crr-2026", "page": "PDF p.4", "note": "Baseline is the market-based Scope 1+2 total in the data tables (p.5); the 25% Scope 3 sub-target covers only purchased goods and services and upstream transport. The report calls it a Science-based Target but does not state validation by the SBTi in the pages checked." },
+    { "id": "campbells-packaging-2030", "category": "waste", "type": "increase_to", "description": "Transition 100% of packaging to recyclable or industrially compostable designs and materials by CY2030.", "target": { "year": 2030, "value": 100, "unit": "%" }, "latest": { "year": 2025, "value": 95, "unit": "%" }, "validation": "not_stated", "source": "campbells-crr-2026", "page": "PDF p.4" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "source": "campbells-gri-fy2025", "page": "PDF p.2" },
+    { "name": "SASB", "source": "campbells-sasb-fy2025", "page": "PDF p.2" },
+    { "name": "TCFD", "source": "campbells-crr-2026", "page": "PDF p.3" }
+  ],
+  "dataGaps": [
+    { "metric": "energy_total", "kind": "other", "description": "Data tables print energy in mmbtu (no accepted unit label); prior-year energy therefore not recorded. FY2025 GJ figure taken from the SASB index.", "page": "PDF p.4" },
+    { "metric": "fb_recyclable_packaging_share", "kind": "other", "description": "Recyclability is reported for all packaging by weight (95%), not for plastic packaging only.", "page": "PDF p.6" }
+  ],
+  "comparabilityNotes": ["Scope 3 FY2025 uses a new AI-enabled methodology and includes legacy Sovos Brands for only two months in categories 1, 2, 4 and 9; the FY2020 baseline was not restated, so trend versus baseline is not like-for-like.", "Fiscal year ends the Sunday nearest 1 August (FY2025: 3 Aug 2025). Scope 1 and 2 and water/waste have limited assurance; Scope 3 is unassured.", "Sustainable agriculture, animal welfare and responsible sourcing metrics exclude legacy Sovos Brands."]
+}

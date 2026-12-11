@@ -211,7 +211,7 @@ describe("transparency scoring", () => {
     expect(transparency(byId("apple")).items).toHaveLength(CHECKLIST_LABELS.length);
   });
   it("withholds the score below the coverage threshold (rule 2)", () => {
-    const t = transparency(byId("tsmc"));
+    const t = transparency(byId("dell")); // profile_only: no core metric assessed
     expect(t.score).toBeNull();
     expect(t.reason).toMatch(/insufficient coverage/);
   });

@@ -1,0 +1,107 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "parker-hannifin",
+    "name": "Parker Hannifin",
+    "legalName": "Parker-Hannifin Corporation",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "PH" }
+    ],
+    "hq": {
+      "city": "Cleveland",
+      "country": "United States",
+      "lat": 41.5,
+      "lon": -81.69
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Industrial Machinery (motion and control technologies)",
+      "sasb": "Industrial Machinery & Goods (RT-IG)",
+      "sasbCodes": ["RT-IG"]
+    },
+    "peerGroup": "autos_industrials",
+    "fiscalYear": {
+      "end": "06-30",
+      "labelConvention": "end_year",
+      "note": "Fiscal year ends 30 June. The '2025 Sustainability Report' covers FY25 (1 July 2024 to 30 June 2025) for most data, but its environmental data covers FY24 (1 July 2023 to 30 June 2024) (p.1, PDF p.3). Environmental metrics here are therefore labelled 2024."
+    },
+    "website": "https://www.parker.com",
+    "sustainabilityPage": "https://www.parker.com/sustainability"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Values read from the Parker Hannifin 2025 Sustainability Report (published February 2026; environmental data for FY24): emissions and energy table (PDF p.16), water withdrawal table (PDF p.17), SASB index (PDF pp.34-35) and 2025 Data Summary (PDF pp.36-37). No FY26 sustainability report was found as of 2026-12-03. HQ city and NYSE ticker from the company's investor-relations press release of 9 Feb 2026 (dateline Cleveland, 'NYSE: PH').",
+  "lastReviewed": "2026-12-03",
+  "defaults": {
+    "source": "parker-sr-fy25",
+    "boundary": "consolidated_group",
+    "consolidation": "not_stated",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "not_stated"
+    }
+  },
+  "sources": [
+    { "id": "parker-sr-fy25", "organisation": "Parker-Hannifin Corporation", "title": "Parker Hannifin 2025 Sustainability Report 'Purpose in Motion' (FY25 report; environmental data for FY24)", "type": "sustainability_report", "url": "https://d1io3yog0oux5.cloudfront.net/_920c7f13c4dfeae08474d1123238b89b/parker/files/pages/corporate-governance/sustainability-report/Parker-FY25-Sustainability-Report.pdf", "accessed": "2026-12-03", "reportingYear": 2024, "verificationClass": "primary_document", "notes": "Hosted on the CDN used by investors.parker.com. Printed page = PDF page - 2 (PDF p.16 is printed p.14). Report is labelled 2025 but environmental data covers FY24 (July 2023 - June 2024). Emissions are labelled 'MT CO2' (metric tonnes); the p.16 table states them in thousands, the Data Summary (PDF p.37) in full tonnes. Data Summary row labels are on PDF p.36 and the figures on PDF p.37." }
+  ],
+  "reports": [
+    { "year": 2024, "type": "sustainability_report", "source": "parker-sr-fy25", "assurance": { "level": "not_stated", "scope": "No third-party assurance or verification statement for environmental data was found in the report." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 128862, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 1 Emissions (MT CO ... 164,980 | 128,866 | 145,944 | 128,862", "note": "FY24 column of the 2025 Data Summary (columns FY19 baseline, FY22, FY23, FY24). Unit printed as 'MT CO2' (metric tonnes). Same figure shown as 129 thousand on PDF p.16. Data collected from approximately 90% of enterprise operations, with statistical gap-filling (footnote 1)." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 145944, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 1 Emissions (MT CO ... 164,980 | 128,866 | 145,944 | 128,862", "note": "FY23 column of the same table." },
+    { "metric": "ghg_scope1", "year": 2022, "state": "disclosed", "value": 128866, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 1 Emissions (MT CO ... 164,980 | 128,866 | 145,944 | 128,862", "note": "FY22 column of the same table." },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 395102, "unit": "tCO2e", "scope2Method": "market", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 2 (Market-Based) Emissions (MT CO ... 651,457 | 551,725 | 534,526 | 395,102", "note": "FY24 column. Scope 2 factors per GHG Protocol (eGrid for USA, IEA for international), considering EACs, PPAs, supplier rates and residual mix (footnote 3)." },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 534526, "unit": "tCO2e", "scope2Method": "market", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 2 (Market-Based) Emissions (MT CO ... 651,457 | 551,725 | 534,526 | 395,102" },
+    { "metric": "ghg_scope2_market", "year": 2022, "state": "disclosed", "value": 551725, "unit": "tCO2e", "scope2Method": "market", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Scope 2 (Market-Based) Emissions (MT CO ... 651,457 | 551,725 | 534,526 | 395,102" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "not_found", "scope2Method": "location", "page": "PDF pp.14, 16, 36-37", "note": "Only market-based Scope 2 is reported in the emissions table (PDF p.16) and Data Summary (PDF pp.36-37); no location-based figure anywhere in the report." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "not_found", "page": "PDF pp.16, 36-37", "note": "The report gives only 'Scope 3 Emissions (Categories 1, 2 & 4)' = 3,740,831 MT CO2 for FY24, which covers three categories and is not a full Scope 3 inventory. Categories are recorded separately. See data gaps." },
+    { "metric": "ghg_scope3_c1", "year": 2024, "state": "disclosed", "value": 3594857, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 1: Purchased Goods and Services (MT CO ... 3,837,230 | 3,110,900 | 3,310,176 | 3,594,857" },
+    { "metric": "ghg_scope3_c1", "year": 2023, "state": "disclosed", "value": 3310176, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 1: Purchased Goods and Services (MT CO ... 3,837,230 | 3,110,900 | 3,310,176 | 3,594,857" },
+    { "metric": "ghg_scope3_c2", "year": 2024, "state": "disclosed", "value": 42923, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 2: Capital Goods (MT CO ... 35,305 | 33,062 | 32,477 | 42,923" },
+    { "metric": "ghg_scope3_c2", "year": 2023, "state": "disclosed", "value": 32477, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 2: Capital Goods (MT CO ... 35,305 | 33,062 | 32,477 | 42,923" },
+    { "metric": "ghg_scope3_c4", "year": 2024, "state": "disclosed", "value": 103051, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 4: Upstream Transportation and Distribution (MT CO ... 83,848 | 80,854 | 92,402 | 103,051" },
+    { "metric": "ghg_scope3_c4", "year": 2023, "state": "disclosed", "value": 92402, "unit": "tCO2e", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Category 4: Upstream Transportation and Distribution (MT CO ... 83,848 | 80,854 | 92,402 | 103,051" },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 1921777, "unit": "MWh", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Total Energy Consumption (MWh) ... 2,317,094 | 2,113,600 | 2,331,739 | 1,921,777", "note": "Purchased electricity 930,694 + natural gas 685,799 + renewable energy 305,284 MWh. The SASB index gives the same total as 6,918,397 GJ (PDF p.35)." },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 2331739, "unit": "MWh", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Total Energy Consumption (MWh) ... 2,317,094 | 2,113,600 | 2,331,739 | 1,921,777" },
+    { "metric": "energy_total", "year": 2022, "state": "disclosed", "value": 2113600, "unit": "MWh", "page": "p.35 (PDF pp.36-37)", "reportedWording": "Total Energy Consumption (MWh) ... 2,317,094 | 2,113,600 | 2,331,739 | 1,921,777" },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "not_found", "page": "p.33 (PDF p.35); PDF pp.16, 37", "note": "The SASB response 'Renewable: 16%' (RT-IG-130a.1) is a share of total energy, not of electricity. The tables report 'Energy Consumption: Renewable Energy' (305,284 MWh) separately from purchased electricity without stating that it is all electricity, so no electricity share is derived. See data gaps." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 4.5, "unit": "million m3", "page": "p.15 (PDF p.17)", "reportedWording": "Withdrawal (Million m ... FY24 | 4.5", "note": "Includes purchased water and estimated withdrawals from owned-site sources. Data collected from approximately 85% of manufacturing operations, with statistical gap-filling (footnotes 1-2)." },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 4.6, "unit": "million m3", "page": "p.15 (PDF p.17)", "reportedWording": "Withdrawal (Million m ... FY23 | 4.6" },
+    { "metric": "water_withdrawal", "year": 2022, "state": "disclosed", "value": 5.2, "unit": "million m3", "page": "p.15 (PDF p.17)", "reportedWording": "Withdrawal (Million m ... FY22 | 5.2" },
+    { "metric": "water_consumption", "year": 2024, "state": "not_found", "page": "PDF pp.16-17, 36-37", "note": "Only water withdrawal is reported; no consumption or discharge figure in the water section or Data Summary." },
+    { "metric": "waste_total", "year": 2024, "state": "not_found", "page": "PDF pp.17-18, 36-37", "note": "The Waste and Materials Management section (PDF pp.17-18) is narrative only; no waste quantity in the report or Data Summary." },
+    { "metric": "waste_diversion_rate", "year": 2024, "state": "not_found", "page": "PDF pp.17-18, 36-37", "note": "No landfill-diversion or recycling rate reported." }
+  ],
+  "targets": [
+    { "id": "parker-2030-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and Scope 2 emissions from operations by 50% by 2030 compared with an FY19 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2019, "value": 816437, "unit": "tCO2e" }, "target": { "year": 2030, "value": 50, "unit": "% reduction" }, "latest": { "year": 2024, "value": 36, "unit": "% reduction" }, "validation": "sbti_validated", "source": "parker-sr-fy25", "page": "p.11 (PDF p.13); baseline and progress PDF pp.14, 37", "note": "Report states the updated near-term targets (after integrating Meggitt) received SBTi validation in August 2025; the targets table is footnoted 'Validated by SBTi'. Combined Scope 1+2 fell from 816,437 (FY19) to 523,964 MT CO2 (FY24), a 36% reduction (PDF p.14)." },
+    { "id": "parker-2040-scope12", "category": "emissions", "type": "absolute", "description": "Reduce Scope 1 and Scope 2 emissions from operations by 100% by 2040 compared with an FY19 baseline.", "scopes": ["1", "2"], "baseline": { "year": 2019 }, "target": { "year": 2040, "value": 100, "unit": "% reduction" }, "validation": "not_stated", "source": "parker-sr-fy25", "page": "p.11 (PDF p.13); p.3 (PDF p.5)", "note": "Not labelled net zero in the report. SBTi validation is described for near-term targets only, so validation of the 2040 goal is not assumed." },
+    { "id": "parker-2030-supplier-engagement", "category": "emissions", "type": "increase_to", "description": "Engage suppliers representing 76% of supply-chain emissions to adopt science-based targets by 2030 (Scope 3 supplier engagement target).", "scopes": ["3"], "target": { "year": 2030, "value": 76, "unit": "% of suppliers by emissions" }, "validation": "sbti_validated", "source": "parker-sr-fy25", "page": "p.11 (PDF p.13)", "note": "Introduced with the August 2025 SBTi validation; the report says this covers action proportional to two-thirds of total Scope 3 emissions." }
+  ],
+  "frameworks": [
+    { "name": "SASB", "detail": "Report aligned with the SASB Industrial Machinery & Goods standard; SASB index included.", "source": "parker-sr-fy25", "page": "p.1 (PDF p.3); pp.32-33 (PDF pp.34-35)" },
+    { "name": "CDP", "detail": "Responds to CDP Climate Change (since 2008) and Water Security.", "source": "parker-sr-fy25", "page": "p.13 (PDF p.15)" },
+    { "name": "ISSB", "detail": "States that climate-related risk is integrated into enterprise risk management 'in alignment with the IFRS S2 framework'; the report is not an IFRS S2 disclosure.", "source": "parker-sr-fy25", "page": "p.12 (PDF p.14)" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate Change", "detail": "B (FY22-FY24 columns)", "source": "parker-sr-fy25", "page": "PDF pp.36-37" },
+    { "name": "CDP Water Security", "detail": "C (FY22-FY24 columns)", "source": "parker-sr-fy25", "page": "PDF pp.36-37" },
+    { "name": "CDP Supplier Engagement", "detail": "A", "source": "parker-sr-fy25", "page": "PDF pp.36-37" },
+    { "name": "EcoVadis", "detail": "66 (FY24 column)", "source": "parker-sr-fy25", "page": "PDF pp.36-37" },
+    { "name": "MSCI ESG", "detail": "A (FY24 column)", "source": "parker-sr-fy25", "page": "PDF pp.36-37" }
+  ],
+  "narratives": [
+    { "name": "Water management at high-stress sites", "detail": "Goal to implement water management best practices at 100% of the 53 manufacturing sites in extremely high water stress areas (WRI Aqueduct 4.0); no target year stated.", "source": "parker-sr-fy25", "page": "p.14 (PDF p.16)" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2024, "kind": "missing", "description": "Only Scope 3 categories 1, 2 and 4 are reported (subtotal 'Scope 3 Emissions (Categories 1, 2 & 4)' = 3,740,831 MT CO2 in FY24). No full Scope 3 inventory, so no total is recorded.", "source": "parker-sr-fy25", "page": "PDF pp.16, 36-37" },
+    { "metric": "ghg_scope2_location", "year": 2024, "kind": "missing", "description": "No location-based Scope 2 figure is reported.", "source": "parker-sr-fy25", "page": "PDF pp.16, 36-37" },
+    { "metric": "renewable_electricity_share", "year": 2024, "kind": "ambiguous", "description": "SASB response gives 'Renewable: 16%' of total energy (= 305,284 / 1,921,777 MWh) and 'Grid electricity: 48%'. A share of electricity would be 24.7% only if the 'Renewable Energy' line (VPPAs, on-site solar, green contracts) is entirely electricity, which the report does not state, so nothing is recorded.", "source": "parker-sr-fy25", "page": "PDF pp.16, 35, 37" },
+    { "metric": "waste_total", "year": 2024, "kind": "missing", "description": "No waste quantities or diversion rate are reported; the waste section is narrative.", "source": "parker-sr-fy25", "page": "PDF pp.17-18" },
+    { "metric": "water_consumption", "year": 2024, "kind": "missing", "description": "Water consumption is not reported; only withdrawal.", "source": "parker-sr-fy25", "page": "PDF p.17" },
+    { "kind": "ambiguous", "description": "Emissions are labelled 'MT CO2', not CO2e; whether non-CO2 gases are included is not stated. Recorded as tCO2e per the dictionary's accepted units.", "source": "parker-sr-fy25", "page": "PDF pp.16, 36" },
+    { "kind": "other", "description": "Organisational boundary is facilities 'where we maintain more than 50% financial or operational control' (PDF p.16), mixing the two approaches, so consolidation is recorded as not_stated. No third-party assurance of environmental data was found.", "source": "parker-sr-fy25", "page": "PDF p.16" },
+    { "metric": "water_withdrawal", "year": 2024, "kind": "ambiguous", "description": "The water table footnote says data covers ~85% of manufacturing operations (PDF p.17), while an orphan Data Summary footnote says ~91% (PDF p.36); the Data Summary does not print the water rows themselves.", "source": "parker-sr-fy25", "page": "PDF pp.17, 36" }
+  ],
+  "comparabilityNotes": ["The latest environmental data year is FY24 (July 2023 - June 2024), one year behind the FY25 report label; no FY25 environmental data was published as of 2026-12-03.", "GHG data covers approximately 90% of enterprise operations and water ~85% of manufacturing operations, with gaps filled by statistical estimation.", "Scope 3 covers only categories 1, 2 and 4; Scope 2 is market-based only.", "The emissions inventory now integrates the Meggitt PLC acquisition, after which targets were resubmitted to SBTi (PDF p.13); the report does not say from which year the historical emissions figures include Meggitt."]
+}

@@ -1,0 +1,117 @@
+{
+  "$schemaVersion": 1,
+  "profile": {
+    "id": "dow",
+    "name": "Dow",
+    "legalName": "Dow Inc.",
+    "listings": [
+      { "exchange": "NYSE", "ticker": "DOW" }
+    ],
+    "hq": {
+      "city": "Midland",
+      "country": "United States",
+      "lat": 43.62,
+      "lon": -84.25
+    },
+    "region": "Americas",
+    "industry": {
+      "gics": "Commodity and diversified chemicals (materials science)",
+      "sasb": "Chemicals (RT-CH)",
+      "sasbCodes": ["RT-CH"]
+    },
+    "peerGroup": "energy_conglomerates",
+    "fiscalYear": {
+      "end": "12-31",
+      "labelConvention": "end_year",
+      "note": "Calendar year. The 2025 INtersections Progress Report covers 1 January to 31 December 2025, aligned with the financial reporting period (GRI 2-3, PDF p.30)."
+    },
+    "website": "https://corporate.dow.com",
+    "sustainabilityPage": "https://corporate.dow.com/en-us/progress-report.html"
+  },
+  "researchStatus": "detailed",
+  "researchNotes": "Core metrics read from the 2025 INtersections Progress Report: GRI 302-1 energy table (PDF p.50), GRI 303-3/303-5 water tables (pp.56, 58), GHG Protocol Disclosure Report (pp.102-105), TCFD & TNFD metrics (p.117), Supplemental Reporting waste table (p.94) and the Analyst Data Summary (pp.124-126). Assurance from the Deloitte review reports (pp.82, 108).",
+  "lastReviewed": "2026-12-10",
+  "defaults": {
+    "source": "dow-pr-2025",
+    "boundary": "consolidated_group",
+    "consolidation": "operational_control",
+    "verificationClass": "primary_document",
+    "status": "reported",
+    "assurance": {
+      "level": "limited",
+      "provider": "Deloitte & Touche LLP",
+      "scope": "Review engagement (AICPA AT-C 105/210) on management's assertion for the GHG Protocol Disclosure Report and the GRI Content Index, year ended 31 Dec 2025 (PDF pp.82, 108)."
+    }
+  },
+  "sources": [
+    { "id": "dow-pr-2025", "organisation": "Dow Inc.", "title": "2025 INtersections Progress Report", "type": "sustainability_report", "url": "https://corporate.dow.com/content/dam/corp/documents/about/066-00551-01-2025-progress-report.pdf", "accessed": "2026-12-10", "reportingYear": 2025, "verificationClass": "primary_document", "notes": "131-page PDF; printed page numbers match PDF page numbers. Direct curl was refused (HTTP 403 error page from the Dow site), so the public PDF was saved via the WebFetch fallback (protocol step 2). GHG figures in millions of metric tons CO2e, energy in million GJ, water in megaliters, waste in metric tons." }
+  ],
+  "reports": [
+    { "year": 2025, "type": "sustainability_report", "source": "dow-pr-2025", "assurance": { "level": "limited", "provider": "Deloitte & Touche LLP", "scope": "Limited (review) assurance on the GHG Protocol Disclosure Report (Scope 1, 2, 3) and the GRI Content Index (incl. energy 302-1, water 303). Supplemental Reporting (incl. waste), TCFD/TNFD, SASB and Analyst Data Summary not assured; restated Scope 3 prior years not reviewed (PDF pp.82, 83, 108)." } }
+  ],
+  "metrics": [
+    { "metric": "ghg_scope1", "year": 2025, "state": "disclosed", "value": 25.85, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 1 25.85 26.63 26.77 28.76", "note": "Includes 4.26 MtCO2e from power sold to third parties/grid; Scope 1 excluding power and steam not consumed is 21.59 MtCO2e. Operational control approach (p.102)." },
+    { "metric": "ghg_scope1", "year": 2024, "state": "disclosed", "value": 26.63, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 1 25.85 26.63 26.77 28.76", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope1", "year": 2023, "state": "disclosed", "value": 26.77, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 1 25.85 26.63 26.77 28.76", "note": "Prior-year column of the 2025 table." },
+    { "metric": "ghg_scope2_market", "year": 2025, "state": "disclosed", "value": 3.19, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.102", "reportedWording": "Scope 2 (Market) 3.19 3.11 3.20 6.22" },
+    { "metric": "ghg_scope2_market", "year": 2024, "state": "disclosed", "value": 3.11, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.102", "reportedWording": "Scope 2 (Market) 3.19 3.11 3.20 6.22" },
+    { "metric": "ghg_scope2_market", "year": 2023, "state": "disclosed", "value": 3.2, "unit": "MtCO2e", "scope2Method": "market", "page": "PDF p.102", "reportedWording": "Scope 2 (Market) 3.19 3.11 3.20 6.22" },
+    { "metric": "ghg_scope2_location", "year": 2025, "state": "disclosed", "value": 3.35, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.102", "reportedWording": "Scope 2 (Location) 3.35 3.44 3.36 3.95" },
+    { "metric": "ghg_scope2_location", "year": 2024, "state": "disclosed", "value": 3.44, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.102", "reportedWording": "Scope 2 (Location) 3.35 3.44 3.36 3.95" },
+    { "metric": "ghg_scope2_location", "year": 2023, "state": "disclosed", "value": 3.36, "unit": "MtCO2e", "scope2Method": "location", "page": "PDF p.102", "reportedWording": "Scope 2 (Location) 3.35 3.44 3.36 3.95" },
+    { "metric": "ghg_scope3_total", "year": 2025, "state": "disclosed", "value": 68.57, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 3 | 68.57 70.38 67.37 76.45", "note": "Reported total; excludes Categories 9 and 10, which Dow lists as relevant but not calculated (pp.105-107)." },
+    { "metric": "ghg_scope3_total", "year": 2024, "state": "disclosed", "value": 70.38, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 3 | 68.57 70.38 67.37 76.45", "assurance": { "level": "none", "provider": "Deloitte & Touche LLP", "scope": "Restated comparative period not subject to Deloitte's procedures (p.108)." }, "note": "Restated in the 2025 report (ecoinvent v3.12 and other method updates, p.105); latest report's figure used." },
+    { "metric": "ghg_scope3_total", "year": 2023, "state": "disclosed", "value": 67.37, "unit": "MtCO2e", "page": "PDF p.102", "reportedWording": "Scope 3 | 68.57 70.38 67.37 76.45", "assurance": { "level": "none", "provider": "Deloitte & Touche LLP", "scope": "Restated comparative period not subject to Deloitte's procedures (p.108)." }, "note": "Restated in the 2025 report (p.105); latest report's figure used." },
+    { "metric": "ghg_scope3_c1", "year": 2025, "state": "disclosed", "value": 31.96, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 1: Purchased Goods & Services | 31.96 33.53" },
+    { "metric": "ghg_scope3_c2", "year": 2025, "state": "disclosed", "value": 0.2, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 2: Capital Goods | 0.20 0.24" },
+    { "metric": "ghg_scope3_c3", "year": 2025, "state": "disclosed", "value": 3.49, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 3: Fuel & Energy Related Activities | 3.49 3.41" },
+    { "metric": "ghg_scope3_c4", "year": 2025, "state": "disclosed", "value": 2.8, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 4: Upstream Transportation & Distribution 2.80 2.64" },
+    { "metric": "ghg_scope3_c5", "year": 2025, "state": "disclosed", "value": 0.27, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 5: Waste Generated in Operations | 0.27 0.26" },
+    { "metric": "ghg_scope3_c6", "year": 2025, "state": "disclosed", "value": 0.01, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 6: Business Travel | 0.01 0.04" },
+    { "metric": "ghg_scope3_c7", "year": 2025, "state": "disclosed", "value": 0.14, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 7: Employee Commuting | 0.14 0.12" },
+    { "metric": "ghg_scope3_c8", "year": 2025, "state": "disclosed", "value": 0, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 8: Upstream Leased Assets 0.00 0.00", "note": "Category marked 'Not relevant': emissions accounted for under Scope 2 (p.106)." },
+    { "metric": "ghg_scope3_c9", "year": 2025, "state": "not_disclosed", "page": "PDF pp.105-106", "note": "Dow excludes Category 9 ('Relevant, not calculated'); row left blank in the Scope 3 table." },
+    { "metric": "ghg_scope3_c10", "year": 2025, "state": "not_disclosed", "page": "PDF pp.105, 107", "note": "Dow excludes Category 10 ('Relevant, not calculated'); row left blank in the Scope 3 table." },
+    { "metric": "ghg_scope3_c11", "year": 2025, "state": "disclosed", "value": 4.1, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 11: Use of Sold Products 4.10 4.72" },
+    { "metric": "ghg_scope3_c12", "year": 2025, "state": "disclosed", "value": 21.47, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 12: End-of-Life Treatment of Sold Products | 21.47 21.20" },
+    { "metric": "ghg_scope3_c13", "year": 2025, "state": "disclosed", "value": 0, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 13: Downstream Leased Assets 0.00 0.00", "note": "Marked 'Not relevant': Dow has no downstream leased assets (p.107)." },
+    { "metric": "ghg_scope3_c14", "year": 2025, "state": "disclosed", "value": 0, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 14: Franchises 0.00 0.00", "note": "Marked 'Not relevant': Dow has no franchises (p.107)." },
+    { "metric": "ghg_scope3_c15", "year": 2025, "state": "disclosed", "value": 4.13, "unit": "MtCO2e", "page": "PDF p.105", "reportedWording": "Category 15: Investments 4.13 4.22" },
+    { "metric": "energy_total", "year": 2025, "state": "disclosed", "value": 546.78, "unit": "million GJ", "page": "PDF p.50", "reportedWording": "Total Energy Consumption 546.78 544.01 558.98", "note": "HHV basis; net of electricity and steam sold (-35.34 million GJ). Includes off-gas from feedstock (248.71 million GJ)." },
+    { "metric": "energy_total", "year": 2024, "state": "disclosed", "value": 544.01, "unit": "million GJ", "page": "PDF p.50", "reportedWording": "Total Energy Consumption 546.78 544.01 558.98" },
+    { "metric": "energy_total", "year": 2023, "state": "disclosed", "value": 558.98, "unit": "million GJ", "page": "PDF p.50", "reportedWording": "Total Energy Consumption 546.78 544.01 558.98" },
+    { "metric": "renewable_electricity_share", "year": 2025, "state": "disclosed", "value": 21, "unit": "%", "page": "PDF p.117", "assurance": { "level": "none", "scope": "TCFD & TNFD section not subject to Deloitte review (p.108)." }, "reportedWording": "Percentage of Renewable Power, of Power Consumed 21% 20% 20%", "note": "Share of all power consumed, including self-generated power from Dow's combined heat and power plants. Renewable share of purchased power only is 58% (2025), 60% (2024) on the same page." },
+    { "metric": "renewable_electricity_share", "year": 2024, "state": "disclosed", "value": 20, "unit": "%", "page": "PDF p.117", "assurance": { "level": "none" }, "reportedWording": "Percentage of Renewable Power, of Power Consumed 21% 20% 20%" },
+    { "metric": "water_withdrawal", "year": 2025, "state": "disclosed", "value": 2830551, "unit": "ML", "page": "PDF p.56, PDF p.126", "reportedWording": "Total Water Withdrawal – All Sites Megaliters 2,830,551 2,832,187 2,896,753", "note": "All areas; includes 1,117,279 ML seawater. Fresh water (<=1,000 mg/L TDS) 1,681,252 ML (p.56). GRI 303-3 table on p.56." },
+    { "metric": "water_withdrawal", "year": 2024, "state": "disclosed", "value": 2832187, "unit": "ML", "page": "PDF p.56, PDF p.126", "reportedWording": "Total Water Withdrawal – All Sites Megaliters 2,830,551 2,832,187 2,896,753" },
+    { "metric": "water_withdrawal", "year": 2023, "state": "disclosed", "value": 2896753, "unit": "ML", "page": "PDF p.56, PDF p.126", "reportedWording": "Total Water Withdrawal – All Sites Megaliters 2,830,551 2,832,187 2,896,753" },
+    { "metric": "water_consumption", "year": 2025, "state": "disclosed", "value": 113222, "unit": "ML", "page": "PDF p.58", "reportedWording": "Total Water Consumption From All Areas 113,222 113,287 115,870", "note": "Estimated from evaporative losses and water in products, representing over 99% of global withdrawal (p.57)." },
+    { "metric": "water_consumption", "year": 2024, "state": "disclosed", "value": 113287, "unit": "ML", "page": "PDF p.58", "reportedWording": "Total Water Consumption From All Areas 113,222 113,287 115,870" },
+    { "metric": "waste_total", "year": 2025, "state": "disclosed", "value": 1000392, "unit": "t", "page": "PDF p.126", "assurance": { "level": "none", "scope": "Waste is in Supplemental Reporting and the Analyst Data Summary, not subject to Deloitte review (pp.83, 108)." }, "reportedWording": "Total Waste Metric Tons 1,000,392 995,287 977,182", "note": "Hazardous 461,054 t + non-hazardous 539,338 t (p.94)." },
+    { "metric": "waste_total", "year": 2024, "state": "disclosed", "value": 995287, "unit": "t", "page": "PDF p.126", "assurance": { "level": "none" }, "reportedWording": "Total Waste Metric Tons 1,000,392 995,287 977,182" },
+    { "metric": "waste_total", "year": 2023, "state": "disclosed", "value": 977182, "unit": "t", "page": "PDF p.126", "assurance": { "level": "none" }, "reportedWording": "Total Waste Metric Tons 1,000,392 995,287 977,182" },
+    { "metric": "waste_diversion_rate", "year": 2025, "state": "not_found", "page": "PDF pp.93-94, 126", "note": "No diversion rate or waste-diverted-from-disposal table; all reported waste is shown as 'Waste directed to disposal' (incl. incineration with energy recovery)." }
+  ],
+  "targets": [
+    { "id": "dow-2030-net-carbon", "category": "emissions", "type": "absolute", "description": "By 2030, reduce net annual carbon emissions (Scopes 1 and 2) by 5 million metric tons compared with the 2020 baseline (~15% reduction).", "scopes": ["1", "2"], "baseline": { "year": 2020 }, "target": { "year": 2030, "value": 5, "unit": "MtCO2e net reduction" }, "validation": "self_declared", "source": "dow-pr-2025", "page": "PDF p.8; PDF p.48; PDF p.104", "note": "Report states the 2020 baseline equals 35 million metric tons (p.8). Dow says committing to SBTi would not be aligned with shareholders' interests (p.114)." },
+    { "id": "dow-2050-carbon-neutral", "category": "emissions", "type": "net_zero", "description": "By 2050, Dow intends to be carbon neutral (Scopes 1+2+3 plus product benefits).", "scopes": ["1", "2", "3"], "target": { "year": 2050 }, "validation": "self_declared", "source": "dow-pr-2025", "page": "PDF p.8; PDF p.48; PDF p.104", "note": "Includes 'product benefits' and high-integrity offsets for residual emissions (p.104)." },
+    { "id": "dow-2025-renewable-capacity", "category": "energy", "type": "increase_to", "description": "Contract 750 MW of renewable power capacity by 2025 (2015 goal).", "target": { "year": 2025, "value": 750, "unit": "MW" }, "latest": { "year": 2025, "value": 1679, "unit": "MW" }, "validation": "not_stated", "source": "dow-pr-2025", "page": "PDF p.48; PDF p.117; latest PDF p.50", "note": "Achieved: 1,679 MW purchased renewable capacity in 2025 (p.50)." },
+    { "id": "dow-2025-fwii-kwss", "category": "water", "type": "intensity", "description": "Reduce freshwater intake intensity at key water-stressed sites by 20% from the 2015 baseline by the end of 2025.", "baseline": { "year": 2015, "value": 6.6, "unit": "lb water / lb production" }, "target": { "year": 2025, "value": 5.3, "unit": "lb water / lb production" }, "latest": { "year": 2025, "value": 7.2, "unit": "lb water / lb production" }, "validation": "not_stated", "source": "dow-pr-2025", "page": "PDF p.118", "note": "Not achieved (report p.7, p.118)." },
+    { "id": "dow-2030-circular-solutions", "category": "materials", "type": "increase_to", "description": "Commercialize 500 kilotons of circular and renewable solutions annually by 2030 (milestone toward the long-term 3 million metric ton commitment).", "target": { "year": 2030, "value": 500, "unit": "kt per year" }, "latest": { "year": 2025, "value": 190, "unit": "kt" }, "validation": "not_stated", "source": "dow-pr-2025", "page": "PDF p.8; PDF p.114; latest PDF p.14" }
+  ],
+  "frameworks": [
+    { "name": "GRI", "detail": "Reported in accordance with the GRI Standards (2021); GRI Content Index reviewed by Deloitte.", "source": "dow-pr-2025", "page": "PDF p.3; PDF p.82" },
+    { "name": "TCFD", "detail": "Combined TCFD and TNFD report.", "source": "dow-pr-2025", "page": "PDF p.3; PDF p.109" },
+    { "name": "TNFD", "detail": "Combined TCFD and TNFD report.", "source": "dow-pr-2025", "page": "PDF p.3; PDF p.109" },
+    { "name": "SASB", "detail": "SASB Disclosure Report referencing the Chemicals (RT-CH) standard.", "source": "dow-pr-2025", "page": "PDF p.3; PDF pp.120-121" }
+  ],
+  "ratings": [
+    { "name": "CDP Climate", "detail": "Report states Dow earned an 'A' for climate from CDP for a second consecutive year.", "source": "dow-pr-2025", "page": "PDF p.11" }
+  ],
+  "dataGaps": [
+    { "metric": "ghg_scope3_total", "year": 2025, "kind": "missing", "description": "Scope 3 total excludes Categories 9 (downstream transportation) and 10 (processing of sold products), which Dow deems relevant but does not calculate.", "source": "dow-pr-2025", "page": "PDF p.105" },
+    { "metric": "waste_diversion_rate", "year": 2025, "kind": "missing", "description": "No waste diverted from disposal or diversion rate is reported; the waste tables show only disposal routes.", "source": "dow-pr-2025", "page": "PDF pp.93-94" },
+    { "metric": "renewable_electricity_share", "year": 2025, "kind": "ambiguous", "description": "Two renewable power shares are printed: 21% of power consumed (used here) and 58% of power purchased. The SASB index (RT-CH-130a.1) states the percentage of grid electricity is approximately 6% without naming the base.", "source": "dow-pr-2025", "page": "PDF p.117; PDF p.120" }
+  ],
+  "comparabilityNotes": ["Scope 1 (25.85 MtCO2e) includes 4.26 MtCO2e from power sold to third parties/the grid; Dow's intensity metric and Scope 1 excluding power and steam not consumed (21.59 MtCO2e) exclude it.", "Total energy consumption is net of electricity and steam sold and includes off-gas from feedstock burned for energy (HHV basis).", "Scope 3 prior years were restated in the 2025 report (ecoinvent v3.12 and other method changes); restated comparatives were not reviewed by Deloitte.", "Water withdrawal includes about 1.1 million ML of seawater, mostly at key water-stressed sites, so totals are not comparable with freshwater-only figures.", "Waste figures are in Supplemental Reporting and are not assured."]
+}
