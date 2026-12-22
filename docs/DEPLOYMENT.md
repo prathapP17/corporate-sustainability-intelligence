@@ -28,8 +28,8 @@ been copied into the image.
 ## First deployment
 
 ```bash
-git clone https://github.com/prathapP17/Company-Sustainability-Benchmark.git
-cd Company-Sustainability-Benchmark
+git clone https://github.com/prathapP17/corporate-sustainability-intelligence.git
+cd corporate-sustainability-intelligence
 cp deploy/.env.example deploy/.env
 nano deploy/.env          # set DOMAIN; optional ANTHROPIC_API_KEY, SEC_USER_AGENT, schedules
 docker compose --env-file deploy/.env up -d --build

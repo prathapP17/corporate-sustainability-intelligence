@@ -5,7 +5,7 @@ How well the extractors find the curated values in the original reports.
 ## Set-up
 
 - **Gold answers** (`data/eval/gold.json`, `npm run eval:gold`): every reported numeric value in the curated data whose
-  source is one of the 8 primary reports below. Each was checked by hand against its source page during research.
+  source is one of the 8 primary reports below. The project owner checked 105 of the 184 by eye. All were checked by script against the cited page.
   Derived values are excluded (they are computed, not printed).
 - **Source files** (`data/eval/sources.json`): URL, size and SHA-256 of each report. The files themselves are in
   `data/external/eval/` (not in git); a file whose checksum changed is skipped.
@@ -50,6 +50,8 @@ year, as the review upload form does, so header-less single values can be placed
 | Before | 184 | 67 | 15 | 102 | 36.4% | 151 | 67 | 44.4% |
 | After, like for like | 184 | 99 | 10 | 75 | 53.8% | 109 | 99 | 90.8% |
 | **After, as uploaded** | **184** | **108** | **11** | **65** | **58.7%** | **119** | **108** | **90.8%** |
+
+The extractor was improved by studying errors on these same 184 values. There is no separate held-out set, so accuracy on new reports may be lower.
 
 Per report, after (as uploaded):
 
